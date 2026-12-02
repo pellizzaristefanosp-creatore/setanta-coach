@@ -1,0 +1,109 @@
+{
+ "code": "8.2",
+ "turns": [
+  {
+   "part": 0,
+   "line": 1,
+   "question": "Nella spinta, chi fa il lavoro principale per portare su il bilanciere?",
+   "options": [
+    "Le braccia, che spingono dall'inizio alla fine",
+    "Le gambe, con un piegamento e una spinta forte",
+    "Le spalle, con una scrollata come nella girata",
+    "La schiena, che si inarca per lanciare il carico"
+   ],
+   "answer": 1,
+   "why": "La spinta di anche, ginocchia e caviglie lancia il bilanciere; le braccia arrivano dopo, solo per finire o bloccare il movimento."
+  },
+  {
+   "part": 1,
+   "line": 5,
+   "question": "Nel rack della spinta, perché i gomiti stanno più bassi che nello squat frontale?",
+   "options": [
+    "Per tenere il bilanciere sulle dita e non sui deltoidi",
+    "Per allargare la presa e scaricare il peso dai polsi",
+    "Per far salire il bilanciere con una curva intorno al viso",
+    "Perché coi gomiti alti le braccia spingono il bilanciere avanti"
+   ],
+   "answer": 3,
+   "why": "Coi gomiti molto alti il bilanciere rotola sulle dita e nel drive parte in avanti; con avambracci quasi verticali sale dritto."
+  },
+  {
+   "part": 2,
+   "line": 3,
+   "question": "Quanto deve essere profondo il dip della spinta, e perché?",
+   "options": [
+    "Corto, non oltre un quarto di squat, per sfruttare l'effetto elastico",
+    "Profondo, fino al parallelo, per caricare più forza nelle gambe",
+    "Corto, ma con una pausa in fondo per ripartire più stabili",
+    "Profondo, con il sedere indietro come nello stacco da terra"
+   ],
+   "answer": 0,
+   "why": "Devi caricare la molla, non sederti: un dip profondo rallenta e fa perdere il ritorno elastico. In fondo inverti subito, senza pausa."
+  },
+  {
+   "part": 3,
+   "line": 6,
+   "question": "Nel drive il bilanciere sale dritto verso il viso: come gli liberi la strada?",
+   "options": [
+    "Inclinando il busto indietro per allontanare il viso",
+    "Spingendo il bilanciere in avanti, intorno al viso",
+    "Portando la testa un po' indietro, togliendo il mento",
+    "Piegando subito le braccia per alzare di più i gomiti"
+   ],
+   "answer": 2,
+   "why": "Si muove solo la testa: il busto resta dritto e il bilanciere passa vicino al naso. Una curva in avanti renderebbe instabile l'incastro."
+  },
+  {
+   "part": 4,
+   "line": 7,
+   "question": "Qual è la differenza chiave tra push press e push jerk?",
+   "options": [
+    "Nel push jerk le gambe restano tese e finiscono le braccia",
+    "Nel push jerk le braccia spingono il corpo sotto il bilanciere",
+    "Nel push press si scende in quarto di squat a braccia bloccate",
+    "Nel push press il bilanciere sale meno e si usa più carico"
+   ],
+   "answer": 1,
+   "why": "Nel push press le braccia spingono su il bilanciere; nel push jerk ti abbassi a prenderlo, quindi sale meno e sollevi di più."
+  },
+  {
+   "part": 5,
+   "line": 3,
+   "question": "Nell'incastro sopra la testa, dove va la testa una volta superato il bilanciere?",
+   "options": [
+    "Resta indietro, e il bilanciere rimane davanti al viso",
+    "Si abbassa verso il petto, per bloccare meglio il tronco",
+    "Resta ferma, mentre il bilanciere va davanti alla fronte",
+    "Passa avanti tra le braccia, un po' dietro le orecchie"
+   ],
+   "answer": 3,
+   "why": "Con la testa dentro il bilanciere si allinea sopra nuca, spalle, anche e metà piede; se resta davanti ti tira in avanti."
+  },
+  {
+   "part": 6,
+   "line": 5,
+   "question": "Nel push jerk, cos'è il press out e da cosa può dipendere?",
+   "options": [
+    "Ricevere coi gomiti piegati: carico troppo alto o lentezza ad andare sotto",
+    "Ricevere a gambe tese: dip troppo profondo o peso sulle punte dei piedi",
+    "Ricevere col bilanciere davanti: la testa non passa tra le braccia",
+    "Ricevere coi gomiti tesi: troppa mobilità di spalle e di torace"
+   ],
+   "answer": 0,
+   "why": "Se il carico è alto o vai sotto lento, arrivi coi gomiti piegati e finisci di braccia: si abbassa il carico e si blocca subito."
+  },
+  {
+   "part": 7,
+   "line": 8,
+   "question": "In che punto della seduta conviene mettere la spinta?",
+   "options": [
+    "A fine seduta, dopo gli esercizi di forza",
+    "A metà seduta, dopo i primi esercizi di forza",
+    "All'inizio, dopo il riscaldamento, da fresco",
+    "Prima del riscaldamento, per attivare le gambe"
+   ],
+   "answer": 2,
+   "why": "È un esercizio di potenza e conta la velocità: con la fatica cala, quindi si fa da freschi, prima degli esercizi di forza."
+  }
+ ]
+}

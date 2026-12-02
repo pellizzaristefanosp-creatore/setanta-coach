@@ -1,0 +1,603 @@
+{
+ "code": "13.1",
+ "parts": {
+  "0": {
+   "src": "/audio/13.1/1.mp3",
+   "duration": 90.1,
+   "lines": [
+    {
+     "who": "M",
+     "start": 0,
+     "text": "Allora Ste, parliamo dell'esame pratico di Allenamento della Forza 2. È uno solo, e lo fai a casa."
+    },
+    {
+     "who": "L",
+     "start": 7.27,
+     "text": "E cosa devo fare, di preciso?"
+    },
+    {
+     "who": "M",
+     "start": 10.05,
+     "text": "Guardi un video in cui un atleta esegue il power clean, la girata, e lo giudichi con i trenta criteri tecnici della NSCA."
+    },
+    {
+     "who": "L",
+     "start": 19.23,
+     "text": "Tutto qui?"
+    },
+    {
+     "who": "M",
+     "start": 20.57,
+     "text": "Sono tre pezzi. La checklist: per ogni criterio uno se lo rispetta, zero se no, poi il totale. La parte a): quattro aree chiave da migliorare, con il perché e i motivi dell'errore."
+    },
+    {
+     "who": "L",
+     "start": 34.64,
+     "text": "E la parte b)?"
+    },
+    {
+     "who": "M",
+     "start": 36.22,
+     "text": "Per ognuna delle quattro aree, esercizi o strategie correttive, con le istruzioni tecniche da dare all'atleta."
+    },
+    {
+     "who": "L",
+     "start": 43.57,
+     "text": "Come si dividono i punti?"
+    },
+    {
+     "who": "M",
+     "start": 45.64,
+     "text": "La checklist vale sessanta punti, due per ogni criterio giudicato nel modo giusto. Le aree di miglioramento venti, le strategie correttive altri venti."
+    },
+    {
+     "who": "L",
+     "start": 56.36,
+     "text": "E per prendere il massimo nelle due parti scritte?"
+    },
+    {
+     "who": "M",
+     "start": 59.79,
+     "text": "Aree collegate chiaramente ai criteri, sostenute da evidenze, con indicazioni pratiche. Nei correttivi tutte e quattro le strategie, con variabili acute e suggerimenti tecnici."
+    },
+    {
+     "who": "L",
+     "start": 71.95,
+     "text": "Variabili acute: serie, ripetizioni, carico e recupero. E per passare?"
+    },
+    {
+     "who": "M",
+     "start": 78.34,
+     "text": "Serve il quaranta per cento. Dal settanta per cento in su il voto è Eccellente."
+    },
+    {
+     "who": "L",
+     "start": 84.56,
+     "text": "Allora la checklist è più di metà del voto! Guardare BENE il video conta più di scrivere tanto."
+    }
+   ]
+  },
+  "1": {
+   "src": "/audio/13.1/2.mp3",
+   "duration": 85.5,
+   "lines": [
+    {
+     "who": "M",
+     "start": 0,
+     "text": "Partiamo dalla parte pratica, così non perdi punti per una cosa stupida. Non scrivi su un foglio bianco."
+    },
+    {
+     "who": "L",
+     "start": 6.7,
+     "text": "E allora dove scrivo?"
+    },
+    {
+     "who": "M",
+     "start": 9.09,
+     "text": "Nel modello Word di Setanta, nella sezione Risorse Accademiche del Moodle. Ci metti matricola e data, e compili SEMPRE la dichiarazione sull'uso dell'intelligenza artificiale."
+    },
+    {
+     "who": "L",
+     "start": 20.98,
+     "text": "Io lavoro sul Mac. Come faccio con il Word?"
+    },
+    {
+     "who": "M",
+     "start": 24.49,
+     "text": "Apri il modello con Pages. Alla fine File, poi Esporta come, poi Word. E controlla che tabelle e numeri non si siano spostati."
+    },
+    {
+     "who": "L",
+     "start": 34.87,
+     "text": "E dove lo carico, il file?"
+    },
+    {
+     "who": "M",
+     "start": 37.42,
+     "text": "Su Turnitin, che controlla anche il plagio. Apre il quattordici dicembre duemilaventisei; la scadenza è il ventisette dicembre alle ventitré e cinquantanove."
+    },
+    {
+     "who": "L",
+     "start": 48.37,
+     "text": "Allora ho tempo fino al ventisette."
+    },
+    {
+     "who": "M",
+     "start": 51.41,
+     "text": "Il tuo obiettivo è il ventitré. Perché, secondo te?"
+    },
+    {
+     "who": "L",
+     "start": 56.48,
+     "text": "Perché sotto Natale salta internet, il file non si apre, spostano una partita..."
+    },
+    {
+     "who": "M",
+     "start": 63.1,
+     "text": "Proprio così. Quattro giorni di margine ti tolgono l'ansia."
+    },
+    {
+     "who": "L",
+     "start": 67.42,
+     "text": "E se mi succede qualcosa di grave?"
+    },
+    {
+     "who": "M",
+     "start": 69.96,
+     "text": "Scrivi al responsabile del modulo PRIMA della scadenza. Se avvisi dopo, la correzione può slittare, e con lei il passaggio al modulo successivo."
+    },
+    {
+     "who": "L",
+     "start": 79.3,
+     "text": "Ultimo controllo: nome del file chiaro, matricola, data, dichiarazione IA compilata."
+    }
+   ]
+  },
+  "2": {
+   "src": "/audio/13.1/3.mp3",
+   "duration": 92.2,
+   "lines": [
+    {
+     "who": "M",
+     "start": 0,
+     "text": "La checklist vale sessanta punti, quindi il video è il cuore dell'esame. Guardalo come un match analyst, non come un tifoso."
+    },
+    {
+     "who": "L",
+     "start": 8.87,
+     "text": "Che vuol dire, in pratica?"
+    },
+    {
+     "who": "M",
+     "start": 11.25,
+     "text": "Primo, usa il link originale del portale: le copie compresse prese altrove perdono dettagli. Secondo, schermo intero, su computer, non sul telefono."
+    },
+    {
+     "who": "L",
+     "start": 22.99,
+     "text": "E poi lo guardo a velocità normale?"
+    },
+    {
+     "who": "M",
+     "start": 25.69,
+     "text": "No, la girata dura poco più di un secondo: vedresti solo un lampo. Metti zero virgola venticinque, un quarto, e usa la pausa."
+    },
+    {
+     "who": "L",
+     "start": 35.37,
+     "text": "Lo guardo tutto insieme?"
+    },
+    {
+     "who": "M",
+     "start": 37.37,
+     "text": "Una fase per visione. Partenza, criteri da uno a sei. Prima tirata, da sette a nove. Transizione, da dieci a tredici."
+    },
+    {
+     "who": "L",
+     "start": 48.09,
+     "text": "E il resto?"
+    },
+    {
+     "who": "M",
+     "start": 49.66,
+     "text": "Seconda tirata da quattordici a ventuno, ricezione da ventidue a ventisette, discesa e reset da ventotto a trenta. Almeno sei visioni, e va bene così."
+    },
+    {
+     "who": "L",
+     "start": 61.25,
+     "text": "E cosa mi danno le due viste, di lato e di fronte?"
+    },
+    {
+     "who": "M",
+     "start": 64.99,
+     "text": "Di lato vedi schiena, angolo del busto, distanza del bilanciere dagli stinchi e tripla estensione. Di fronte piedi, ginocchia, presa, gomiti in fuori e piedi in ricezione."
+    },
+    {
+     "who": "L",
+     "start": 78.01,
+     "text": "E se nel video ci sono più ripetizioni?"
+    },
+    {
+     "who": "M",
+     "start": 80.95,
+     "text": "Guardale tutte: un errore che torna sempre conta più di uno capitato una volta sola."
+    },
+    {
+     "who": "L",
+     "start": 87.41,
+     "text": "Come col video della partita: segno il secondo esatto, così dopo posso motivare."
+    }
+   ]
+  },
+  "3": {
+   "src": "/audio/13.1/4.mp3",
+   "duration": 82.8,
+   "lines": [
+    {
+     "who": "M",
+     "start": 0,
+     "text": "Ora riempi la tabella dei trenta criteri. Uno se l'atleta soddisfa il criterio, zero se non lo soddisfa."
+    },
+    {
+     "who": "L",
+     "start": 8.16,
+     "text": "E se lo rispetta quasi tutto? Mezzo punto?"
+    },
+    {
+     "who": "M",
+     "start": 11.75,
+     "text": "Non esistono mezzi punti. Se manca un pezzo del criterio, vale zero."
+    },
+    {
+     "who": "L",
+     "start": 17.01,
+     "text": "Mi fai un esempio?"
+    },
+    {
+     "who": "M",
+     "start": 18.85,
+     "text": "Il criterio venticinque: gomiti, braccia, polsi, piedi, schiena. Se le braccia non sono parallele al pavimento, è zero anche se il resto è perfetto."
+    },
+    {
+     "who": "L",
+     "start": 30.93,
+     "text": "E accanto al voto cosa scrivo?"
+    },
+    {
+     "who": "M",
+     "start": 33.63,
+     "text": "Una motivazione di una riga. Tipo: criterio nove, zero, il bilanciere si allontana dagli stinchi al secondo due."
+    },
+    {
+     "who": "L",
+     "start": 42.57,
+     "text": "Perché serve scriverla?"
+    },
+    {
+     "who": "M",
+     "start": 44.88,
+     "text": "Ti obbliga a guardare davvero, e mostra al correttore che hai ragionato."
+    },
+    {
+     "who": "L",
+     "start": 49.83,
+     "text": "E i criteri più descrittivi, come il cinque, il sei e il tredici?"
+    },
+    {
+     "who": "M",
+     "start": 54.78,
+     "text": "Ti chiedi: la posizione è corretta per quell'atleta e ripetuta uguale? Allora uno."
+    },
+    {
+     "who": "L",
+     "start": 61.4,
+     "text": "E se il video si taglia prima della discesa?"
+    },
+    {
+     "who": "M",
+     "start": 64.6,
+     "text": "Non inventare: voti quello che vedi e lo scrivi nella motivazione. Poi totale su trenta, ricontrollato due volte."
+    },
+    {
+     "who": "M",
+     "start": 73.46,
+     "text": "E niente sconti all'atleta: il correttore ti dà due punti per ogni criterio giudicato come lui. Essere onesto e preciso paga più che essere gentile."
+    }
+   ]
+  },
+  "4": {
+   "src": "/audio/13.1/5.mp3",
+   "duration": 85.4,
+   "lines": [
+    {
+     "who": "M",
+     "start": 0,
+     "text": "Per la parte a) parti dai criteri che hai segnato zero. Saranno quasi sempre più di quattro."
+    },
+    {
+     "who": "L",
+     "start": 7.04,
+     "text": "E come scelgo i quattro giusti?"
+    },
+    {
+     "who": "M",
+     "start": 9.58,
+     "text": "Con due domande. Prima: questo errore è un rischio per la sicurezza? Tipo schiena che si arrotonda o busto che crolla in avanti in ricezione."
+    },
+    {
+     "who": "L",
+     "start": 19.73,
+     "text": "E la seconda domanda?"
+    },
+    {
+     "who": "M",
+     "start": 21.57,
+     "text": "Toglie molta prestazione? Anche che salgono prima delle spalle, braccia che tirano troppo presto, tripla estensione incompleta. Chi risponde sì viene prima."
+    },
+    {
+     "who": "L",
+     "start": 32.18,
+     "text": "E se un errore ne provoca un altro?"
+    },
+    {
+     "who": "M",
+     "start": 35.54,
+     "text": "Succede spesso: se il bilanciere si allontana nella prima tirata, la ricezione sarà in avanti. Allora scegli la causa, non solo l'effetto."
+    },
+    {
+     "who": "L",
+     "start": 45.68,
+     "text": "Per ogni area cosa scrivo?"
+    },
+    {
+     "who": "M",
+     "start": 48.15,
+     "text": "Tre cose: il numero del criterio, la giustificazione per sicurezza o prestazione, meglio con una fonte, e le possibili cause."
+    },
+    {
+     "who": "L",
+     "start": 57.82,
+     "text": "Quali cause posso indicare?"
+    },
+    {
+     "who": "M",
+     "start": 60.06,
+     "text": "Cinque famiglie: mobilità, forza, coordinazione, fatica e apprendimento. Con parole prudenti: \"può dipendere da\", \"è possibile che\"."
+    },
+    {
+     "who": "L",
+     "start": 71.48,
+     "text": "Perché così prudente?"
+    },
+    {
+     "who": "M",
+     "start": 73.48,
+     "text": "Perché non hai visitato l'atleta, hai visto solo un video. E ricorda: aree vaghe e generiche prendono poco."
+    },
+    {
+     "who": "L",
+     "start": 81.45,
+     "text": "Sicurezza prima, poi prestazione, e la causa a monte."
+    }
+   ]
+  },
+  "5": {
+   "src": "/audio/13.1/6.mp3",
+   "duration": 93.5,
+   "lines": [
+    {
+     "who": "M",
+     "start": 0,
+     "text": "La parte b) vale venti punti. Servono tutte e quattro le strategie, una per area, con variabili acute e suggerimenti tecnici."
+    },
+    {
+     "who": "L",
+     "start": 9.44,
+     "text": "C'è un modo per non dimenticare niente?"
+    },
+    {
+     "who": "M",
+     "start": 12.14,
+     "text": "Una formula: esercizio, più variabili, più istruzioni. E l'esercizio deve colpire proprio quell'errore."
+    },
+    {
+     "who": "L",
+     "start": 20.62,
+     "text": "Le variabili sono serie, ripetizioni, carico e recupero?"
+    },
+    {
+     "who": "M",
+     "start": 25.41,
+     "text": "Sì, e se serve la frequenza a settimana. Le istruzioni sono i cue, le frasi brevi che diresti all'atleta in palestra."
+    },
+    {
+     "who": "L",
+     "start": 33.57,
+     "text": "Mi fai un esempio completo?"
+    },
+    {
+     "who": "M",
+     "start": 35.64,
+     "text": "Anche che salgono prima delle spalle, criterio sette. Stacco da girata con pausa di due secondi sotto il ginocchio, tre-quattro serie da tre, carico moderato, recupero due-tre minuti, due volte a settimana."
+    },
+    {
+     "who": "L",
+     "start": 50.02,
+     "text": "E il cue?"
+    },
+    {
+     "who": "M",
+     "start": 51.36,
+     "text": "\"Spingi il pavimento, petto e anche salgono insieme.\""
+    },
+    {
+     "who": "L",
+     "start": 55.76,
+     "text": "E per i gomiti bassi in ricezione?"
+    },
+    {
+     "who": "M",
+     "start": 58.3,
+     "text": "Criterio venticinque: mobilità di polsi e dorsali prima della seduta, e front squat tre-quattro serie da tre-cinque. Cue: \"gomiti in alto, braccia parallele al pavimento\"."
+    },
+    {
+     "who": "L",
+     "start": 71.48,
+     "text": "Per la potenza cosa indica la NSCA?"
+    },
+    {
+     "who": "M",
+     "start": 75.54,
+     "text": "Poche ripetizioni, da tre a cinque serie e recuperi lunghi, da due a cinque minuti. Per la tecnica carichi leggeri, così ogni ripetizione resta pulita."
+    },
+    {
+     "who": "L",
+     "start": 86.5,
+     "text": "E la progressione: sopra il ginocchio, poi sotto, poi da terra. Senza numeri finisco nelle fasce basse."
+    }
+   ]
+  },
+  "6": {
+   "src": "/audio/13.1/7.mp3",
+   "duration": 82.9,
+   "lines": [
+    {
+     "who": "M",
+     "start": 0,
+     "text": "La griglia premia le aree sostenute da evidenze. Quindi cita due o tre fonti serie."
+    },
+    {
+     "who": "L",
+     "start": 6.46,
+     "text": "Quale fonte è la base?"
+    },
+    {
+     "who": "M",
+     "start": 8.54,
+     "text": "Il manuale della NSCA, Essentials of Strength Training and Conditioning: da lì vengono i criteri e le variabili per la potenza. Più uno o due studi sui derivati, come tirate e girate dall'hang."
+    },
+    {
+     "who": "L",
+     "start": 22.91,
+     "text": "Li cito come li trovo?"
+    },
+    {
+     "who": "M",
+     "start": 25.22,
+     "text": "Prima controlli autori, anno e rivista su PubMed. Una citazione sbagliata fa peggio di nessuna citazione."
+    },
+    {
+     "who": "L",
+     "start": 33.28,
+     "text": "E il plagio come funziona?"
+    },
+    {
+     "who": "M",
+     "start": 35.82,
+     "text": "Consegnando dichiari che il lavoro è tuo e che hai citato tutte le fonti, anche quelle prese da internet. Turnitin confronta il tuo testo con moltissimi documenti."
+    },
+    {
+     "who": "L",
+     "start": 46.28,
+     "text": "Quindi scrivo con parole mie."
+    },
+    {
+     "who": "M",
+     "start": 49.32,
+     "text": "Anche semplici. Se copi una frase, la metti tra virgolette con la fonte. Setanta può indagare, e si rischia di non superare l'esame."
+    },
+    {
+     "who": "L",
+     "start": 58.92,
+     "text": "E se ho usato un'intelligenza artificiale?"
+    },
+    {
+     "who": "M",
+     "start": 61.78,
+     "text": "Trasparenza: lo dichiari nel modello e dici in che misura. Tipo: l'ho usata per capire le istruzioni e ripassare la tecnica, ma valutazione e testo sono miei."
+    },
+    {
+     "who": "L",
+     "start": 73.36,
+     "text": "Il giudizio sul video però deve essere mio."
+    },
+    {
+     "who": "M",
+     "start": 76.79,
+     "text": "Certo: è PROPRIO quello che ti valutano. E leggi la policy di Setanta su plagio e IA."
+    }
+   ]
+  },
+  "7": {
+   "src": "/audio/13.1/8.mp3",
+   "duration": 88.9,
+   "lines": [
+    {
+     "who": "M",
+     "start": 0,
+     "text": "Un esame grande fa paura. Diviso in pezzi piccoli, no. Ecco il tuo piano, una tappa alla volta."
+    },
+    {
+     "who": "L",
+     "start": 7.82,
+     "text": "Da dove parto?"
+    },
+    {
+     "who": "M",
+     "start": 9.66,
+     "text": "Ventotto novembre: il video. Un paio di volte intero, poi al rallentatore, una fase per volta, di lato e di fronte, con appunti e secondi."
+    },
+    {
+     "who": "L",
+     "start": 21.01,
+     "text": "E la checklist quando?"
+    },
+    {
+     "who": "M",
+     "start": 23.32,
+     "text": "Due dicembre: trenta criteri, uno o zero, una riga di motivazione e il totale. Sei dicembre: le quattro aree, sicurezza prima, con criterio, giustificazione e cause."
+    },
+    {
+     "who": "L",
+     "start": 37.77,
+     "text": "E i correttivi quando li scrivo?"
+    },
+    {
+     "who": "M",
+     "start": 40.32,
+     "text": "Dodici dicembre: per ogni area esercizio, serie, ripetizioni, carico, recupero e istruzioni. Il quattordici apre Turnitin, ma tu non hai fretta."
+    },
+    {
+     "who": "L",
+     "start": 52.47,
+     "text": "Cosa faccio il diciannove?"
+    },
+    {
+     "who": "M",
+     "start": 54.55,
+     "text": "Rileggi tutto: due o tre fonti, citazioni controllate, dichiarazione IA onesta. Ogni area legata a un criterio, ogni correttivo con i numeri."
+    },
+    {
+     "who": "L",
+     "start": 66.13,
+     "text": "E il ventitré, il grande giorno?"
+    },
+    {
+     "who": "M",
+     "start": 68.83,
+     "text": "Esporti in Word, da Pages con File, Esporta come, Word, e carichi su Turnitin. Poi ti godi il Natale. Il ventisette alle ventitré e cinquantanove è solo una riserva, non il piano."
+    },
+    {
+     "who": "L",
+     "start": 82.82,
+     "text": "E se salto una tappa?"
+    },
+    {
+     "who": "M",
+     "start": 84.97,
+     "text": "Non mollare: sposti la successiva di un giorno e vai avanti."
+    }
+   ]
+  }
+ }
+}

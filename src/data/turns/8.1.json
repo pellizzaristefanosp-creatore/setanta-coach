@@ -1,0 +1,122 @@
+{
+ "code": "8.1",
+ "turns": [
+  {
+   "part": 0,
+   "line": 1,
+   "question": "Perché la girata, in inglese, si chiama proprio power clean?",
+   "options": [
+    "Perché si riceve in squat completo, il più in basso possibile",
+    "Perché si porta il bilanciere da terra fin sopra la testa",
+    "Perché si riceve in alto, in circa un quarto di squat",
+    "Perché sono soprattutto le braccia a tirare il bilanciere"
+   ],
+   "answer": 2,
+   "why": "Power indica la ricezione alta: dopo la tripla estensione non scendi in squat completo, ti fermi a circa un quarto di squat."
+  },
+  {
+   "part": 1,
+   "line": 7,
+   "question": "Un difensore alto parte col busto più inclinato di un'ala bassa: è un errore?",
+   "options": [
+    "Sì, il busto deve avere lo stesso angolo per tutti",
+    "Sì, le anche devono stare all'altezza delle spalle",
+    "No, basta che la presa sia più larga delle spalle",
+    "No, gli angoli dipendono da segmenti e mobilità"
+   ],
+   "answer": 3,
+   "why": "Il criterio 6 non fissa angoli: femori lunghi inclinano il busto. Diventa errore solo con schiena arrotondata o anche più alte delle spalle."
+  },
+  {
+   "part": 2,
+   "line": 5,
+   "question": "Nella prima tirata, cosa succede se le anche salgono prima delle spalle?",
+   "options": [
+    "Il busto resta dritto e la seconda tirata diventa più forte",
+    "Il busto si piega in avanti e la seconda tirata perde forza",
+    "Il bilanciere si avvicina agli stinchi e la tirata accelera",
+    "Le braccia si piegano subito e la ricezione diventa più bassa"
+   ],
+   "answer": 1,
+   "why": "Se le anche scappano su, l'angolo del busto non resta costante: la schiena lavora male e si perde la posizione per spingere dopo."
+  },
+  {
+   "part": 3,
+   "line": 8,
+   "question": "A cosa serve ripiegare un poco le ginocchia durante la transizione?",
+   "options": [
+    "A rimettere le gambe in posizione forte e caricare la spinta",
+    "A far riposare le gambe prima della ricezione del bilanciere",
+    "A portare il peso sulle punte per accelerare il bilanciere",
+    "A far scendere le anche per ripartire come da terra"
+   ],
+   "answer": 0,
+   "why": "La piccola piegata riporta le ginocchia sotto la sbarra e sfrutta il ciclo allungamento accorciamento, come una caricata prima di saltare."
+  },
+  {
+   "part": 4,
+   "line": 6,
+   "question": "Nella seconda tirata, in quale momento si piegano i gomiti?",
+   "options": [
+    "Appena il bilanciere si stacca da terra",
+    "Appena il bilanciere supera le ginocchia",
+    "Quando le spalle sono al punto più alto",
+    "Prima che le gambe siano del tutto estese"
+   ],
+   "answer": 2,
+   "why": "L'ordine è gambe, spalle, braccia: prima la tripla estensione, poi la scrollata a gomiti tesi, solo dopo le braccia tirano sotto."
+  },
+  {
+   "part": 5,
+   "line": 7,
+   "question": "Nel criterio 25 della ricezione manca un solo dettaglio: quanto vale il criterio?",
+   "options": [
+    "Vale zero, perché il criterio chiede tutti i dettagli insieme",
+    "Vale uno, perché la maggior parte dei dettagli è corretta",
+    "Vale mezzo punto, perché la posizione è giusta solo in parte",
+    "Vale uno, se il bilanciere resta comunque sulle spalle"
+   ],
+   "answer": 0,
+   "why": "Ogni criterio vale 1 o 0: il 25 elenca molti pezzi della posizione sulle spalle, e basta che ne manchi uno per dare 0."
+  },
+  {
+   "part": 6,
+   "line": 0,
+   "question": "L'atleta è in piedi con il bilanciere sulle spalle: la ripetizione è già finita?",
+   "options": [
+    "Sì, la checklist si ferma alla ricezione in piedi",
+    "No, contano anche la discesa controllata e il reset",
+    "Sì, perché in palestra il bilanciere si lascia cadere",
+    "No, ma la discesa vale solo un punto in tutto"
+   ],
+   "answer": 1,
+   "why": "Gli ultimi tre criteri, dal 28 al 30, giudicano discesa e reset: all'esame valgono 6 punti e molti li dimenticano."
+  },
+  {
+   "part": 7,
+   "line": 11,
+   "question": "Come si indica la causa di un errore che vedi nel video?",
+   "options": [
+    "Si sceglie sempre la mobilità, la causa più comune",
+    "Si elencano tutte le cause possibili, senza sceglierne una",
+    "Si dice con certezza che dipende dalla forza delle gambe",
+    "Si sceglie la famiglia suggerita dal video, con prudenza"
+   ],
+   "answer": 3,
+   "why": "Le famiglie sono cinque: mobilità, forza, coordinazione, fatica, apprendimento. Dal video non hai certezze, quindi dici \"può dipendere da\"."
+  },
+  {
+   "part": 8,
+   "line": 7,
+   "question": "Per correggere una tripla estensione incompleta, perché è utile il clean pull?",
+   "options": [
+    "Perché si fa solo da sopra il ginocchio, con carichi leggeri",
+    "Perché allena una ricezione più veloce in quarto di squat",
+    "Perché si può caricare di più, non dovendo ricevere il bilanciere",
+    "Perché allena la mobilità di polsi e dorsali per la ricezione"
+   ],
+   "answer": 2,
+   "why": "Senza ricezione l'atleta può spingere fino in fondo anche con carichi più alti: \"salta col bilanciere, finisci sulle punte\"."
+  }
+ ]
+}

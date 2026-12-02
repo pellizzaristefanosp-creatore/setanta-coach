@@ -1,0 +1,568 @@
+{
+ "code": "8.2",
+ "parts": {
+  "0": {
+   "src": "/audio/8.2/1.mp3",
+   "duration": 76.4,
+   "lines": [
+    {
+     "who": "M",
+     "start": 0,
+     "text": "Allora Luca, oggi la spinta: in inglese jerk, oppure push press e push jerk. È la seconda metà dello slancio, ma la puoi usare anche da sola."
+    },
+    {
+     "who": "L",
+     "start": 11.27,
+     "text": "Bilanciere dalle spalle a sopra la testa... con le braccia, no?"
+    },
+    {
+     "who": "M",
+     "start": 15.82,
+     "text": "È l'errore classico. Il lavoro lo fanno le gambe: piccolo piegamento, poi spingi forte con anche, ginocchia e caviglie."
+    },
+    {
+     "who": "L",
+     "start": 25.97,
+     "text": "E le braccia allora?"
+    },
+    {
+     "who": "M",
+     "start": 27.89,
+     "text": "Arrivano dopo, per finire il movimento o per bloccarlo. Secondo te, perché serve a un preparatore atletico?"
+    },
+    {
+     "who": "L",
+     "start": 36.4,
+     "text": "Per la potenza?"
+    },
+    {
+     "who": "M",
+     "start": 38.24,
+     "text": "Primo motivo, il trasferimento di potenza: la forza nasce dal basso, passa dal tronco e arriva alle braccia."
+    },
+    {
+     "who": "L",
+     "start": 46.56,
+     "text": "Come una rimessa laterale lunga, o un colpo di testa in elevazione."
+    },
+    {
+     "who": "M",
+     "start": 51.19,
+     "text": "Esatto. Secondo: la stabilità sopra la testa. Tenere un carico in alto fa lavorare insieme spalle, schiena e addominali."
+    },
+    {
+     "who": "L",
+     "start": 61.03,
+     "text": "E il terzo?"
+    },
+    {
+     "who": "M",
+     "start": 62.37,
+     "text": "È più facile da imparare di strappo e girata: tecnica più corta, il bilanciere fa meno strada. Per questo va bene anche per i calciatori."
+    },
+    {
+     "who": "L",
+     "start": 71.55,
+     "text": "Quindi: gambe che spingono, tronco che trasmette, braccia che chiudono."
+    }
+   ]
+  },
+  "1": {
+   "src": "/audio/8.2/2.mp3",
+   "duration": 73.4,
+   "lines": [
+    {
+     "who": "M",
+     "start": 0,
+     "text": "Tutto parte dal rack, la posizione sulle spalle. Il bilanciere appoggia sui deltoidi anteriori e tocca appena le clavicole, quasi incastrato vicino alla gola."
+    },
+    {
+     "who": "L",
+     "start": 10.46,
+     "text": "La presa come nello squat frontale, solo con le dita?"
+    },
+    {
+     "who": "M",
+     "start": 14.13,
+     "text": "No, qui di solito mano piena, presa un po' più larga delle spalle. Così i polsi stanno sotto il bilanciere e la spinta passa dritta."
+    },
+    {
+     "who": "L",
+     "start": 23.88,
+     "text": "E i gomiti alti come nel front squat?"
+    },
+    {
+     "who": "M",
+     "start": 26.66,
+     "text": "Leggermente davanti al bilanciere, ma più bassi. Visti da davanti, avambracci quasi verticali."
+    },
+    {
+     "who": "L",
+     "start": 33.85,
+     "text": "Perché più bassi?"
+    },
+    {
+     "who": "M",
+     "start": 35.51,
+     "text": "Con i gomiti molto alti il bilanciere rotola sulle dita, e nel drive le braccia lo spingono in avanti."
+    },
+    {
+     "who": "L",
+     "start": 42.63,
+     "text": "E i piedi?"
+    },
+    {
+     "who": "M",
+     "start": 44.05,
+     "text": "Larghezza delle anche, punte un po' aperte, peso su tutto il piede, verso i talloni. Busto dritto, petto alto, sguardo avanti."
+    },
+    {
+     "who": "L",
+     "start": 54.43,
+     "text": "Come per una punizione: piede d'appoggio piantato e corpo fermo."
+    },
+    {
+     "who": "M",
+     "start": 59.53,
+     "text": "Proprio. Poi respiro profondo e tronco bloccato, come per ricevere un colpo allo stomaco. Un tronco molle è una molla rotta: la spinta si disperde."
+    },
+    {
+     "who": "L",
+     "start": 70.57,
+     "text": "Quindi la partenza buona fa metà del lavoro."
+    }
+   ]
+  },
+  "2": {
+   "src": "/audio/8.2/3.mp3",
+   "duration": 72.2,
+   "lines": [
+    {
+     "who": "M",
+     "start": 0,
+     "text": "Primo movimento: il dip, cioè il piegamento. Sembra semplice, ma è la fase dove nascono quasi tutti gli errori."
+    },
+    {
+     "who": "L",
+     "start": 8.71,
+     "text": "Quanto devo scendere?"
+    },
+    {
+     "who": "M",
+     "start": 10.7,
+     "text": "Secondo te?"
+    },
+    {
+     "who": "L",
+     "start": 12.9,
+     "text": "Tanto, così carico di più?"
+    },
+    {
+     "who": "M",
+     "start": 15.44,
+     "text": "No: non oltre un quarto di squat. Devi caricare la molla, non sederti. Un dip profondo rallenta tutto e perdi l'effetto elastico."
+    },
+    {
+     "who": "L",
+     "start": 25.2,
+     "text": "E come scendo?"
+    },
+    {
+     "who": "M",
+     "start": 26.85,
+     "text": "In verticale, come su un binario: busto dritto, ginocchia avanti sopra le punte, anche che indietreggiano pochissimo."
+    },
+    {
+     "who": "L",
+     "start": 35.64,
+     "text": "E se spingo il sedere indietro, come nello stacco?"
+    },
+    {
+     "who": "M",
+     "start": 39.31,
+     "text": "Il busto si inclina e poi il bilanciere va in avanti. E il peso resta verso i talloni: sulle punte perdi equilibrio e spinta."
+    },
+    {
+     "who": "L",
+     "start": 48.49,
+     "text": "Lento o veloce?"
+    },
+    {
+     "who": "M",
+     "start": 51.27,
+     "text": "Controllato e deciso. In fondo inverti subito, senza pausa: il riflesso di stiramento restituisce energia."
+    },
+    {
+     "who": "L",
+     "start": 59.82,
+     "text": "Come il contromovimento prima di un colpo di testa."
+    },
+    {
+     "who": "M",
+     "start": 63.33,
+     "text": "Esatto. E il bilanciere resta attaccato alle spalle, col tronco più rigido proprio in fondo. Pensa: corto, dritto, talloni."
+    }
+   ]
+  },
+  "3": {
+   "src": "/audio/8.2/4.mp3",
+   "duration": 73,
+   "lines": [
+    {
+     "who": "L",
+     "start": 0,
+     "text": "Sono in fondo al dip. Adesso spingo con le braccia?"
+    },
+    {
+     "who": "M",
+     "start": 4.14,
+     "text": "No, adesso c'è il drive, il cuore dell'esercizio: tripla estensione veloce di anche, ginocchia e caviglie, tutte insieme."
+    },
+    {
+     "who": "L",
+     "start": 13.47,
+     "text": "Come nella seconda tirata della girata."
+    },
+    {
+     "who": "M",
+     "start": 16.33,
+     "text": "Esatto, solo che il bilanciere parte dalle spalle. Spingi il pavimento giù e il bilanciere vola su, dritto e vicino al viso."
+    },
+    {
+     "who": "L",
+     "start": 25.43,
+     "text": "E se i talloni si alzano?"
+    },
+    {
+     "who": "M",
+     "start": 27.98,
+     "text": "Un poco, alla fine, è normale: è la caviglia che finisce l'estensione. Le braccia intanto restano passive, tengono soltanto."
+    },
+    {
+     "who": "L",
+     "start": 37.16,
+     "text": "Ma se il bilanciere sale dritto... il mio naso?"
+    },
+    {
+     "who": "M",
+     "start": 41.29,
+     "text": "Ottima domanda. Porti la testa leggermente indietro, togliendo il mento. Il busto non si inclina: si muove solo la testa."
+    },
+    {
+     "who": "L",
+     "start": 51.28,
+     "text": "E se invece il bilanciere gira intorno alla faccia?"
+    },
+    {
+     "who": "M",
+     "start": 55.26,
+     "text": "Fa una curva in avanti, finisce davanti a te e l'incastro diventa instabile."
+    },
+    {
+     "who": "L",
+     "start": 60.86,
+     "text": "E se spingo a metà, piano?"
+    },
+    {
+     "who": "M",
+     "start": 63.57,
+     "text": "Tutto il lavoro resta alle braccia, che da sole sono deboli. Il drive è aggressivo e completo: esplodi verso il soffitto, in un colpo solo."
+    }
+   ]
+  },
+  "4": {
+   "src": "/audio/8.2/5.mp3",
+   "duration": 71.7,
+   "lines": [
+    {
+     "who": "M",
+     "start": 0,
+     "text": "Dopo il drive le strade si dividono: push press e push jerk."
+    },
+    {
+     "who": "L",
+     "start": 5.34,
+     "text": "Che cosa cambia?"
+    },
+    {
+     "who": "M",
+     "start": 7.18,
+     "text": "Nel push press le gambe restano tese, i piedi piatti, e sono le braccia a finire il lavoro, fino a braccia bloccate."
+    },
+    {
+     "who": "L",
+     "start": 15.57,
+     "text": "Tipo un lento avanti aiutato dalle gambe."
+    },
+    {
+     "who": "M",
+     "start": 19.08,
+     "text": "Esatto, un ponte tra lento avanti e slancio: allena braccia e spalle e ti fa usare più carico del lento in piedi."
+    },
+    {
+     "who": "L",
+     "start": 27.25,
+     "text": "E il push jerk?"
+    },
+    {
+     "who": "M",
+     "start": 29.01,
+     "text": "Dopo la spinta ripieghi subito le ginocchia e scendi sotto il bilanciere mentre sale. Lo ricevi a braccia bloccate, in un quarto di squat, poi ti rialzi."
+    },
+    {
+     "who": "L",
+     "start": 39.39,
+     "text": "Quindi... le braccia spingono il corpo giù?"
+    },
+    {
+     "who": "M",
+     "start": 43.79,
+     "text": "Proprio. Nel push press spingono il bilanciere su, nel push jerk spingono te sotto. Il bilanciere sale meno, perché vai tu a prenderlo."
+    },
+    {
+     "who": "L",
+     "start": 53.78,
+     "text": "Allora nel push jerk si alza di più?"
+    },
+    {
+     "who": "M",
+     "start": 57.05,
+     "text": "Sì, ma serve più tecnica e più tempismo."
+    },
+    {
+     "who": "L",
+     "start": 61.03,
+     "text": "E io, calciatore, da dove parto?"
+    },
+    {
+     "who": "M",
+     "start": 64.23,
+     "text": "Dal push press. Quando è pulito passi al push jerk, che allena anche la rapidità nel cambio di direzione del corpo."
+    }
+   ]
+  },
+  "5": {
+   "src": "/audio/8.2/6.mp3",
+   "duration": 80.7,
+   "lines": [
+    {
+     "who": "M",
+     "start": 0,
+     "text": "Bilanciere sopra la testa. Primo: sta sopra la base. Di lato, bilanciere, nuca, spalle, anche e metà piede formano una linea verticale."
+    },
+    {
+     "who": "L",
+     "start": 11.9,
+     "text": "Quindi non davanti al viso?"
+    },
+    {
+     "who": "M",
+     "start": 14.52,
+     "text": "No, sopra la parte posteriore del collo. Se sta davanti ti tira in avanti e devi rincorrerlo."
+    },
+    {
+     "who": "L",
+     "start": 21.63,
+     "text": "E la testa dove va?"
+    },
+    {
+     "who": "M",
+     "start": 23.71,
+     "text": "Secondo: passa dentro. Superato il viso, la porti avanti tra le braccia: le vedi un po' dietro le orecchie."
+    },
+    {
+     "who": "L",
+     "start": 31.61,
+     "text": "E le spalle si rilassano?"
+    },
+    {
+     "who": "M",
+     "start": 34,
+     "text": "Terzo: spalle attive, spingi come per alzare il soffitto, scapole un po' su. Gomiti bloccati, polsi sopra le spalle, presa salda, schiena non inarcata."
+    },
+    {
+     "who": "L",
+     "start": 46.7,
+     "text": "Come proteggere palla: peso sopra la base e non ti spostano."
+    },
+    {
+     "who": "M",
+     "start": 51.41,
+     "text": "Esatto. Poi il recupero: finisci in piedi, gambe tese, piedi allineati, e tieni uno o due secondi."
+    },
+    {
+     "who": "L",
+     "start": 60.36,
+     "text": "Per dimostrare il controllo."
+    },
+    {
+     "who": "M",
+     "start": 62.51,
+     "text": "Sì. Poi lo riporti sulle spalle e, quando tocca, pieghi un poco le ginocchia per assorbire il colpo."
+    },
+    {
+     "who": "L",
+     "start": 69.86,
+     "text": "Mai a gambe rigide, allora."
+    },
+    {
+     "who": "M",
+     "start": 72.56,
+     "text": "Mai con carichi pesanti: schiena e clavicole ringraziano. Un incastro stabile vuol dire che tutta la catena ha lavorato bene."
+    }
+   ]
+  },
+  "6": {
+   "src": "/audio/8.2/7.mp3",
+   "duration": 80.4,
+   "lines": [
+    {
+     "who": "M",
+     "start": 0,
+     "text": "Gli errori che vedrai di più. Primo: dip troppo profondo, perché l'atleta pensa di dover caricare tanto. E la spinta rallenta."
+    },
+    {
+     "who": "L",
+     "start": 9.34,
+     "text": "Come lo correggo?"
+    },
+    {
+     "who": "M",
+     "start": 11.1,
+     "text": "Cue \"corto e veloce\", dip in pausa di un secondo con carico leggero, e jerk dip squat."
+    },
+    {
+     "who": "L",
+     "start": 18.53,
+     "text": "E il dip in avanti?"
+    },
+    {
+     "who": "M",
+     "start": 20.44,
+     "text": "Peso sulle punte, busto inclinato, sedere indietro: il bilanciere esce avanti. Cue \"talloni\", \"petto alto\". Anche allo specchio, di lato."
+    },
+    {
+     "who": "L",
+     "start": 31.87,
+     "text": "Cos'è il press out?"
+    },
+    {
+     "who": "M",
+     "start": 33.71,
+     "text": "Nel push jerk ricevi con i gomiti piegati e poi finisci con le braccia. Cause: carico troppo alto o lentezza ad andare sotto."
+    },
+    {
+     "who": "L",
+     "start": 43.54,
+     "text": "E come si sistema?"
+    },
+    {
+     "who": "M",
+     "start": 45.61,
+     "text": "Abbassi il carico e blocchi le braccia appena i piedi toccano: \"blocca subito\". Gomiti morbidi in alto? Mobilità di spalle e torace, tenute sopra la testa, \"spingi il soffitto\"."
+    },
+    {
+     "who": "L",
+     "start": 57.85,
+     "text": "E il bilanciere davanti?"
+    },
+    {
+     "who": "M",
+     "start": 60,
+     "text": "La testa non passa o il drive va in avanti: \"testa dentro\", \"su dritto\"."
+    },
+    {
+     "who": "L",
+     "start": 65.92,
+     "text": "E in generale?"
+    },
+    {
+     "who": "M",
+     "start": 68.23,
+     "text": "Variabili acute: carico intorno al cinquanta-settanta per cento, da una a tre ripetizioni, recuperi più lunghi e pause."
+    },
+    {
+     "who": "L",
+     "start": 77.33,
+     "text": "E una correzione alla volta, come col tiro di un ragazzo."
+    }
+   ]
+  },
+  "7": {
+   "src": "/audio/8.2/8.mp3",
+   "duration": 81.4,
+   "lines": [
+    {
+     "who": "M",
+     "start": 0,
+     "text": "Chiudiamo con sicurezza e programmazione. Prima di caricare: l'atleta arriva sopra la testa senza dolore e senza inarcare la schiena?"
+    },
+    {
+     "who": "L",
+     "start": 10.6,
+     "text": "Come lo controllo?"
+    },
+    {
+     "who": "M",
+     "start": 12.26,
+     "text": "Braccia tese in alto con la schiena al muro, o overhead squat col bastone. Se non arriva in linea: mobilità di spalle e torace e carichi leggeri."
+    },
+    {
+     "who": "L",
+     "start": 23.06,
+     "text": "E se l'alzata va male?"
+    },
+    {
+     "who": "M",
+     "start": 25.05,
+     "text": "Gli insegni a mancare: su pedana con dischi in gomma lascia cadere il bilanciere davanti e si sposta indietro. Mai salvarne uno che cade dietro la testa."
+    },
+    {
+     "who": "L",
+     "start": 35.44,
+     "text": "E il rischio più comune?"
+    },
+    {
+     "who": "M",
+     "start": 37.51,
+     "text": "La schiena inarcata sotto carico: per questo il tronco va sempre bloccato col respiro."
+    },
+    {
+     "who": "L",
+     "start": 43.89,
+     "text": "E dove la metto nella seduta?"
+    },
+    {
+     "who": "M",
+     "start": 46.44,
+     "text": "Secondo te?"
+    },
+    {
+     "who": "L",
+     "start": 48.71,
+     "text": "All'inizio, da fresco, come gli scatti?"
+    },
+    {
+     "who": "M",
+     "start": 52.14,
+     "text": "Esatto, dopo il riscaldamento, prima della forza. Da una a cinque ripetizioni, recuperi completi, e smetti quando cala la velocità o la tecnica."
+    },
+    {
+     "who": "L",
+     "start": 63.1,
+     "text": "E coi calciatori in stagione?"
+    },
+    {
+     "who": "M",
+     "start": 65.49,
+     "text": "Volumi bassi e lontano dalla partita, mai il giorno prima. Progressione: lento in piedi, push press, push jerk. Coi carichi pesanti, fasce ai polsi."
+    },
+    {
+     "who": "L",
+     "start": 78.43,
+     "text": "Regola d'oro: qualità prima del carico."
+    }
+   ]
+  }
+ }
+}

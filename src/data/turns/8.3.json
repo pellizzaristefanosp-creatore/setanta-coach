@@ -1,0 +1,109 @@
+{
+ "code": "8.3",
+ "turns": [
+  {
+   "part": 0,
+   "line": 3,
+   "question": "Tra le varianti dello slancio, quale fase cambia di più da una all'altra?",
+   "options": [
+    "Il dip: più profondo in alcune, più corto in altre",
+    "Il drive: più lento quando i piedi atterrano larghi",
+    "La ricezione: cosa fanno i piedi e quanto scendi",
+    "Il ritmo: una pausa lunga tra dip e drive"
+   ],
+   "answer": 2,
+   "why": "Rack, dip corto e verticale e drive esplosivo sono la base comune: le varianti si distinguono per come ricevi il bilanciere sopra la testa."
+  },
+  {
+   "part": 1,
+   "line": 9,
+   "question": "Come scegli quale piede mettere avanti nello split jerk?",
+   "options": [
+    "Spingi l'atleta da dietro e guardi quale piede avanza da solo",
+    "Metti avanti sempre il piede con cui l'atleta calcia",
+    "Fai saltare l'atleta e guardi su quale piede atterra",
+    "Scegli il piede più forte, misurato con un affondo pesante"
+   ],
+   "answer": 0,
+   "why": "Il piede che avanza da solo per non cadere è quello naturale; chi calcia con un piede spesso lo mette dietro, ma si prova sempre."
+  },
+  {
+   "part": 2,
+   "line": 3,
+   "question": "Perché nel recupero dello split jerk arretri prima il piede davanti?",
+   "options": [
+    "Così il peso va in avanti e il bilanciere sale più in alto",
+    "Così il piede dietro spinge e il recupero diventa più veloce",
+    "Così le braccia possono sbloccarsi un attimo e riposare",
+    "Così il corpo resta sotto il bilanciere e non lo perdi davanti"
+   ],
+   "answer": 3,
+   "why": "Se muovi prima il piede dietro, il peso scivola in avanti e il bilanciere lo segue; arretrando quello davanti resti sotto il carico."
+  },
+  {
+   "part": 3,
+   "line": 3,
+   "question": "Perché il power jerk è molto usato nella preparazione atletica?",
+   "options": [
+    "Permette di sollevare più carico di tutte le altre varianti",
+    "I piedi atterrano come da un salto, un gesto che l'atleta conosce",
+    "Riceve il bilanciere più in basso, quindi allena più mobilità",
+    "Offre la base più lunga e stabile con carichi molto alti"
+   ],
+   "answer": 1,
+   "why": "Si impara presto perché sfrutta un atterraggio già noto e allena spinta verticale e ricezione rapida; al calciatore il carico massimo non serve."
+  },
+  {
+   "part": 4,
+   "line": 3,
+   "question": "Che vantaggio ha la spinta dietro la nuca rispetto a quella davanti?",
+   "options": [
+    "Le spalle lavorano più comode, quindi va bene a tutti",
+    "Si possono usare carichi molto più alti senza rischi",
+    "Il viso non ostacola: il bilanciere sale dritto sopra la base",
+    "Il dip diventa più profondo e quindi più potente"
+   ],
+   "answer": 2,
+   "why": "Senza dover togliere la testa la traiettoria resta verticale: per questo insegna incastro e tempismo, ma chiede spalle e torace mobili."
+  },
+  {
+   "part": 5,
+   "line": 3,
+   "question": "A cosa serve il jerk dip squat, se il bilanciere non va sopra la testa?",
+   "options": [
+    "A rendere più rapida la ricezione del bilanciere in alto",
+    "A tenere il busto dritto e rigido nel dip sotto carico",
+    "Ad allenare la tripla estensione con un drive esplosivo",
+    "A migliorare la mobilità delle spalle per la ricezione"
+   ],
+   "answer": 1,
+   "why": "Isola la parte che di solito cede: con peso sui talloni e ginocchia avanti l'atleta impara a non crollare in avanti nel dip."
+  },
+  {
+   "part": 6,
+   "line": 3,
+   "question": "Con che criterio scegli la variante dello slancio per un calciatore?",
+   "options": [
+    "Il rapporto tra il beneficio e il tempo per impararla",
+    "La variante che permette di sollevare il carico più alto",
+    "La variante usata più spesso dai pesisti in gara",
+    "La variante più complessa, perché stimola di più"
+   ],
+   "answer": 0,
+   "why": "L'obiettivo è la potenza, non una gara di pesistica: push press e power jerk si imparano in poche sedute e spesso bastano."
+  },
+  {
+   "part": 7,
+   "line": 9,
+   "question": "In che momento della seduta metti le varianti dello slancio, e quando ti fermi?",
+   "options": [
+    "Alla fine, dopo la forza, e ti fermi al cedimento",
+    "A metà seduta, e ti fermi quando senti bruciare",
+    "All'inizio, da freschi, e continui finché il carico sale",
+    "All'inizio, da freschi, e ti fermi quando la velocità cala"
+   ],
+   "answer": 3,
+   "why": "Sono gesti veloci e tecnici: servono freschezza e ripetizioni rapide. Quando la velocità cala, la spinta perde potenza e tecnica."
+  }
+ ]
+}

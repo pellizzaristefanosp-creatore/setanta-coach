@@ -1,0 +1,109 @@
+{
+ "code": "13.1",
+ "turns": [
+  {
+   "part": 0,
+   "line": 7,
+   "question": "Come sono divisi i punti tra le tre parti dell'esame pratico?",
+   "options": [
+    "Checklist 30, aree di miglioramento 35, correttivi 35",
+    "Checklist 60, aree di miglioramento 20, correttivi 20",
+    "Checklist 40, aree di miglioramento 30, correttivi 30",
+    "Checklist 20, aree di miglioramento 40, correttivi 40"
+   ],
+   "answer": 1,
+   "why": "Ogni criterio giudicato come il correttore vale 2 punti: 30 criteri fanno 60. Guardare bene il video pesa più delle parti scritte."
+  },
+  {
+   "part": 1,
+   "line": 8,
+   "question": "Perché conviene consegnare il 23 dicembre, se la scadenza è il 27?",
+   "options": [
+    "Perché Turnitin controlla il plagio solo fino al 23",
+    "Perché chi consegna prima riceve un voto più alto",
+    "Perché dopo il 23 il caricamento su Turnitin chiude",
+    "Per avere margine se sotto Natale qualcosa va storto"
+   ],
+   "answer": 3,
+   "why": "La scadenza vera è il 27 alle 23:59: i quattro giorni prima servono contro imprevisti come internet, file che non si aprono o partite spostate."
+  },
+  {
+   "part": 2,
+   "line": 3,
+   "question": "Perché il video della girata va guardato a velocità 0,25 e con la pausa?",
+   "options": [
+    "Perché dura poco più di un secondo e a velocità normale perdi i dettagli",
+    "Perché il correttore controlla quante volte hai rallentato il video",
+    "Perché al rallentatore l'atleta sembra più tecnico e prendi più punti",
+    "Perché così basta una sola visione per giudicare tutti i criteri"
+   ],
+   "answer": 0,
+   "why": "La girata è un lampo: rallentando e fermando l'immagine guardi una fase per volta e giudichi ogni criterio con precisione."
+  },
+  {
+   "part": 3,
+   "line": 1,
+   "question": "Se l'atleta rispetta quasi tutto un criterio ma manca un dettaglio, che voto dai?",
+   "options": [
+    "Uno, perché conta l'impressione generale",
+    "Mezzo punto, spiegato nella motivazione",
+    "Zero, perché non esistono mezzi punti",
+    "Zero solo se il dettaglio tocca la sicurezza"
+   ],
+   "answer": 2,
+   "why": "Il criterio è soddisfatto solo se c'è ogni pezzo: nel criterio 25, se le braccia non sono parallele al pavimento il voto è 0."
+  },
+  {
+   "part": 4,
+   "line": 5,
+   "question": "Se un errore nella prima tirata ne provoca un altro in ricezione, quale scegli come area?",
+   "options": [
+    "La causa, cioè l'errore nella prima tirata",
+    "L'effetto, perché in ricezione si vede di più",
+    "Entrambi, contandoli come due aree separate",
+    "Nessuno dei due, perché sono collegati"
+   ],
+   "answer": 0,
+   "why": "Se il bilanciere si allontana nella prima tirata, la ricezione in avanti ne è la conseguenza: lavorando sulla causa a monte sistemi anche l'effetto."
+  },
+  {
+   "part": 5,
+   "line": 1,
+   "question": "Quale formula ti aiuta a scrivere una strategia correttiva completa?",
+   "options": [
+    "Esercizio, più fonte scientifica, più diagnosi della causa",
+    "Errore, più criterio violato, più possibili cause",
+    "Esercizio, più video di esempio, più giudizio del coach",
+    "Esercizio, più variabili acute, più istruzioni tecniche"
+   ],
+   "answer": 3,
+   "why": "Il massimo nei correttivi chiede l'esercizio che colpisce l'errore, con serie, ripetizioni, carico e recupero, e i cue da dire all'atleta."
+  },
+  {
+   "part": 6,
+   "line": 3,
+   "question": "Perché controlli autori, anno e rivista su PubMed prima di citare uno studio?",
+   "options": [
+    "Perché Turnitin accetta solo fonti presenti su PubMed",
+    "Perché senza PubMed la fonte non conta per il voto",
+    "Perché una citazione sbagliata fa peggio di nessuna",
+    "Perché il manuale NSCA non vale come fonte d'esame"
+   ],
+   "answer": 2,
+   "why": "Le evidenze alzano il voto solo se sono giuste: una citazione con dati sbagliati toglie credibilità invece di sostenere le tue aree."
+  },
+  {
+   "part": 7,
+   "line": 11,
+   "question": "Se salti una tappa del piano di studio, cosa fai?",
+   "options": [
+    "Salti anche la successiva per recuperare il tempo",
+    "Sposti la successiva di un giorno e vai avanti",
+    "Ricominci il piano dal primo giorno",
+    "Rimandi tutto al 27, tanto c'è la riserva"
+   ],
+   "answer": 1,
+   "why": "Il piano divide il lavoro in pezzi piccoli: uno slittamento di un giorno non lo rompe, mentre il 27 alle 23:59 resta solo una riserva."
+  }
+ ]
+}

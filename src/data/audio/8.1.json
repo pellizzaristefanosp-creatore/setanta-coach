@@ -1,0 +1,644 @@
+{
+ "code": "8.1",
+ "parts": {
+  "0": {
+   "src": "/audio/8.1/1.mp3",
+   "duration": 93.1,
+   "lines": [
+    {
+     "who": "M",
+     "start": 0,
+     "text": "Allora Luca, oggi la girata, in inglese power clean: il bilanciere va da terra alle spalle in un solo gesto esplosivo."
+    },
+    {
+     "who": "L",
+     "start": 9.34,
+     "text": "E perché si chiama \"power\"?"
+    },
+    {
+     "who": "M",
+     "start": 11.72,
+     "text": "Perché la ricevi in alto, in circa un quarto di squat, senza scendere in squat completo. È un esercizio di potenza: allena la tripla estensione di anche, ginocchia e caviglie."
+    },
+    {
+     "who": "L",
+     "start": 23.62,
+     "text": "La spinta dello scatto e del salto di testa!"
+    },
+    {
+     "who": "M",
+     "start": 26.97,
+     "text": "Proprio quella. Ma all'esame non la fai tu: la guardi in un video e la giudichi con i trenta criteri tecnici della NSCA."
+    },
+    {
+     "who": "L",
+     "start": 35.76,
+     "text": "E come si dà il voto?"
+    },
+    {
+     "who": "M",
+     "start": 37.91,
+     "text": "Uno se l'atleta rispetta il criterio, zero se non lo rispetta. Poi scrivi il totale, come la pagella di una partita rivista al video."
+    },
+    {
+     "who": "L",
+     "start": 47.59,
+     "text": "I trenta punti sono tutti in fila?"
+    },
+    {
+     "who": "M",
+     "start": 50.37,
+     "text": "Divisi in sei fasi. Partenza, da uno a sei. Prima tirata, da sette a nove. Transizione, da dieci a tredici."
+    },
+    {
+     "who": "L",
+     "start": 60.99,
+     "text": "E poi?"
+    },
+    {
+     "who": "M",
+     "start": 62.33,
+     "text": "Seconda tirata, da quattordici a ventuno. Ricezione, da ventidue a ventisette. Discesa e reset, da ventotto a trenta."
+    },
+    {
+     "who": "L",
+     "start": 72.87,
+     "text": "E quanto pesa la checklist all'esame?"
+    },
+    {
+     "who": "M",
+     "start": 75.8,
+     "text": "Sessanta punti: due per ogni criterio giudicato nel modo giusto. Alla fine vediamo errori, cause e correttivi, per le parti a) e b)."
+    },
+    {
+     "who": "L",
+     "start": 86.42,
+     "text": "Quindi: sei fasi, trenta criteri, uno o zero... e il voto lo prendo io se giudico bene."
+    }
+   ]
+  },
+  "1": {
+   "src": "/audio/8.1/2.mp3",
+   "duration": 83.5,
+   "lines": [
+    {
+     "who": "M",
+     "start": 0,
+     "text": "Tutto parte da terra: se la partenza è sbagliata, il resto si rompe. Criterio uno: piedi tra la larghezza delle anche e quella delle spalle, punte un po' in fuori."
+    },
+    {
+     "who": "L",
+     "start": 11.43,
+     "text": "E le ginocchia?"
+    },
+    {
+     "who": "M",
+     "start": 12.93,
+     "text": "Allineate ai piedi. Nel video guardi se cadono verso l'interno."
+    },
+    {
+     "who": "L",
+     "start": 18.11,
+     "text": "Poi come mi accovaccio?"
+    },
+    {
+     "who": "M",
+     "start": 20.42,
+     "text": "Criterio due: anche più basse delle spalle, presa prona, larga come le spalle o poco di più. Criterio tre: braccia fuori dalle ginocchia, gomiti tesi e puntati in fuori."
+    },
+    {
+     "who": "L",
+     "start": 33.44,
+     "text": "E quanto sta lontano il bilanciere dagli stinchi?"
+    },
+    {
+     "who": "M",
+     "start": 36.63,
+     "text": "Criterio quattro: circa tre centimetri davanti agli stinchi, sopra il centro del piede. Il cinque: ogni ripetizione parte dalla stessa posizione."
+    },
+    {
+     "who": "L",
+     "start": 47.82,
+     "text": "Ma un difensore alto e un'ala bassa partono uguali?"
+    },
+    {
+     "who": "M",
+     "start": 52.04,
+     "text": "No, ed è il criterio sei: gli angoli dipendono dalla lunghezza dei segmenti e dalla mobilità di caviglie e anche. Coi femori lunghi il busto è più inclinato."
+    },
+    {
+     "who": "L",
+     "start": 64.12,
+     "text": "Quindi non è un errore."
+    },
+    {
+     "who": "M",
+     "start": 66.43,
+     "text": "Lo diventa se la schiena si arrotonda o se le anche sono più alte delle spalle."
+    },
+    {
+     "who": "L",
+     "start": 71.85,
+     "text": "E come li guardo, questi sei punti?"
+    },
+    {
+     "who": "M",
+     "start": 74.78,
+     "text": "Video di lato, fermato un attimo prima che il bilanciere si stacchi da terra. Come sul dischetto: se l'appoggio è sbagliato, il tiro parte storto."
+    }
+   ]
+  },
+  "2": {
+   "src": "/audio/8.1/3.mp3",
+   "duration": 82.1,
+   "lines": [
+    {
+     "who": "M",
+     "start": 0,
+     "text": "La prima tirata porta il bilanciere da terra alle ginocchia. Secondo te, è la fase più veloce?"
+    },
+    {
+     "who": "L",
+     "start": 7.63,
+     "text": "Direi di sì... si tira forte subito?"
+    },
+    {
+     "who": "M",
+     "start": 11.14,
+     "text": "No, è la fase del controllo. Criterio sette: estendi con forza anche e ginocchia insieme, e l'angolo del busto col pavimento resta costante."
+    },
+    {
+     "who": "L",
+     "start": 21.94,
+     "text": "Quindi le anche non devono scappare su?"
+    },
+    {
+     "who": "M",
+     "start": 24.98,
+     "text": "Esatto: mai prima delle spalle, né più veloci. Schiena neutra o un po' arcuata. È il criterio che prende zero più spesso."
+    },
+    {
+     "who": "L",
+     "start": 34.42,
+     "text": "E se le anche scattano prima?"
+    },
+    {
+     "who": "M",
+     "start": 36.73,
+     "text": "Il busto si piega in avanti, la schiena lavora male e la seconda tirata perde forza."
+    },
+    {
+     "who": "L",
+     "start": 42.8,
+     "text": "E le braccia, tirano?"
+    },
+    {
+     "who": "M",
+     "start": 45.18,
+     "text": "Criterio otto: gomiti sempre tesi, testa in linea con la colonna, spalle sopra il bilanciere o poco davanti. Le braccia sono corde: tengono, non tirano."
+    },
+    {
+     "who": "L",
+     "start": 58.2,
+     "text": "E il nove?"
+    },
+    {
+     "who": "M",
+     "start": 59.63,
+     "text": "Bilanciere vicinissimo agli stinchi, che sale quasi in verticale. Se va avanti, l'atleta perde l'equilibrio verso le punte e deve correggere dopo."
+    },
+    {
+     "who": "L",
+     "start": 69.77,
+     "text": "Come lo vedo nel video?"
+    },
+    {
+     "who": "M",
+     "start": 71.77,
+     "text": "Di lato, al rallentatore, nell'istante del distacco. Immagina una linea spalla-anca: se resta inclinata uguale fino al ginocchio, il sette vale uno."
+    }
+   ]
+  },
+  "3": {
+   "src": "/audio/8.1/4.mp3",
+   "duration": 71.4,
+   "lines": [
+    {
+     "who": "L",
+     "start": 0,
+     "text": "Il bilanciere ha passato le ginocchia. E adesso?"
+    },
+    {
+     "who": "M",
+     "start": 3.75,
+     "text": "Transizione, il ponte tra le due tirate. In inglese scoop, o doppia flessione del ginocchio."
+    },
+    {
+     "who": "L",
+     "start": 11.18,
+     "text": "Doppia flessione? Ma le ginocchia non le avevo appena distese?"
+    },
+    {
+     "who": "M",
+     "start": 15.5,
+     "text": "Sì, e ora le ripieghi un poco. Criterio dieci: anche avanti, cosce contro il bilanciere, ginocchia sotto la sbarra."
+    },
+    {
+     "who": "L",
+     "start": 24.83,
+     "text": "E il peso dove va?"
+    },
+    {
+     "who": "M",
+     "start": 26.98,
+     "text": "Criterio undici: avanti verso il centro dei piedi, ma talloni a terra. Dodici: schiena neutra, gomiti tesi in fuori, spalle sopra il bilanciere, testa in linea."
+    },
+    {
+     "who": "L",
+     "start": 40.5,
+     "text": "E il tredici?"
+    },
+    {
+     "who": "M",
+     "start": 41.92,
+     "text": "Alla fine della transizione sei pronto per la seconda tirata, la fase di potenza."
+    },
+    {
+     "who": "L",
+     "start": 47.52,
+     "text": "Ma a che serve questa piegata?"
+    },
+    {
+     "who": "M",
+     "start": 50.07,
+     "text": "Rimette le gambe in posizione forte e sfrutta il ciclo allungamento accorciamento. Come la piccola caricata prima del colpo di testa."
+    },
+    {
+     "who": "L",
+     "start": 58.46,
+     "text": "Si vede bene nel video?"
+    },
+    {
+     "who": "M",
+     "start": 60.38,
+     "text": "Male, è velocissima: serve il rallentatore. Errori tipici: saltarla e tirare con la schiena, o alzare i talloni troppo presto. Lì l'undici vale zero."
+    }
+   ]
+  },
+  "4": {
+   "src": "/audio/8.1/5.mp3",
+   "duration": 81.7,
+   "lines": [
+    {
+     "who": "M",
+     "start": 0,
+     "text": "Eccoci alla fase di potenza. Criterio quattordici: con il bilanciere tra ginocchia e metà coscia, estendi rapido e forte anche, ginocchia e caviglie."
+    },
+    {
+     "who": "L",
+     "start": 10.62,
+     "text": "La tripla estensione!"
+    },
+    {
+     "who": "M",
+     "start": 12.77,
+     "text": "Esatto. Quindici: bilanciere vicinissimo al busto. Sedici: spalle sopra la sbarra e gomiti tesi il più a lungo possibile."
+    },
+    {
+     "who": "L",
+     "start": 23.49,
+     "text": "E quando le gambe sono tutte distese?"
+    },
+    {
+     "who": "M",
+     "start": 26.19,
+     "text": "Diciassette: subito la scrollata delle spalle, lo shrug. Diciotto: durante lo shrug i gomiti restano tesi e in fuori."
+    },
+    {
+     "who": "L",
+     "start": 36.1,
+     "text": "Allora quando si piegano le braccia?"
+    },
+    {
+     "who": "M",
+     "start": 39.14,
+     "text": "Secondo te?"
+    },
+    {
+     "who": "L",
+     "start": 41.41,
+     "text": "Quando le spalle sono al punto più alto?"
+    },
+    {
+     "who": "M",
+     "start": 44.45,
+     "text": "Giusto, criterio diciannove: pieghi i gomiti per tirarti sotto. Venti: continui a tirare, gomiti in alto e in fuori, il più a lungo possibile."
+    },
+    {
+     "who": "L",
+     "start": 56.11,
+     "text": "E il ventuno?"
+    },
+    {
+     "who": "M",
+     "start": 57.54,
+     "text": "Busto dritto o un po' iperesteso, e i piedi possono staccarsi. Ordine: gambe, spalle, braccia. Se le braccia si piegano prima, tira di bicipiti e perde potenza."
+    },
+    {
+     "who": "L",
+     "start": 70.08,
+     "text": "Come il tiro al volo: il piede arriva per ultimo."
+    },
+    {
+     "who": "M",
+     "start": 73.67,
+     "text": "Proprio. Di lato guardi la tripla estensione, di fronte i gomiti. Otto criteri, sedici punti: uno alla volta."
+    }
+   ]
+  },
+  "5": {
+   "src": "/audio/8.1/6.mp3",
+   "duration": 80.6,
+   "lines": [
+    {
+     "who": "M",
+     "start": 0,
+     "text": "Nella ricezione ti metti sotto il bilanciere. Criterio ventidue: finisce sui deltoidi anteriori e sulle clavicole, come nel front squat."
+    },
+    {
+     "who": "L",
+     "start": 9.99,
+     "text": "E come ci arriva?"
+    },
+    {
+     "who": "M",
+     "start": 11.91,
+     "text": "Ventitré: al punto più alto ruoti braccia e mani attorno e sotto la sbarra, e pieghi anche e ginocchia in un quarto di squat."
+    },
+    {
+     "who": "L",
+     "start": 20.77,
+     "text": "E i piedi?"
+    },
+    {
+     "who": "M",
+     "start": 22.04,
+     "text": "Ventiquattro: tornano a terra un po' più larghi della partenza. Un po', non tanto."
+    },
+    {
+     "who": "L",
+     "start": 28.81,
+     "text": "Il venticinque è quello lungo, vero?"
+    },
+    {
+     "who": "M",
+     "start": 31.75,
+     "text": "Lunghissimo. Testa avanti, collo neutro, polsi iperestesi, gomiti flessi, braccia parallele al pavimento, schiena neutra, piedi piatti, peso a metà piede."
+    },
+    {
+     "who": "L",
+     "start": 45.97,
+     "text": "E se manca un pezzo?"
+    },
+    {
+     "who": "M",
+     "start": 47.81,
+     "text": "Vale zero. Ventisei: busto quasi dritto, spalle poco davanti ai glutei, così il bilanciere sta sopra il centro di gravità."
+    },
+    {
+     "who": "L",
+     "start": 57.72,
+     "text": "E poi mi rialzo."
+    },
+    {
+     "who": "M",
+     "start": 59.79,
+     "text": "Criterio ventisette: con controllo ed equilibrio, estendi fino in piedi. Come uno stop di petto: ammortizzi e la palla resta lì."
+    },
+    {
+     "who": "L",
+     "start": 68.97,
+     "text": "Gli errori da cercare?"
+    },
+    {
+     "who": "M",
+     "start": 70.97,
+     "text": "Gomiti bassi, bilanciere sulle mani invece che sulle spalle, talloni alzati, busto in avanti. Di lato guardi il busto, di fronte i piedi."
+    }
+   ]
+  },
+  "6": {
+   "src": "/audio/8.1/7.mp3",
+   "duration": 79.7,
+   "lines": [
+    {
+     "who": "L",
+     "start": 0,
+     "text": "Sono in piedi con il bilanciere sulle spalle. Ripetizione finita?"
+    },
+    {
+     "who": "M",
+     "start": 4.71,
+     "text": "Non ancora. Gli ultimi tre criteri dicono come lo riporti giù, e all'esame valgono sei punti."
+    },
+    {
+     "who": "L",
+     "start": 11.75,
+     "text": "Allora, criterio ventotto?"
+    },
+    {
+     "who": "M",
+     "start": 14.14,
+     "text": "Ruoti le braccia portando i gomiti indietro, stacchi il bilanciere e lo abbassi piano fino alle cosce, piegando un poco anche e ginocchia. Secondo te, perché le pieghi?"
+    },
+    {
+     "who": "L",
+     "start": 26.26,
+     "text": "Per ammortizzare il colpo?"
+    },
+    {
+     "who": "M",
+     "start": 28.49,
+     "text": "Esatto. Ventinove: anche e ginocchia si piegano lente, allo stesso ritmo, busto dritto, bilanciere a terra controllato. Trenta: rimetti a posto bilanciere e corpo."
+    },
+    {
+     "who": "L",
+     "start": 42.55,
+     "text": "Che riporta al criterio cinque: stessa partenza a ogni ripetizione."
+    },
+    {
+     "who": "M",
+     "start": 47.73,
+     "text": "Bravo. Dai zero se lo lascia cadere, se scende con la schiena curva o se riparte senza sistemare piedi e presa."
+    },
+    {
+     "who": "L",
+     "start": 56.21,
+     "text": "Ma in palestra tutti lo lasciano cadere, coi dischi in gomma!"
+    },
+    {
+     "who": "M",
+     "start": 60.61,
+     "text": "La checklist NSCA descrive la discesa controllata. Giudichi sulla checklist, non sull'abitudine della palestra."
+    },
+    {
+     "who": "L",
+     "start": 69.08,
+     "text": "E se il video si ferma prima della discesa?"
+    },
+    {
+     "who": "M",
+     "start": 72.36,
+     "text": "Lo scrivi nella motivazione. Come il defaticamento: non conta solo partire forte, conta anche fermarsi bene."
+    }
+   ]
+  },
+  "7": {
+   "src": "/audio/8.1/8.mp3",
+   "duration": 91.1,
+   "lines": [
+    {
+     "who": "M",
+     "start": 0,
+     "text": "Parte a) dell'esame: dici l'errore, perché conta e da cosa può dipendere. Primo: anche che salgono prima delle spalle, criterio sette."
+    },
+    {
+     "who": "L",
+     "start": 10.72,
+     "text": "Da cosa dipende?"
+    },
+    {
+     "who": "M",
+     "start": 12.64,
+     "text": "Quadricipiti deboli rispetto alla catena posteriore, poca mobilità di caviglia o anca, o voler strappare il bilanciere da terra."
+    },
+    {
+     "who": "L",
+     "start": 21.19,
+     "text": "E il bilanciere che si allontana dagli stinchi?"
+    },
+    {
+     "who": "M",
+     "start": 24.13,
+     "text": "Criteri quattro e nove: partenza troppo avanti, peso sulle punte, dorsali poco attivi."
+    },
+    {
+     "who": "L",
+     "start": 31.79,
+     "text": "Braccia che si piegano presto?"
+    },
+    {
+     "who": "M",
+     "start": 34.18,
+     "text": "Sedici e diciotto: abitudine a tirare di braccia, poca fiducia nelle gambe, sequenza non imparata bene."
+    },
+    {
+     "who": "L",
+     "start": 42.73,
+     "text": "E la tripla estensione a metà?"
+    },
+    {
+     "who": "M",
+     "start": 44.88,
+     "text": "Quattordici e ventuno: fretta di andare sotto, poca potenza, carico troppo alto, fatica. Gomiti bassi, criterio venticinque: poca mobilità di polsi, dorsali, tricipiti e toracica."
+    },
+    {
+     "who": "L",
+     "start": 59.68,
+     "text": "E i piedi che atterrano troppo larghi?"
+    },
+    {
+     "who": "M",
+     "start": 62.22,
+     "text": "Ventiquattro: ricezione insicura o abitudine sbagliata. Ricezione morbida o in avanti, venticinque e ventisei: bilanciere lontano, peso sulle punte, poca forza nel front squat."
+    },
+    {
+     "who": "L",
+     "start": 76.37,
+     "text": "Tante cause... come scelgo?"
+    },
+    {
+     "who": "M",
+     "start": 79.48,
+     "text": "Cinque famiglie: mobilità, forza, coordinazione, fatica e apprendimento. Scegli quella che il video ti suggerisce, e con prudenza: \"può dipendere da\"."
+    }
+   ]
+  },
+  "8": {
+   "src": "/audio/8.1/9.mp3",
+   "duration": 89.7,
+   "lines": [
+    {
+     "who": "M",
+     "start": 0,
+     "text": "Parte b): ogni correttivo ha tre pezzi. Esercizio, variabili acute e istruzione tecnica."
+    },
+    {
+     "who": "L",
+     "start": 7.82,
+     "text": "Quante serie per la potenza?"
+    },
+    {
+     "who": "M",
+     "start": 10.13,
+     "text": "La NSCA dice da tre a cinque serie da una a cinque ripetizioni, recuperi da due a cinque minuti. Per la tecnica carichi leggeri, tre-cinque serie da due-tre."
+    },
+    {
+     "who": "L",
+     "start": 22.37,
+     "text": "E per le anche che salgono prima?"
+    },
+    {
+     "who": "M",
+     "start": 24.75,
+     "text": "Stacco da girata o stacco rumeno, tre-quattro serie da tre-cinque: \"spingi il pavimento, petto e anche salgono insieme\"."
+    },
+    {
+     "who": "L",
+     "start": 33.46,
+     "text": "E le braccia che si piegano presto?"
+    },
+    {
+     "who": "M",
+     "start": 35.85,
+     "text": "Hang power clean da sopra il ginocchio e high pull: \"braccia come corde, prima le gambe, poi le spalle\". Bilanciere lontano? Clean pull con pausa sotto il ginocchio."
+    },
+    {
+     "who": "L",
+     "start": 48.09,
+     "text": "E la tripla estensione incompleta?"
+    },
+    {
+     "who": "M",
+     "start": 50.63,
+     "text": "Clean pull, anche più pesante della girata perché non devi riceverlo: \"salta col bilanciere, finisci sulle punte\"."
+    },
+    {
+     "who": "L",
+     "start": 59.03,
+     "text": "Gomiti bassi e ricezione lenta?"
+    },
+    {
+     "who": "M",
+     "start": 61.73,
+     "text": "Mobilità di polsi e dorsali e front squat: \"gomiti in alto\". Ricezione lenta: muscle clean e tall clean, \"tirati sotto veloce, piedi piatti\"."
+    },
+    {
+     "who": "L",
+     "start": 73.23,
+     "text": "E in che ordine la insegno?"
+    },
+    {
+     "who": "M",
+     "start": 76.01,
+     "text": "Dall'alto verso il basso: sopra il ginocchio, poi sotto, poi da terra. Recupero completo: la fatica rovina la tecnica."
+    },
+    {
+     "who": "L",
+     "start": 85.53,
+     "text": "Come il tiro a giro: prima da fermo, poi in corsa, poi in partita."
+    }
+   ]
+  }
+ }
+}
