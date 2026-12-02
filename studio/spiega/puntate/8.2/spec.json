@@ -1,0 +1,29 @@
+{
+ "titolo": "Push press o push jerk?",
+ "battute": [
+  {"id": "s1", "chi": "STE", "scena": "palestra", "gesto": "think", "testo": "[curious] Pròf, push press e push jerk: stesso dip, stessa spinta di gambe. Allora perché due nomi?"},
+  {"id": "p1", "chi": "PROF", "scena": "lavagna", "gesto": "explain", "testo": "Fino al drive sono gemelli. Poi le strade si dividono."},
+  {"id": "p2", "chi": "PROF", "scena": "lavagna", "gesto": "point", "testo": "Nel push press le gambe restano tese e i piedi piatti: sono le braccia a finire, fino a braccia bloccate."},
+  {"id": "s2", "chi": "STE", "scena": "lavagna", "gesto": "think", "testo": "E nel push jerk?"},
+  {"id": "p3", "chi": "PROF", "scena": "lavagna", "gesto": "point", "testo": "Ripieghi subito le ginocchia e scendi sotto mentre il bilanciere sale. Lo ricevi a braccia bloccate, in un quarto di squat."},
+  {"id": "s3", "chi": "STE", "scena": "lavagna", "gesto": "surprise", "testo": "[surprised] Quindi le braccia spingono me verso il basso, non il bilanciere verso l'alto?"},
+  {"id": "p4", "chi": "PROF", "scena": "lavagna", "gesto": "explain", "testo": "[warmly] Esatto. Il bilanciere sale meno, così sollevi di più. Ma serve più tecnica: per te, prima il push press."},
+  {"id": "s4", "chi": "STE", "scena": "palestra", "gesto": "shrug", "testo": "[dry] Prima il push press, poi il push jerk. Insomma, prima impari a spingere, poi a scappare sotto."}
+ ],
+ "lavagna": [
+  {"tipo": "parola", "testo": "La spinta", "sotto": "Dip e drive uguali, poi si cambia", "quando": {"battuta": "p1", "parola": "drive"}},
+  {"tipo": "confronto", "titolo": "Dopo il drive", "quando": {"battuta": "p1", "parola": "strade"},
+   "colonne": [
+    {"titolo": "Push press", "icona": "⬆️", "voci": ["Gambe tese, piedi piatti", "Le braccia finiscono il lavoro"], "battuta": "p2", "parola": "push press"},
+    {"titolo": "Push jerk", "icona": "⬇️", "voci": ["Ginocchia ripiegate subito", "Quarto di squat, braccia bloccate"], "battuta": "p3", "parola": "ripieghi subito"}
+   ]}
+ ],
+ "reazioni": [
+  {"chi": "STE", "gesto": "surprise", "quando": {"battuta": "p3", "parola": "scendi sotto"}}
+ ],
+ "finale": "Prima spingi, poi scendi",
+ "code": "8.2",
+ "part": 4,
+ "fonte": "Lezione 8.2",
+ "semplificato": true
+}

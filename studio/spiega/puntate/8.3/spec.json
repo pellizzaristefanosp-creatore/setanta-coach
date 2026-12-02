@@ -1,0 +1,102 @@
+{
+ "titolo": "Split o power jerk?",
+ "battute": [
+  {
+   "id": "s1",
+   "chi": "STE",
+   "scena": "palestra",
+   "gesto": "think",
+   "testo": "[curious] Pròf, split jerk o power jerk? Quello a forbice dei pesisti sembra più serio. Se lo faccio io, divento più esplosivo?"
+  },
+  {
+   "id": "p1",
+   "chi": "PROF",
+   "scena": "lavagna",
+   "gesto": "explain",
+   "testo": "Dipende da cosa ti serve. Nello split jerk le gambe vanno a forbice: base lunga e stabile, la variante dei pesisti in gara."
+  },
+  {
+   "id": "p2",
+   "chi": "PROF",
+   "scena": "lavagna",
+   "gesto": "point",
+   "testo": "Nel power jerk i piedi saltano di lato e ricevi in un quarto di squat. Atterri come da un salto, un gesto che conosci già."
+  },
+  {
+   "id": "s2",
+   "chi": "STE",
+   "scena": "lavagna",
+   "gesto": "think",
+   "testo": "[thoughtful] E lo split cosa ha in più, oltre all'aria da campione?"
+  },
+  {
+   "id": "p3",
+   "chi": "PROF",
+   "scena": "lavagna",
+   "gesto": "explain",
+   "testo": "Con carichi molto alti è più stabile. Ma la curva di apprendimento è più lunga: coordinazione dei piedi, recupero, equilibrio."
+  },
+  {
+   "id": "p4",
+   "chi": "PROF",
+   "scena": "lavagna",
+   "gesto": "point",
+   "testo": "[emphatic] Il tuo obiettivo è la potenza, non vincere una gara di pesistica. Push press e power jerk, spesso, bastano."
+  },
+  {
+   "id": "s3",
+   "chi": "STE",
+   "scena": "palestra",
+   "gesto": "shrug",
+   "testo": "[dry] Quindi un power jerk pulito batte uno split jerk sporco. Il bilanciere non dà punti per lo stile."
+  }
+ ],
+ "lavagna": [
+  {
+   "tipo": "confronto",
+   "titolo": "Quale jerk per il calciatore",
+   "quando": {
+    "battuta": "p1"
+   },
+   "colonne": [
+    {
+     "titolo": "Split jerk",
+     "icona": "✂️",
+     "voci": ["Gambe a forbice", "Base lunga e stabile", "Apprendimento più lungo"],
+     "battuta": "p1",
+     "parola": "split jerk"
+    },
+    {
+     "titolo": "Power jerk",
+     "icona": "🦘",
+     "voci": ["Piedi saltano di lato", "Ricevi in quarto di squat", "Spesso basta per la potenza"],
+     "battuta": "p2",
+     "parola": "power jerk"
+    }
+   ]
+  }
+ ],
+ "reazioni": [
+  {
+   "chi": "STE",
+   "gesto": "think",
+   "quando": {
+    "battuta": "p3",
+    "parola": "curva"
+   }
+  },
+  {
+   "chi": "STE",
+   "gesto": "surprise",
+   "quando": {
+    "battuta": "p4",
+    "parola": "spesso, bastano"
+   }
+  }
+ ],
+ "finale": "Pulito batte complicato",
+ "code": "8.3",
+ "part": 6,
+ "fonte": "Lezione 8.3",
+ "semplificato": true
+}

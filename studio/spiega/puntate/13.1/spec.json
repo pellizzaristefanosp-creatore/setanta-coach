@@ -1,0 +1,109 @@
+{
+ "titolo": "Come si vota l'esame",
+ "battute": [
+  {
+   "id": "s1",
+   "chi": "STE",
+   "scena": "palestra",
+   "gesto": "think",
+   "testo": "[curious] Pròf, all'esame pratico conviene scrivere pagine e pagine sui correttivi, così il correttore vede quanto ne so?"
+  },
+  {
+   "id": "p1",
+   "chi": "PROF",
+   "scena": "lavagna",
+   "gesto": "explain",
+   "testo": "Guarda come si vota. La checklist dei trenta criteri vale sessanta punti: due per ogni criterio giudicato nel modo giusto."
+  },
+  {
+   "id": "p2",
+   "chi": "PROF",
+   "scena": "lavagna",
+   "gesto": "point",
+   "testo": "Le quattro aree di miglioramento valgono venti punti. Le strategie correttive, altri venti."
+  },
+  {
+   "id": "s2",
+   "chi": "STE",
+   "scena": "lavagna",
+   "gesto": "surprise",
+   "testo": "[surprised] Quindi la checklist da sola è più di metà del voto?"
+  },
+  {
+   "id": "p3",
+   "chi": "PROF",
+   "scena": "lavagna",
+   "gesto": "explain",
+   "testo": "Esatto. Per passare serve il quaranta per cento; dal settanta per cento in su il voto è Eccellente."
+  },
+  {
+   "id": "p4",
+   "chi": "PROF",
+   "scena": "lavagna",
+   "gesto": "point",
+   "testo": "[serious] E nei correttivi il massimo arriva con serie, ripetizioni, carico, recupero e istruzioni tecniche. Guardare bene il video conta più di scrivere tanto."
+  },
+  {
+   "id": "s3",
+   "chi": "STE",
+   "scena": "palestra",
+   "gesto": "shrug",
+   "testo": "[dry] Allora prima guardo bene il video, poi scrivo. Il correttore non pesa i fogli."
+  }
+ ],
+ "lavagna": [
+  {
+   "tipo": "barre",
+   "titolo": "I punti dell'esame pratico",
+   "quando": {
+    "battuta": "p1"
+   },
+   "barre": [
+    {
+     "etichetta": "Checklist",
+     "cifra": "60 punti",
+     "valore": 60,
+     "battuta": "p1",
+     "parola": "sessanta punti"
+    },
+    {
+     "etichetta": "Aree di miglioramento",
+     "cifra": "20 punti",
+     "valore": 20,
+     "battuta": "p2",
+     "parola": "venti punti"
+    },
+    {
+     "etichetta": "Strategie correttive",
+     "cifra": "20 punti",
+     "valore": 20,
+     "battuta": "p2",
+     "parola": "altri venti"
+    }
+   ]
+  }
+ ],
+ "reazioni": [
+  {
+   "chi": "STE",
+   "gesto": "surprise",
+   "quando": {
+    "battuta": "p1",
+    "parola": "sessanta punti"
+   }
+  },
+  {
+   "chi": "STE",
+   "gesto": "think",
+   "quando": {
+    "battuta": "p3",
+    "parola": "settanta"
+   }
+  }
+ ],
+ "finale": "Prima guardi, poi scrivi",
+ "code": "13.1",
+ "part": 0,
+ "fonte": "Lezione 13.1",
+ "semplificato": true
+}

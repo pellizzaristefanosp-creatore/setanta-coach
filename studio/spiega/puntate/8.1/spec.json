@@ -1,0 +1,28 @@
+{
+ "titolo": "La girata in un gesto",
+ "battute": [
+  {"id": "s1", "chi": "STE", "scena": "palestra", "gesto": "think", "testo": "[curious] Pròf, all'esame devo giudicare la girata in un video. Ma va velocissima: cosa guardo?"},
+  {"id": "p1", "chi": "PROF", "scena": "lavagna", "gesto": "explain", "testo": "Da terra alle spalle in un solo gesto. Prima tirata: anche e spalle salgono insieme, e il bilanciere resta vicino agli stinchi."},
+  {"id": "s2", "chi": "STE", "scena": "lavagna", "gesto": "think", "testo": "E se le anche scattano su per prime?"},
+  {"id": "p2", "chi": "PROF", "scena": "lavagna", "gesto": "point", "testo": "[serious] Criterio sette a zero. Poi la tripla estensione: anche, ginocchia e caviglie si estendono rapide e forti, gomiti ancora tesi."},
+  {"id": "s3", "chi": "STE", "scena": "lavagna", "gesto": "surprise", "testo": "E le braccia quando entrano?"},
+  {"id": "p3", "chi": "PROF", "scena": "lavagna", "gesto": "explain", "testo": "Per ultime. Ruoti veloce braccia e mani sotto la sbarra, gomiti alti, e ricevi sulle spalle in un quarto di squat."},
+  {"id": "s4", "chi": "STE", "scena": "palestra", "gesto": "shrug", "testo": "[dry] Gambe, spalle, poi braccia. Le braccia sono come il centravanti: arrivano per ultime e vogliono pure la foto."}
+ ],
+ "lavagna": [
+  {"tipo": "parola", "testo": "Power clean", "sotto": "Da terra alle spalle, un gesto", "quando": {"battuta": "p1", "parola": "solo gesto"}},
+  {"tipo": "esercizio", "esercizio": "clean", "titolo": "I punti da guardare", "quando": {"battuta": "p1", "parola": "Prima tirata"},
+   "frecce": [
+    {"punto": "anca", "direzione": "su", "colore": "verde", "testo": "Insieme", "battuta": "p1", "parola": "anche e"},
+    {"punto": "mani", "direzione": "su", "colore": "verde", "testo": "Gomiti alti", "battuta": "p3", "parola": "gomiti alti"}
+   ]}
+ ],
+ "reazioni": [
+  {"chi": "STE", "gesto": "think", "quando": {"battuta": "p2", "parola": "tripla estensione"}}
+ ],
+ "finale": "Gambe, spalle, braccia",
+ "code": "8.1",
+ "part": 0,
+ "fonte": "Lezione 8.1",
+ "semplificato": true
+}
