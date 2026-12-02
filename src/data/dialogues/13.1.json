@@ -6,7 +6,7 @@
       "lines": [
         {
           "who": "M",
-          "text": "[cheerfully] Allora Ste, parliamo dell'esame pratico di Allenamento della Forza 2. È uno solo, e lo fai a casa."
+          "text": "[cheerfully] Allora, Ste, parliamo dell'esame pratico di Allenamento della Forza 2. È uno solo, e lo fai a casa."
         },
         {
           "who": "L",
@@ -79,11 +79,11 @@
         },
         {
           "who": "L",
-          "text": "[curious] Io lavoro sul Mac. Come faccio con il Word?"
+          "text": "[curious] Io lavoro sul Mac. Come faccio con Word?"
         },
         {
           "who": "M",
-          "text": "Apri il modello con Pages. Alla fine File, poi Esporta come, poi Word. E controlla che tabelle e numeri non si siano spostati."
+          "text": "Apri il modello con Pages. Alla fine scegli File, poi Esporta come, poi Word. E controlla che tabelle e numeri non si siano spostati."
         },
         {
           "who": "L",
@@ -144,7 +144,7 @@
         },
         {
           "who": "M",
-          "text": "No, la girata dura poco più di un secondo: vedresti solo un lampo. Metti zero virgola venticinque, un quarto, e usa la pausa."
+          "text": "No, la girata dura poco più di un secondo: vedresti solo un lampo. Metti la velocità a zero virgola venticinque, cioè un quarto, e usa la pausa."
         },
         {
           "who": "L",
@@ -266,7 +266,7 @@
         },
         {
           "who": "M",
-          "text": "Toglie molta prestazione? Anche che salgono prima delle spalle, braccia che tirano troppo presto, tripla estensione incompleta. Chi risponde sì viene prima."
+          "text": "Toglie molta prestazione? Per esempio: le anche che salgono prima delle spalle, le braccia che tirano troppo presto, la tripla estensione incompleta. Chi risponde sì viene prima."
         },
         {
           "who": "L",
@@ -335,7 +335,7 @@
         },
         {
           "who": "M",
-          "text": "Anche che salgono prima delle spalle, criterio sette. Stacco da girata con pausa di due secondi sotto il ginocchio, tre-quattro serie da tre, carico moderato, recupero due-tre minuti, due volte a settimana."
+          "text": "Le anche che salgono prima delle spalle, criterio sette. Stacco da girata con pausa di due secondi sotto il ginocchio: tre o quattro serie da tre, carico moderato, recupero di due o tre minuti, due volte a settimana."
         },
         {
           "who": "L",
@@ -351,7 +351,7 @@
         },
         {
           "who": "M",
-          "text": "Criterio venticinque: mobilità di polsi e dorsali prima della seduta, e front squat tre-quattro serie da tre-cinque. Cue: \"gomiti in alto, braccia parallele al pavimento\"."
+          "text": "Criterio venticinque: mobilità di polsi e dorsali prima della seduta, e front squat: tre o quattro serie da tre a cinque ripetizioni. Cue: \"gomiti in alto, braccia parallele al pavimento\"."
         },
         {
           "who": "L",
@@ -359,7 +359,7 @@
         },
         {
           "who": "M",
-          "text": "Poche ripetizioni, da tre a cinque serie e recuperi lunghi, da due a cinque minuti. Per la tecnica carichi leggeri, così ogni ripetizione resta pulita."
+          "text": "Da tre a cinque serie di poche ripetizioni, e recuperi lunghi: da due a cinque minuti. Per la tecnica carichi leggeri, così ogni ripetizione resta pulita."
         },
         {
           "who": "L",

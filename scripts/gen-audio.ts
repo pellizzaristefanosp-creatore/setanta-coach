@@ -40,7 +40,7 @@ async function tts(line: Line, out: string): Promise<void> {
     const res = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${VOICES[line.who]}?output_format=mp3_44100_128`, {
       method: "POST",
       headers: { "xi-api-key": "proxy-injected", "content-type": "application/json" },
-      body: JSON.stringify({ text: line.text, model_id: MODEL, language_code: "it" }),
+      body: JSON.stringify({ text: speak(line.text), model_id: MODEL, language_code: "it" }),
     });
     if (res.ok) {
       spent += Number(res.headers.get("character-cost") ?? 0);
@@ -59,6 +59,59 @@ async function tts(line: Line, out: string): Promise<void> {
 
 const clean = (t: string) => t.replace(/\[[^\]]*\]\s*/g, "").trim();
 
+// Solo per la voce: accento segnato sulle parole a rischio e "Ste" al posto di "Luca". Il testo a schermo resta pulito.
+const STRESS: Record<string, string> = {
+  bilanciere: "bilancière", criterio: "critèrio", criteri: "critèri", tecnica: "tècnica", tecniche: "tècniche", tecnico: "tècnico", tecnici: "tècnici",
+  carico: "càrico", carichi: "càrichi", recupero: "recùpero", recuperi: "recùperi", gomiti: "gómiti", angolo: "àngolo", angoli: "àngoli",
+  tricipiti: "tricìpiti", bicipiti: "bicìpiti", quadricipiti: "quadricìpiti", clavicole: "clavìcole", scapole: "scàpole", deltoidi: "deltòidi", glutei: "glùtei", femori: "fèmori", tibia: "tìbia",
+  rapido: "ràpido", subito: "sùbito", ultimo: "ùltimo", ultimi: "ùltimi", numero: "nùmero", numeri: "nùmeri", stabile: "stàbile", instabile: "instàbile", semplice: "sémplice",
+  classico: "clàssico", classica: "clàssica", elastico: "elàstico", ottimo: "òttimo", margine: "màrgine", plagio: "plàgio", modulo: "mòdulo", matricola: "matrìcola", video: "vìdeo",
+  pratica: "pràtica", pratico: "pràtico", pratiche: "pràtiche", regola: "règola", linea: "lìnea", atleta: "atlèta", atleti: "atlèti", esercizio: "esercìzio",
+  spingono: "spìngono", salgono: "sàlgono", tirano: "tìrano", piegano: "piègano", aprono: "àprono", ruotano: "ruòtano", allargano: "allàrgano", atterrano: "attèrrano", restano: "rèstano",
+  arrivano: "arrìvano", allenano: "allénano", valgono: "vàlgono", dicono: "dìcono", scattano: "scàttano", tornano: "tórnano", possono: "pòssono", formano: "fórmano", nascono: "nàscono",
+  cadono: "càdono", partono: "pàrtono", dipendono: "dipèndono", tengono: "tèngono", perdono: "pèrdono", saltano: "sàltano", usano: "ùsano", vengono: "vèngono", immagina: "immàgina", esplodi: "esplòdi",
+};
+const speak = (t: string) =>
+  t.replace(/\bLuca\b/g, "Ste").replace(/[A-Za-zàèéìòù]+/g, (w) => {
+    const r = STRESS[w.toLowerCase()];
+    if (!r) return w;
+    return w[0] === w[0]!.toUpperCase() ? r[0]!.toUpperCase() + r.slice(1) : r;
+  });
+const norm = (t: string) => clean(t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9 ]+/g, " ").split(/\s+/).filter(Boolean);
+/** quante parole del testo si ritrovano, in ordine, in quello che si sente (0–1) */
+function heard(text: string, said: string): number {
+  const a = norm(text), b = norm(said);
+  const dp = Array.from({ length: a.length + 1 }, () => new Array<number>(b.length + 1).fill(0));
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) dp[i]![j] = a[i - 1] === b[j - 1] ? dp[i - 1]![j - 1]! + 1 : Math.max(dp[i - 1]![j]!, dp[i]![j - 1]!);
+  return a.length ? dp[a.length]![b.length]! / a.length : 1;
+}
+async function transcribe(file: string): Promise<string> {
+  const form = new FormData();
+  form.set("model_id", "scribe_v1"); form.set("language_code", "it"); form.set("file", new Blob([readFileSync(file)], { type: "audio/mpeg" }), "a.mp3");
+  for (let attempt = 0; attempt < 4; attempt++) {
+    const res = await fetch("https://api.elevenlabs.io/v1/speech-to-text", { method: "POST", headers: { "xi-api-key": "proxy-injected" }, body: form });
+    if (res.ok) return ((await res.json()) as { text?: string }).text ?? "";
+    await new Promise((r) => setTimeout(r, 2000 * (attempt + 1)));
+  }
+  return "";
+}
+const CHECK = process.env.CHECK === "1";
+const weak: string[] = [];
+/** crea la battuta e, con CHECK=1, la riascolta: se le parole non tornano, riprova (al massimo 3 volte) e tiene la migliore */
+async function ttsChecked(line: Line, out: string, tag: string): Promise<void> {
+  if (!CHECK) return tts(line, out);
+  let best = -1;
+  for (let k = 0; k < 3; k++) {
+    const f = `${out}.try${k}.mp3`;
+    await tts(line, f);
+    const score = heard(line.text, await transcribe(f));
+    if (score > best) { best = score; writeFileSync(out, readFileSync(f)); }
+    rmSync(f, { force: true });
+    if (best >= 0.86) break;
+  }
+  if (best < 0.86) weak.push(`${tag} ${best.toFixed(2)} ${clean(line.text).slice(0, 70)}`);
+}
+
 async function makePart(code: string, part: number, lines: Line[]): Promise<AudioPart> {
   const dir = join(tmp, code, String(part));
   mkdirSync(dir, { recursive: true });
@@ -68,7 +121,7 @@ async function makePart(code: string, part: number, lines: Line[]): Promise<Audi
   for (let i = 0; i < lines.length; i++) {
     const line = lines[i]!;
     const f = join(dir, `${String(i).padStart(2, "0")}.mp3`);
-    if (!existsSync(f)) await tts(line, f);
+    if (!existsSync(f)) await ttsChecked(line, f, `${code} p${part} ${i}`);
     timed.push({ who: line.who, start: Math.round(t * 100) / 100, text: clean(line.text) });
     pieces.push(f);
     t += duration(f);
@@ -108,3 +161,4 @@ for (const code of codes) {
   if (Object.keys(manifest.parts).length === dialogue.parts.length) rmSync(join(tmp, code), { recursive: true, force: true });
 }
 console.log(`Fatto. Crediti usati: ${spent}`);
+if (weak.length) console.log("Battute da riascoltare:\n" + weak.join("\n"));
