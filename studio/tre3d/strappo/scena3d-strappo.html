@@ -215,7 +215,7 @@ const hipDot = new THREE.Mesh(new THREE.SphereGeometry(0.06, 20, 14), glow("#ff7
 const plateRing = [-0.78, 0.78].map((x) => { const r = new THREE.Mesh(new THREE.TorusGeometry(0.06, 0.007, 8, 32), glow("#58f0a0")); r.rotation.x = Math.PI / 2; r.renderOrder = 5; scene.add(r); return r; });
 
 /* ——— tempo della scena → tempo del video (prima a velocità vera, poi al rallentatore 0,3×) ——— */
-const T_IN = 1.0, V0 = 0.5, T_REPLAY = T_IN + (VEND - V0) + 0.5, RV0 = 0.8, RV1 = 2.4, SLOW = 0.3;
+const T_IN = 1.0, V0 = 0.5, T_REPLAY = T_IN + (VEND - V0) + 0.5, RV0 = 0.8, RV1 = 2.4, SLOW = 0.15;
 const vOf = (t) => t < T_IN ? V0 : t < T_REPLAY - 0.5 ? V0 + (t - T_IN) : t < T_REPLAY ? VEND : Math.min(RV1, RV0 + (t - T_REPLAY) * SLOW);
 window.DURATION = T_REPLAY + (RV1 - RV0) / SLOW + 0.4; window.TIMEMAP = { T_IN, V0, VEND, T_REPLAY, RV0, RV1, SLOW };
 const PHASES = [
@@ -256,7 +256,7 @@ function frame(t) {
   // scritte
   let ph = PHASES[0]; for (const p of PHASES) if (v >= p[0]) ph = p;
   if (ph[1] !== lastPhase) { lastPhase = ph[1]; $("phase").textContent = ph[1]; $("line").textContent = ph[2]; }
-  $("who").textContent = replay ? "AL RALLENTATORE · 0,3×" : "VELOCITÀ VERA";
+  $("who").textContent = replay ? "AL RALLENTATORE" : "VELOCITÀ VERA";
   $("num").textContent = `GINOCCHIO ${Math.round(Math.min(180, ang.knee))}° · ANCA ${Math.round(Math.min(180, ang.hip))}° · BUSTO ${Math.round(ang.trunk)}°`;
   dust.rotation.y = t * 0.03; dust.position.y = Math.sin(t * 0.4) * 0.05;
   camera.fov = cam.fov; camera.position.set(cam.x + Math.sin(t * 0.7) * 0.03, cam.y + Math.sin(t * 0.9) * 0.02, cam.z); camera.lookAt(0, cam.ty, 0); camera.updateProjectionMatrix();
