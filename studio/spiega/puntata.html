@@ -21,7 +21,8 @@ import * as exPallof from "../biomeccanica/pallof.js";
 import * as exSalto from "../biomeccanica/salto.js";
 import * as exStrappo from "../biomeccanica/strappo.js";
 import * as exTirata from "../biomeccanica/tirata.js";
-const EX = { hinge: exRdl, plank: exPlank, carry: exCarry, pallof: exPallof, tripla: exSalto, snatch: exStrappo, snatch_pull: exTirata };
+import * as exGirata from "../biomeccanica/girata.js";
+const EX = { hinge: exRdl, plank: exPlank, carry: exCarry, pallof: exPallof, tripla: exSalto, snatch: exStrappo, snatch_pull: exTirata, clean: exGirata };
 const exCanvas = document.createElement("canvas"); exCanvas.width = 720; exCanvas.height = 1280; const exG = exCanvas.getContext("2d");
 /** disegna l'esercizio vero nella lavagna: corretto, e l'errore nell'ultimo 40 % se il copione lo chiede */
 function drawExercise(e, t) {

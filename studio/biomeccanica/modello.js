@@ -47,7 +47,7 @@ export function chain(B, a) {
   const head = add(sh, dir(headA), L.headC);
   let elbow, wrist, hand, armA;
   if (a.mani) { // mani su un punto (bilanciere): gomito con la cinematica inversa, gomito alto e dietro
-    hand = a.mani; const u = L.uarm * (a.armKu ?? k), f = (L.farm + L.grip) * k; // armKu: braccio accorciato quando il gomito va di lato
+    hand = a.mani; const u = L.uarm * (a.armKu ?? k), f = (a.polsiEstesi ? L.farm : L.farm + L.grip) * k; // girata: polsi piegati indietro, la mano sta sulle spalle // armKu: braccio accorciato quando il gomito va di lato
     const dx = hand[0] - sh[0], dy = hand[1] - sh[1], d = Math.min(Math.hypot(dx, dy), u + f - 0.01);
     const base = Math.atan2(dy, dx), off = Math.acos(clamp((u * u + d * d - f * f) / (2 * u * d), -1, 1));
     const e1 = [sh[0] + Math.cos(base + off) * u, sh[1] + Math.sin(base + off) * u], e2 = [sh[0] + Math.cos(base - off) * u, sh[1] + Math.sin(base - off) * u];
@@ -55,7 +55,7 @@ export function chain(B, a) {
     // bilanciere sotto le spalle: gomito sopra il bilanciere con l'avambraccio il più verticale possibile (gomiti alti);
     // sopra le spalle: gomito dietro e sotto il bilanciere (rotazione e incastro)
     if (hand[1] < sh[1]) { const up = [e1, e2].filter((e) => e[1] > hand[1]); elbow = up.length ? up.reduce((b, e) => (Math.abs(e[0] - hand[0]) < Math.abs(b[0] - hand[0]) ? e : b)) : (e1[1] > e2[1] ? e1 : e2); }
-    else elbow = e1[0] < e2[0] ? e1 : e2;
+    else elbow = a.gomitiAvanti ? (e1[1] > e2[1] ? e1 : e2) : a.gomitiGiu ? (e1[1] < e2[1] ? e1 : e2) : e1[0] < e2[0] ? e1 : e2; // girata: gomiti avanti e alti (braccio parallelo al pavimento)
     wrist = [lerp(elbow[0], hand[0], L.farm / (L.farm + L.grip)), lerp(elbow[1], hand[1], L.farm / (L.farm + L.grip))];
     armA = Math.atan2(elbow[0] - sh[0], elbow[1] - sh[1]) / R;
   } else {
