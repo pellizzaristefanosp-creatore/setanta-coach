@@ -1,0 +1,9 @@
+<!doctype html><html><body><script type="module">
+import { PoseLandmarker, FilesetResolver } from "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/vision_bundle.mjs";
+try {
+  const fs = await FilesetResolver.forVisionTasks("https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/wasm");
+  const pl = await PoseLandmarker.createFromOptions(fs, { baseOptions: { modelAssetPath: "https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_heavy/float16/1/pose_landmarker_heavy.task", delegate: "CPU" }, runningMode: "VIDEO", numPoses: 1, minPoseDetectionConfidence: 0.4, minTrackingConfidence: 0.4 });
+  window.detect = async (url, ts) => { const img = new Image(); img.src = url; await img.decode(); const r = pl.detectForVideo(img, ts); return r.landmarks[0] ? { lm: r.landmarks[0], world: r.worldLandmarks[0] } : null; };
+  window.READY = true;
+} catch (e) { window.ERR = String(e); }
+</script></body></html>
