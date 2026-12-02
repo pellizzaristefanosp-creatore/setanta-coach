@@ -1,11 +1,11 @@
 import { writeFileSync, existsSync } from "node:fs";
 const V = { P: "JBFqnCBsd6RMkjVDRZzb", S: "bIHbv24MWmeRgasZH58o" };
 const L = [
-  ["p1", "P", "Guarda bene, Ste. Questo… è lo strappo."],
+  ["p1", "P", "Guarda bene, Ste: questo è lo stràppo."],
   ["s1", "S", "Mamma mia, che velocità!"],
-  ["p2", "P", "Ora, al rallentatore. Il bilanciere sale vicino agli stinchi…"],
-  ["p3", "P", "tocca le anche…"],
-  ["p4", "P", "e via, sotto! Braccia tese."],
+  ["p2", "P", "Adesso, al rallentatóre: il bilancière sale vicino agli stìnchi."],
+  ["p3", "P", "Tocca le ànche."],
+  ["p4", "P", "Subito sotto il bilancière. Braccia tése!"],
 ];
 for (const [id, who, text] of L) {
   if (existsSync(id + ".mp3")) continue;
