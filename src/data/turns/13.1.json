@@ -3,6 +3,19 @@
  "turns": [
   {
    "part": 0,
+   "line": 4,
+   "question": "Quante aree chiave scrivi nella parte a)?",
+   "options": [
+    "Due",
+    "Sei, una per fase",
+    "Quattro, con il perché e i motivi dell'errore",
+    "Trenta, una per criterio"
+   ],
+   "answer": 2,
+   "why": "Checklist + 4 aree (parte a) + 4 strategie correttive (parte b)."
+  },
+  {
+   "part": 0,
    "line": 7,
    "question": "Come sono divisi i punti tra le tre parti dell'esame pratico?",
    "options": [
@@ -13,6 +26,84 @@
    ],
    "answer": 1,
    "why": "Ogni criterio giudicato come il correttore vale 2 punti: 30 criteri fanno 60. Guardare bene il video pesa più delle parti scritte."
+  },
+  {
+   "part": 0,
+   "line": 8,
+   "question": "Come si dividono i 100 punti dell'esame?",
+   "options": [
+    "Checklist 30, aree 35, correttivi 35",
+    "Checklist 40, aree 40, correttivi 20",
+    "Checklist 60, aree di miglioramento 20, strategie correttive 20",
+    "Tutto sulla parte scritta"
+   ],
+   "answer": 2,
+   "why": "La checklist è più di metà del voto: guardare bene il video conta più di scrivere tanto."
+  },
+  {
+   "part": 0,
+   "line": 10,
+   "question": "Cosa serve per il massimo nelle parti scritte?",
+   "options": [
+    "Tanto testo e parole difficili",
+    "Solo i numeri dei criteri",
+    "Aree legate ai criteri con evidenze, e 4 strategie con variabili acute e cue",
+    "Un video tuo che esegui la girata"
+   ],
+   "answer": 2,
+   "why": "Aree collegate chiaramente ai criteri, con fonti e indicazioni pratiche."
+  },
+  {
+   "part": 0,
+   "line": 12,
+   "question": "Che percentuale serve per passare? E per Eccellente?",
+   "options": [
+    "50% e 90%",
+    "40% per passare, dal 70% in su Eccellente",
+    "60% e 80%",
+    "30% e 60%"
+   ],
+   "answer": 1,
+   "why": "Passi dal 40%. Eccellente dal 70%."
+  },
+  {
+   "part": 1,
+   "line": 2,
+   "question": "Dove compili l'esame?",
+   "options": [
+    "Su un foglio bianco",
+    "In una mail al docente",
+    "Nel modello Word di Setanta (Moodle, Risorse Accademiche), con matricola, data e dichiarazione IA",
+    "Direttamente su Turnitin, senza modello"
+   ],
+   "answer": 2,
+   "why": "La dichiarazione sull'uso dell'IA va compilata sempre."
+  },
+  {
+   "part": 1,
+   "line": 4,
+   "question": "Lavori sul Mac: come prepari il file Word?",
+   "options": [
+    "Apri il modello con Pages, poi File → Esporta come → Word, e controlli tabelle e numeri",
+    "Lo salvi in PDF",
+    "Fai uno screenshot",
+    "Lo copi in una mail"
+   ],
+   "answer": 0,
+   "why": "Dopo l'esportazione controlla che la tabella non si sia spostata."
+  },
+  {
+   "part": 1,
+   "line": 6,
+   "question": "Dove carichi il file e quando scade?",
+   "options": [
+    "Su Moodle, entro il 31 dicembre",
+    "Per email, entro il 20 dicembre",
+    "Su Turnitin: apre il 14 dicembre, scade il 27 dicembre alle 23:59",
+    "Su Turnitin, entro il 14 dicembre"
+   ],
+   "answer": 2,
+   "why": "Il tuo obiettivo però è il 23: quattro giorni di margine."
   },
   {
    "part": 1,
@@ -28,6 +119,32 @@
    "why": "La scadenza vera è il 27 alle 23:59: i quattro giorni prima servono contro imprevisti come internet, file che non si aprono o partite spostate."
   },
   {
+   "part": 1,
+   "line": 12,
+   "question": "Se ti succede qualcosa di grave, cosa fai?",
+   "options": [
+    "Consegni in ritardo senza avvisare",
+    "Avvisi dopo la scadenza",
+    "Scrivi al responsabile del modulo PRIMA della scadenza",
+    "Non consegni e rifai l'anno dopo"
+   ],
+   "answer": 2,
+   "why": "Se avvisi dopo, la correzione può slittare, e con lei il modulo successivo."
+  },
+  {
+   "part": 2,
+   "line": 2,
+   "question": "Quale video usi per giudicare?",
+   "options": [
+    "Una copia scaricata da internet",
+    "Il video sul telefono",
+    "Una registrazione dello schermo compressa",
+    "Il link originale del portale, a schermo intero, su computer"
+   ],
+   "answer": 3,
+   "why": "Le copie compresse perdono dettagli."
+  },
+  {
    "part": 2,
    "line": 3,
    "question": "Perché il video della girata va guardato a velocità 0,25 e con la pausa?",
@@ -39,6 +156,45 @@
    ],
    "answer": 0,
    "why": "La girata è un lampo: rallentando e fermando l'immagine guardi una fase per volta e giudichi ogni criterio con precisione."
+  },
+  {
+   "part": 2,
+   "line": 4,
+   "question": "A che velocità guardi il video?",
+   "options": [
+    "0,25 (un quarto), usando la pausa",
+    "Velocità normale",
+    "Doppia velocità",
+    "0,75"
+   ],
+   "answer": 0,
+   "why": "La girata dura poco più di un secondo: a velocità normale vedi solo un lampo."
+  },
+  {
+   "part": 2,
+   "line": 10,
+   "question": "Cosa vedi meglio nella vista di lato?",
+   "options": [
+    "Schiena, angolo del busto, distanza bilanciere-stinchi e tripla estensione",
+    "Piedi, ginocchia e presa",
+    "Gomiti in fuori e piedi in ricezione",
+    "Solo l'espressione dell'atleta"
+   ],
+   "answer": 0,
+   "why": "Di fronte vedi piedi, ginocchia, presa, gomiti in fuori e piedi in ricezione."
+  },
+  {
+   "part": 2,
+   "line": 12,
+   "question": "Nel video ci sono più ripetizioni. Cosa fai?",
+   "options": [
+    "Guardi solo la prima",
+    "Guardi solo la migliore",
+    "Le guardi tutte: un errore che torna sempre conta di più",
+    "Fai la media dei voti"
+   ],
+   "answer": 2,
+   "why": "Segna il secondo esatto, così puoi motivare."
   },
   {
    "part": 3,
@@ -54,6 +210,84 @@
    "why": "Il criterio è soddisfatto solo se c'è ogni pezzo: nel criterio 25, se le braccia non sono parallele al pavimento il voto è 0."
   },
   {
+   "part": 3,
+   "line": 4,
+   "question": "Criterio 25: tutto perfetto, ma le braccia non sono parallele al pavimento. Voto?",
+   "options": [
+    "1",
+    "0",
+    "0,5",
+    "Dipende dal carico"
+   ],
+   "answer": 1,
+   "why": "Se manca un pezzo del criterio, vale zero. Non esistono mezzi punti."
+  },
+  {
+   "part": 3,
+   "line": 6,
+   "question": "Cosa scrivi accanto a ogni voto?",
+   "options": [
+    "Niente, basta il numero",
+    "Una motivazione di una riga: criterio, voto e il secondo del video",
+    "Una pagina di spiegazione",
+    "Il nome dell'atleta"
+   ],
+   "answer": 1,
+   "why": "Esempio: criterio 9, zero, il bilanciere si allontana dagli stinchi al secondo 2."
+  },
+  {
+   "part": 3,
+   "line": 10,
+   "question": "Criteri descrittivi come il 5, il 6 e il 13: quando dai 1?",
+   "options": [
+    "Se la posizione è corretta per quell'atleta e ripetuta uguale",
+    "Sempre, sono facili",
+    "Mai, sono troppo vaghi",
+    "Solo se l'atleta è alto"
+   ],
+   "answer": 0,
+   "why": "Ti chiedi: è corretta per lui e uguale ogni volta? Allora 1."
+  },
+  {
+   "part": 3,
+   "line": 12,
+   "question": "Il video si taglia prima della discesa. Cosa fai?",
+   "options": [
+    "Dai 1 per non penalizzarlo",
+    "Inventi quello che succede dopo",
+    "Voti solo quello che vedi e lo scrivi nella motivazione",
+    "Salti la checklist"
+   ],
+   "answer": 2,
+   "why": "Non inventare. Poi totale su 30, ricontrollato due volte."
+  },
+  {
+   "part": 4,
+   "line": 2,
+   "question": "Prima domanda per scegliere le 4 aree?",
+   "options": [
+    "Questo errore è un rischio per la sicurezza?",
+    "Questo errore è facile da descrivere?",
+    "Questo errore è nel primo criterio?",
+    "Questo errore si vede di fronte?"
+   ],
+   "answer": 0,
+   "why": "Esempi di sicurezza: schiena che si arrotonda, busto che crolla in avanti in ricezione."
+  },
+  {
+   "part": 4,
+   "line": 4,
+   "question": "Seconda domanda per scegliere le aree?",
+   "options": [
+    "Questo errore è raro?",
+    "Questo errore è estetico?",
+    "Questo errore è dell'ultima fase?",
+    "Questo errore toglie molta prestazione?"
+   ],
+   "answer": 3,
+   "why": "Esempi: anche prima delle spalle, braccia che tirano presto, tripla estensione incompleta."
+  },
+  {
    "part": 4,
    "line": 5,
    "question": "Se un errore nella prima tirata ne provoca un altro in ricezione, quale scegli come area?",
@@ -65,6 +299,32 @@
    ],
    "answer": 0,
    "why": "Se il bilanciere si allontana nella prima tirata, la ricezione in avanti ne è la conseguenza: lavorando sulla causa a monte sistemi anche l'effetto."
+  },
+  {
+   "part": 4,
+   "line": 8,
+   "question": "Cosa scrivi per ogni area?",
+   "options": [
+    "Numero del criterio, giustificazione (sicurezza o prestazione, meglio con fonte) e possibili cause",
+    "Solo il numero del criterio",
+    "Solo l'esercizio correttivo",
+    "Il voto totale"
+   ],
+   "answer": 0,
+   "why": "Tre cose: criterio, giustificazione, cause."
+  },
+  {
+   "part": 4,
+   "line": 12,
+   "question": "Perché scrivi le cause con parole prudenti (\"può dipendere da\")?",
+   "options": [
+    "Perché il correttore vuole frasi lunghe",
+    "Perché le cause non contano",
+    "Perché non hai visitato l'atleta: hai visto solo un video",
+    "Perché è più elegante"
+   ],
+   "answer": 2,
+   "why": "E ricorda: aree vaghe e generiche prendono poco."
   },
   {
    "part": 5,
@@ -80,6 +340,71 @@
    "why": "Il massimo nei correttivi chiede l'esercizio che colpisce l'errore, con serie, ripetizioni, carico e recupero, e i cue da dire all'atleta."
   },
   {
+   "part": 5,
+   "line": 2,
+   "question": "Qual è la formula per ogni strategia correttiva?",
+   "options": [
+    "Esercizio + video",
+    "Esercizio + variabili acute + istruzioni (cue)",
+    "Criterio + voto",
+    "Causa + fonte"
+   ],
+   "answer": 1,
+   "why": "L'esercizio deve colpire proprio quell'errore."
+  },
+  {
+   "part": 5,
+   "line": 6,
+   "question": "Correttivo per le anche che salgono prima delle spalle (criterio 7)?",
+   "options": [
+    "Curl con bilanciere, 3 serie da 12",
+    "Front squat al massimale",
+    "Corsa lenta 20 minuti",
+    "Stacco da girata con pausa di 2 s sotto il ginocchio, 3–4 serie da 3, recupero 2–3 minuti"
+   ],
+   "answer": 3,
+   "why": "Cue: \"spingi il pavimento, petto e anche salgono insieme\"."
+  },
+  {
+   "part": 5,
+   "line": 10,
+   "question": "Correttivo per i gomiti bassi in ricezione (criterio 25)?",
+   "options": [
+    "Stacco rumeno pesante",
+    "High pull da terra",
+    "Salti sul box",
+    "Mobilità di polsi e dorsali e front squat, 3–4 serie da 3–5"
+   ],
+   "answer": 3,
+   "why": "Cue: \"gomiti in alto, braccia parallele al pavimento\"."
+  },
+  {
+   "part": 5,
+   "line": 12,
+   "question": "Cosa indica la NSCA per la potenza?",
+   "options": [
+    "3–5 serie di poche ripetizioni, recuperi lunghi da 2 a 5 minuti",
+    "3 serie da 12, recupero 60 secondi",
+    "Circuiti senza recupero",
+    "1 serie fino a esaurimento"
+   ],
+   "answer": 0,
+   "why": "Per la tecnica, carichi leggeri. Senza numeri finisci nelle fasce basse."
+  },
+  {
+   "part": 6,
+   "line": 2,
+   "question": "Qual è la fonte base da citare?",
+   "options": [
+    "Un video di YouTube",
+    "Il manuale NSCA Essentials of Strength Training and Conditioning",
+    "Wikipedia",
+    "Un post sui social"
+   ],
+   "answer": 1,
+   "why": "Più uno o due studi sui derivati della girata (tirate, hang)."
+  },
+  {
    "part": 6,
    "line": 3,
    "question": "Perché controlli autori, anno e rivista su PubMed prima di citare uno studio?",
@@ -91,6 +416,97 @@
    ],
    "answer": 2,
    "why": "Le evidenze alzano il voto solo se sono giuste: una citazione con dati sbagliati toglie credibilità invece di sostenere le tue aree."
+  },
+  {
+   "part": 6,
+   "line": 4,
+   "question": "Prima di citare uno studio cosa fai?",
+   "options": [
+    "Lo citi come lo trovi",
+    "Controlli autori, anno e rivista su PubMed",
+    "Lo inventi se manca",
+    "Citi solo il titolo"
+   ],
+   "answer": 1,
+   "why": "Una citazione sbagliata fa peggio di nessuna citazione."
+  },
+  {
+   "part": 6,
+   "line": 8,
+   "question": "Vuoi usare una frase presa da una fonte. Come fai?",
+   "options": [
+    "La copi senza dirlo",
+    "La metti tra virgolette con la fonte",
+    "Cambi una parola e basta",
+    "La traduci e non citi"
+   ],
+   "answer": 1,
+   "why": "Turnitin confronta il testo con moltissimi documenti."
+  },
+  {
+   "part": 6,
+   "line": 10,
+   "question": "Hai usato un'intelligenza artificiale. Cosa fai?",
+   "options": [
+    "Non lo dici",
+    "Lo dichiari nel modello e dici in che misura",
+    "Lo scrivi solo se te lo chiedono",
+    "Smetti di consegnare"
+   ],
+   "answer": 1,
+   "why": "La valutazione del video deve restare tua: è proprio quello che ti valutano."
+  },
+  {
+   "part": 7,
+   "line": 2,
+   "question": "Cosa fai il 28 novembre?",
+   "options": [
+    "Studi il video: intero, poi al rallentatore, una fase per volta, con appunti e secondi",
+    "Carichi il file su Turnitin",
+    "Scrivi i correttivi",
+    "Rileggi tutto"
+   ],
+   "answer": 0,
+   "why": "Tappe: 28/11 video, 2/12 checklist, 6/12 aree, 12/12 correttivi, 19/12 rilettura, 23/12 consegna."
+  },
+  {
+   "part": 7,
+   "line": 4,
+   "question": "Quando fai checklist e aree?",
+   "options": [
+    "2 dicembre la checklist, 6 dicembre le 4 aree",
+    "Il 23 dicembre, tutto insieme",
+    "Il 27 dicembre",
+    "Il 14 dicembre"
+   ],
+   "answer": 0,
+   "why": "Sicurezza prima, con criterio, giustificazione e cause."
+  },
+  {
+   "part": 7,
+   "line": 6,
+   "question": "Quando scrivi i correttivi?",
+   "options": [
+    "2 dicembre",
+    "12 dicembre: esercizio, serie, ripetizioni, carico, recupero e istruzioni",
+    "19 dicembre",
+    "27 dicembre"
+   ],
+   "answer": 1,
+   "why": "Il 14 apre Turnitin, ma non hai fretta."
+  },
+  {
+   "part": 7,
+   "line": 10,
+   "question": "Qual è il tuo giorno di consegna?",
+   "options": [
+    "Il 27 dicembre alle 23:59",
+    "Il 14 dicembre, appena apre",
+    "Il 31 dicembre",
+    "Il 23 dicembre; il 27 alle 23:59 è solo una riserva"
+   ],
+   "answer": 3,
+   "why": "Quattro giorni di margine ti tolgono l'ansia."
   },
   {
    "part": 7,

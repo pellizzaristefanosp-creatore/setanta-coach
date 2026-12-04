@@ -15,6 +15,71 @@
    "why": "Power indica la ricezione alta: dopo la tripla estensione non scendi in squat completo, ti fermi a circa un quarto di squat."
   },
   {
+   "part": 0,
+   "line": 6,
+   "question": "Come si dà il voto a ogni criterio della checklist?",
+   "options": [
+    "Da 1 a 5, come una pagella",
+    "Mezzo punto se lo rispetta quasi tutto",
+    "1 se l'atleta lo rispetta, 0 se non lo rispetta",
+    "2 punti all'atleta per ogni criterio rispettato"
+   ],
+   "answer": 2,
+   "why": "Ogni criterio è binario: 1 se rispettato, 0 se no. Niente mezzi punti."
+  },
+  {
+   "part": 0,
+   "line": 10,
+   "question": "Quali criteri appartengono alla seconda tirata?",
+   "options": [
+    "Dal 7 al 9",
+    "Dal 10 al 13",
+    "Dal 14 al 21",
+    "Dal 22 al 27"
+   ],
+   "answer": 2,
+   "why": "Partenza 1–6, prima tirata 7–9, transizione 10–13, seconda tirata 14–21, ricezione 22–27, discesa 28–30."
+  },
+  {
+   "part": 0,
+   "line": 12,
+   "question": "Quanto vale la checklist all'esame?",
+   "options": [
+    "30 punti: 1 per ogni criterio",
+    "60 punti: 2 per ogni criterio giudicato come il correttore",
+    "40 punti: è la soglia per passare",
+    "20 punti, come le altre due parti"
+   ],
+   "answer": 1,
+   "why": "30 criteri × 2 punti = 60. Ti premiano se giudichi come il correttore, non se l'atleta è bravo."
+  },
+  {
+   "part": 1,
+   "line": 4,
+   "question": "Criterio 2: come sono anche e presa in partenza?",
+   "options": [
+    "Anche più alte delle spalle, presa supina",
+    "Anche più basse delle spalle, presa prona larga come le spalle o poco di più",
+    "Anche all'altezza delle ginocchia, presa stretta",
+    "Anche basse, presa alternata come nello stacco pesante"
+   ],
+   "answer": 1,
+   "why": "Criterio 2: anche sotto le spalle, presa prona (palmi verso di te) circa larga come le spalle."
+  },
+  {
+   "part": 1,
+   "line": 6,
+   "question": "Criterio 4: dove sta il bilanciere in partenza?",
+   "options": [
+    "Circa 3 cm davanti agli stinchi, sopra il centro del piede",
+    "A contatto con le ginocchia",
+    "Circa 10 cm davanti agli stinchi",
+    "Sopra le punte dei piedi"
+   ],
+   "answer": 0,
+   "why": "Circa 3 cm davanti agli stinchi, sopra metà piede: così può salire quasi in verticale."
+  },
+  {
    "part": 1,
    "line": 7,
    "question": "Un difensore alto parte col busto più inclinato di un'ala bassa: è un errore?",
@@ -26,6 +91,32 @@
    ],
    "answer": 3,
    "why": "Il criterio 6 non fissa angoli: femori lunghi inclinano il busto. Diventa errore solo con schiena arrotondata o anche più alte delle spalle."
+  },
+  {
+   "part": 1,
+   "line": 11,
+   "question": "Da quale vista e in che momento controlli i criteri da 1 a 6?",
+   "options": [
+    "Di fronte, quando il bilanciere arriva alle spalle",
+    "Di lato, nel momento della tripla estensione",
+    "Di fronte, a velocità normale",
+    "Di lato, fermando il video un attimo prima che il bilanciere si stacchi"
+   ],
+   "answer": 3,
+   "why": "La partenza si giudica di lato, a video fermo, appena prima del distacco da terra."
+  },
+  {
+   "part": 2,
+   "line": 2,
+   "question": "Qual è il compito della prima tirata (criterio 7)?",
+   "options": [
+    "Controllo: anche e ginocchia si estendono insieme e l'angolo del busto resta costante",
+    "Massima velocità: si tira subito fortissimo",
+    "Tirare con le braccia per staccare il bilanciere",
+    "Piegare di nuovo le ginocchia sotto la sbarra"
+   ],
+   "answer": 0,
+   "why": "La prima tirata è la fase del controllo, non della velocità: il busto mantiene lo stesso angolo col pavimento."
   },
   {
    "part": 2,
@@ -41,6 +132,58 @@
    "why": "Se le anche scappano su, l'angolo del busto non resta costante: la schiena lavora male e si perde la posizione per spingere dopo."
   },
   {
+   "part": 2,
+   "line": 8,
+   "question": "Criterio 8: cosa fanno le braccia nella prima tirata?",
+   "options": [
+    "Tirano forte, gomiti piegati",
+    "Gomiti flessi a 90 gradi",
+    "Ruotano già sotto il bilanciere",
+    "Gomiti tesi: le braccia sono corde, tengono e non tirano"
+   ],
+   "answer": 3,
+   "why": "Gomiti tesi, testa in linea con la colonna, spalle sopra il bilanciere o poco davanti."
+  },
+  {
+   "part": 2,
+   "line": 10,
+   "question": "Criterio 9: cosa succede se il bilanciere si allontana dagli stinchi?",
+   "options": [
+    "L'atleta perde l'equilibrio verso le punte e deve correggere dopo",
+    "La tirata diventa più potente",
+    "Il busto resta più dritto",
+    "Non cambia nulla, è solo estetica"
+   ],
+   "answer": 0,
+   "why": "Il bilanciere deve salire vicinissimo agli stinchi, quasi in verticale. Se va avanti, sbilancia sulle punte."
+  },
+  {
+   "part": 3,
+   "line": 3,
+   "question": "Criterio 10: com'è la posizione nella transizione?",
+   "options": [
+    "Anche avanti, cosce contro il bilanciere, ginocchia sotto la sbarra",
+    "Anche indietro, busto molto inclinato",
+    "Ginocchia tese e bloccate",
+    "Talloni alzati e gomiti piegati"
+   ],
+   "answer": 0,
+   "why": "Nella transizione (scoop) le ginocchia si ripiegano un poco e tornano sotto la sbarra."
+  },
+  {
+   "part": 3,
+   "line": 5,
+   "question": "Criterio 11: dove va il peso nella transizione?",
+   "options": [
+    "Avanti verso il centro dei piedi, ma con i talloni a terra",
+    "Tutto sulle punte, talloni alzati",
+    "Tutto sui talloni",
+    "Sul piede davanti"
+   ],
+   "answer": 0,
+   "why": "Il peso si sposta verso metà piede, ma i talloni restano giù."
+  },
+  {
    "part": 3,
    "line": 8,
    "question": "A cosa serve ripiegare un poco le ginocchia durante la transizione?",
@@ -52,6 +195,45 @@
    ],
    "answer": 0,
    "why": "La piccola piegata riporta le ginocchia sotto la sbarra e sfrutta il ciclo allungamento accorciamento, come una caricata prima di saltare."
+  },
+  {
+   "part": 3,
+   "line": 10,
+   "question": "Qual è un errore tipico che fa valere zero il criterio 11?",
+   "options": [
+    "Alzare i talloni troppo presto",
+    "Tenere i gomiti tesi",
+    "Avere la schiena neutra",
+    "Portare le cosce contro il bilanciere"
+   ],
+   "answer": 0,
+   "why": "Talloni su troppo presto = peso sulle punte: l'11 vale zero. L'altro errore tipico è saltare la transizione e tirare con la schiena."
+  },
+  {
+   "part": 4,
+   "line": 0,
+   "question": "Criterio 14: da dove parte la tripla estensione?",
+   "options": [
+    "Con il bilanciere ancora a terra",
+    "Con il bilanciere tra le ginocchia e metà coscia",
+    "Con il bilanciere già alle anche",
+    "Con il bilanciere sul petto"
+   ],
+   "answer": 1,
+   "why": "Seconda tirata: dal ginocchio a metà coscia estendi rapido e forte anche, ginocchia e caviglie."
+  },
+  {
+   "part": 4,
+   "line": 4,
+   "question": "Cosa succede subito dopo la tripla estensione (criteri 17–18)?",
+   "options": [
+    "Si piegano subito i gomiti",
+    "Si atterra con i piedi larghi",
+    "La scrollata delle spalle (shrug), con i gomiti ancora tesi e in fuori",
+    "Si scende in squat completo"
+   ],
+   "answer": 2,
+   "why": "Prima lo shrug a gomiti tesi; i gomiti si piegano solo quando le spalle sono al punto più alto (criterio 19)."
   },
   {
    "part": 4,
@@ -67,6 +249,45 @@
    "why": "L'ordine è gambe, spalle, braccia: prima la tripla estensione, poi la scrollata a gomiti tesi, solo dopo le braccia tirano sotto."
   },
   {
+   "part": 4,
+   "line": 10,
+   "question": "Qual è l'ordine corretto nella seconda tirata?",
+   "options": [
+    "Braccia, spalle, gambe",
+    "Gambe, spalle, braccia",
+    "Spalle, gambe, braccia",
+    "Gambe, braccia, spalle"
+   ],
+   "answer": 1,
+   "why": "Se le braccia si piegano prima, l'atleta tira di bicipiti e perde potenza."
+  },
+  {
+   "part": 5,
+   "line": 0,
+   "question": "Criterio 22: dove finisce il bilanciere nella ricezione?",
+   "options": [
+    "Sulle mani, a braccia tese",
+    "Sul petto basso, sotto le clavicole",
+    "Dietro la nuca, sui trapezi",
+    "Sui deltoidi anteriori e sulle clavicole, come nel front squat"
+   ],
+   "answer": 3,
+   "why": "La ricezione è in posizione di front squat: bilanciere appoggiato su deltoidi anteriori e clavicole."
+  },
+  {
+   "part": 5,
+   "line": 4,
+   "question": "Criterio 24: come atterrano i piedi in ricezione?",
+   "options": [
+    "Un po' più larghi della partenza",
+    "Molto più larghi della partenza",
+    "Esattamente come in partenza",
+    "Più stretti della partenza"
+   ],
+   "answer": 0,
+   "why": "Un po', non tanto: piedi troppo larghi sono un errore (ricezione insicura)."
+  },
+  {
    "part": 5,
    "line": 7,
    "question": "Nel criterio 25 della ricezione manca un solo dettaglio: quanto vale il criterio?",
@@ -80,6 +301,19 @@
    "why": "Ogni criterio vale 1 o 0: il 25 elenca molti pezzi della posizione sulle spalle, e basta che ne manchi uno per dare 0."
   },
   {
+   "part": 5,
+   "line": 11,
+   "question": "Quale di questi NON è un errore in ricezione?",
+   "options": [
+    "Gomiti bassi",
+    "Bilanciere sulle mani invece che sulle spalle",
+    "Busto quasi dritto, spalle poco davanti ai glutei",
+    "Talloni alzati"
+   ],
+   "answer": 2,
+   "why": "Busto quasi dritto è proprio il criterio 26. Gli altri tre sono gli errori da cercare."
+  },
+  {
    "part": 6,
    "line": 0,
    "question": "L'atleta è in piedi con il bilanciere sulle spalle: la ripetizione è già finita?",
@@ -91,6 +325,84 @@
    ],
    "answer": 1,
    "why": "Gli ultimi tre criteri, dal 28 al 30, giudicano discesa e reset: all'esame valgono 6 punti e molti li dimenticano."
+  },
+  {
+   "part": 6,
+   "line": 3,
+   "question": "Criterio 28: perché nella discesa pieghi un poco anche e ginocchia?",
+   "options": [
+    "Per prendere velocità",
+    "Per allungare i femorali",
+    "Per poter lasciare cadere il bilanciere",
+    "Per ammortizzare l'arrivo del bilanciere sulle cosce"
+   ],
+   "answer": 3,
+   "why": "Si piega per ammortizzare, come quando atterri da un salto."
+  },
+  {
+   "part": 6,
+   "line": 7,
+   "question": "Quando dai zero agli ultimi tre criteri (28–30)?",
+   "options": [
+    "Se scende lentamente",
+    "Se piega anche e ginocchia",
+    "Se rimette i piedi come in partenza",
+    "Se lascia cadere il bilanciere, scende con la schiena curva o riparte senza sistemarsi"
+   ],
+   "answer": 3,
+   "why": "La NSCA descrive una discesa controllata e un reset completo prima della ripetizione dopo."
+  },
+  {
+   "part": 6,
+   "line": 9,
+   "question": "In palestra tutti lasciano cadere il bilanciere. All'esame come giudichi?",
+   "options": [
+    "Come si fa in palestra: va bene lasciarlo cadere",
+    "Non giudichi la discesa",
+    "Sulla checklist NSCA: la discesa deve essere controllata",
+    "Dai sempre 1 per non penalizzare l'atleta"
+   ],
+   "answer": 2,
+   "why": "Giudichi sulla checklist, non sull'abitudine della palestra."
+  },
+  {
+   "part": 7,
+   "line": 2,
+   "question": "Anche che salgono prima delle spalle (criterio 7): da cosa può dipendere?",
+   "options": [
+    "Polsi poco mobili",
+    "Quadricipiti deboli rispetto alla catena posteriore, poca mobilità di caviglia o anca, voler strappare il bilanciere",
+    "Piedi che atterrano troppo larghi",
+    "Presa troppo larga"
+   ],
+   "answer": 1,
+   "why": "Nella parte a) dai sempre le possibili cause, con prudenza: \"può dipendere da\"."
+  },
+  {
+   "part": 7,
+   "line": 4,
+   "question": "Bilanciere lontano dagli stinchi (criteri 4 e 9): cause possibili?",
+   "options": [
+    "Gomiti troppo alti",
+    "Ricezione troppo bassa",
+    "Tripla estensione completa",
+    "Partenza troppo avanti, peso sulle punte, dorsali poco attivi"
+   ],
+   "answer": 3,
+   "why": "Se parte avanti o i dorsali non tengono vicino il bilanciere, la traiettoria si allontana."
+  },
+  {
+   "part": 7,
+   "line": 8,
+   "question": "Gomiti bassi in ricezione (criterio 25): causa probabile?",
+   "options": [
+    "Poca mobilità di polsi, dorsali, tricipiti e colonna toracica",
+    "Troppa forza nelle gambe",
+    "Piedi troppo stretti",
+    "Shrug troppo veloce"
+   ],
+   "answer": 0,
+   "why": "Gomiti bassi = di solito un limite di mobilità della parte alta."
   },
   {
    "part": 7,
@@ -107,6 +419,45 @@
   },
   {
    "part": 8,
+   "line": 0,
+   "question": "Quali sono i tre pezzi di ogni correttivo nella parte b)?",
+   "options": [
+    "Esercizio, video e voto",
+    "Riscaldamento, esercizio, defaticamento",
+    "Criterio, causa e fonte",
+    "Esercizio, variabili acute e istruzione tecnica (cue)"
+   ],
+   "answer": 3,
+   "why": "Esercizio + serie/ripetizioni/carico/recupero + la frase breve da dire all'atleta."
+  },
+  {
+   "part": 8,
+   "line": 2,
+   "question": "Variabili NSCA per allenare la potenza con la girata?",
+   "options": [
+    "3 serie da 10, recupero di 60 secondi",
+    "5 serie da 5, recupero di 30 secondi",
+    "1 serie da 20 ripetizioni",
+    "3–5 serie da 1–5 ripetizioni, recuperi da 2 a 5 minuti"
+   ],
+   "answer": 3,
+   "why": "Potenza = poche ripetizioni e recuperi lunghi. Per la tecnica: carichi leggeri, 3–5 serie da 2–3."
+  },
+  {
+   "part": 8,
+   "line": 6,
+   "question": "Correttivo per le braccia che si piegano troppo presto?",
+   "options": [
+    "Hang power clean da sopra il ginocchio e high pull: \"braccia come corde\"",
+    "Curl con bilanciere",
+    "Front squat pesante",
+    "Stacco rumeno lento"
+   ],
+   "answer": 0,
+   "why": "Insegna la sequenza: prima le gambe, poi le spalle, solo dopo le braccia."
+  },
+  {
+   "part": 8,
    "line": 7,
    "question": "Per correggere una tripla estensione incompleta, perché è utile il clean pull?",
    "options": [
@@ -117,6 +468,19 @@
    ],
    "answer": 2,
    "why": "Senza ricezione l'atleta può spingere fino in fondo anche con carichi più alti: \"salta col bilanciere, finisci sulle punte\"."
+  },
+  {
+   "part": 8,
+   "line": 12,
+   "question": "In che ordine si insegna la girata?",
+   "options": [
+    "Da terra subito, poi dall'hang",
+    "Dall'alto verso il basso: sopra il ginocchio, sotto il ginocchio, poi da terra",
+    "Prima la ricezione in squat completo",
+    "Prima con carichi massimali"
+   ],
+   "answer": 1,
+   "why": "Progressione dall'alto verso il basso, con recuperi completi: la fatica rovina la tecnica."
   }
  ]
 }

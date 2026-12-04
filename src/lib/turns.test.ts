@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { pickTurn, TURN_CHANCE, TurnPackSchema, type Turn } from "./turns";
+import { planTurns, TurnPackSchema, type Turn } from "./turns";
 
 const lines = [
   { who: "L" as const, start: 0, text: "Domanda?" },
@@ -10,22 +10,31 @@ const lines = [
 const t = (line: number): Turn => ({ part: 0, line, question: "q", options: ["a", "b", "c", "d"], answer: 0, why: "w" });
 
 describe("tocca a te", () => {
-  it("a volte non chiede niente", () => {
-    expect(pickTurn([t(0)], lines, TURN_CHANCE)).toBeNull();
-    expect(pickTurn([t(0)], lines, 0.99)).toBeNull();
+  it("si ferma appena prima della battuta dopo", () => {
+    expect(planTurns([t(0)], lines)).toEqual([{ turn: t(0), at: 1.85 }]);
   });
-  it("si ferma appena prima della risposta", () => {
-    expect(pickTurn([t(0)], lines, 0)).toEqual({ turn: t(0), at: 1.85 });
+  it("fa tutte le domande, in ordine", () => {
+    expect(planTurns([t(2), t(0)], lines).map((x) => x.turn.line)).toEqual([0, 2]);
   });
-  it("sceglie tra le domande disponibili", () => {
-    expect(pickTurn([t(0), t(2)], lines, 0.59)?.turn.line).toBe(2);
-    expect(pickTurn([t(0), t(2)], lines, 0.1)?.turn.line).toBe(0);
+  it("una sola domanda per riga", () => {
+    expect(planTurns([t(0), t(0)], lines)).toHaveLength(1);
   });
-  it("ignora una domanda senza risposta dopo", () => {
-    expect(pickTurn([t(3)], lines, 0)).toBeNull();
+  it("ignora una domanda senza battuta dopo", () => {
+    expect(planTurns([t(3)], lines)).toEqual([]);
   });
-  it("i pacchetti inclusi sono validi", async () => {
+  it("i pacchetti inclusi sono validi e le righe esistono", async () => {
     const files = import.meta.glob("../data/turns/*.json", { eager: true, import: "default" });
-    for (const p of Object.values(files)) expect(TurnPackSchema.safeParse(p).success).toBe(true);
+    const dialogues = import.meta.glob<{ parts: { part: number; lines: unknown[] }[] }>("../data/dialogues/*.json", { eager: true, import: "default" });
+    for (const [f, p] of Object.entries(files)) {
+      const r = TurnPackSchema.safeParse(p);
+      expect(r.success, f).toBe(true);
+      if (!r.success) continue;
+      const d = dialogues[`../data/dialogues/${r.data.code}.json`];
+      if (!d) continue;
+      for (const tt of r.data.turns) {
+        const n = d.parts.find((x) => x.part === tt.part)?.lines.length ?? 0;
+        expect(tt.line + 1 < n, `${f} parte ${tt.part} riga ${tt.line}`).toBe(true);
+      }
+    }
   });
 });

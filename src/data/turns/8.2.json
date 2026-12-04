@@ -15,6 +15,58 @@
    "why": "La spinta di anche, ginocchia e caviglie lancia il bilanciere; le braccia arrivano dopo, solo per finire o bloccare il movimento."
   },
   {
+   "part": 0,
+   "line": 2,
+   "question": "Nella spinta (jerk), chi fa il lavoro principale?",
+   "options": [
+    "Le braccia, che spingono il bilanciere su",
+    "Gli addominali",
+    "Le gambe: piccolo piegamento, poi spinta forte di anche, ginocchia e caviglie",
+    "Le spalle, con una scrollata"
+   ],
+   "answer": 2,
+   "why": "L'errore classico è pensare alle braccia: arrivano dopo, per finire o bloccare."
+  },
+  {
+   "part": 0,
+   "line": 6,
+   "question": "Primo motivo per cui la spinta serve a un preparatore?",
+   "options": [
+    "Fa crescere molto i muscoli delle braccia",
+    "Allena la resistenza aerobica",
+    "Trasferimento di potenza: nasce dalle gambe, passa dal tronco, arriva alle braccia",
+    "Sostituisce lo squat"
+   ],
+   "answer": 2,
+   "why": "I tre motivi: trasferimento di potenza, stabilità sopra la testa, più facile da imparare di strappo e girata."
+  },
+  {
+   "part": 0,
+   "line": 10,
+   "question": "Perché la spinta va bene anche per i calciatori?",
+   "options": [
+    "Perché si usano carichi altissimi",
+    "Perché non serve il riscaldamento",
+    "È più facile da imparare di strappo e girata: tecnica più corta",
+    "Perché allena solo le braccia"
+   ],
+   "answer": 2,
+   "why": "Il bilanciere fa meno strada e la tecnica è più corta."
+  },
+  {
+   "part": 1,
+   "line": 2,
+   "question": "Che presa si usa nella spinta?",
+   "options": [
+    "Solo le dita, come nel front squat",
+    "Mano piena, un po' più larga delle spalle",
+    "Presa stretta, mani che si toccano",
+    "Presa supina, palmi verso l'alto"
+   ],
+   "answer": 1,
+   "why": "Mano piena: i polsi stanno sotto il bilanciere e la spinta passa dritta."
+  },
+  {
    "part": 1,
    "line": 5,
    "question": "Nel rack della spinta, perché i gomiti stanno più bassi che nello squat frontale?",
@@ -26,6 +78,32 @@
    ],
    "answer": 3,
    "why": "Coi gomiti molto alti il bilanciere rotola sulle dita e nel drive parte in avanti; con avambracci quasi verticali sale dritto."
+  },
+  {
+   "part": 1,
+   "line": 8,
+   "question": "Come sono piedi e peso nella posizione di partenza?",
+   "options": [
+    "Molto larghi, peso sulle punte",
+    "Uniti, peso sulle punte",
+    "Larghi come le anche, punte un po' aperte, peso su tutto il piede verso i talloni",
+    "Uno avanti e uno dietro"
+   ],
+   "answer": 2,
+   "why": "Busto dritto, petto alto, sguardo avanti."
+  },
+  {
+   "part": 1,
+   "line": 10,
+   "question": "Perché si blocca il tronco con un respiro profondo?",
+   "options": [
+    "Per rilassare la schiena",
+    "Per respirare durante il drive",
+    "Un tronco molle disperde la spinta, come una molla rotta",
+    "Per scendere più in basso nel dip"
+   ],
+   "answer": 2,
+   "why": "Tronco bloccato = la forza delle gambe arriva al bilanciere."
   },
   {
    "part": 2,
@@ -41,6 +119,71 @@
    "why": "Devi caricare la molla, non sederti: un dip profondo rallenta e fa perdere il ritorno elastico. In fondo inverti subito, senza pausa."
   },
   {
+   "part": 2,
+   "line": 4,
+   "question": "Quanto è profondo il dip?",
+   "options": [
+    "Fino allo squat completo",
+    "Non oltre un quarto di squat",
+    "Fino a cosce parallele al pavimento",
+    "Le ginocchia non si piegano"
+   ],
+   "answer": 1,
+   "why": "Carichi la molla, non ti siedi: un dip profondo rallenta e perde l'effetto elastico."
+  },
+  {
+   "part": 2,
+   "line": 6,
+   "question": "Come si scende nel dip?",
+   "options": [
+    "Spingendo il sedere indietro come nello stacco",
+    "In verticale: busto dritto, ginocchia avanti sopra le punte, anche indietro pochissimo",
+    "Inclinando il busto in avanti",
+    "Alzando i talloni"
+   ],
+   "answer": 1,
+   "why": "Se spingi il sedere indietro il busto si inclina e il bilanciere va avanti."
+  },
+  {
+   "part": 2,
+   "line": 10,
+   "question": "Cosa succede in fondo al dip?",
+   "options": [
+    "Ti fermi 2 secondi",
+    "Pieghi le braccia",
+    "Scendi ancora un po'",
+    "Inverti subito, senza pausa: il riflesso di stiramento restituisce energia"
+   ],
+   "answer": 3,
+   "why": "Dip controllato e deciso, inversione immediata. Pensa: corto, dritto, talloni."
+  },
+  {
+   "part": 3,
+   "line": 1,
+   "question": "Che cos'è il drive?",
+   "options": [
+    "La spinta delle braccia sopra la testa",
+    "Il piegamento delle ginocchia",
+    "La discesa del bilanciere sulle spalle",
+    "La tripla estensione veloce di anche, ginocchia e caviglie, tutte insieme"
+   ],
+   "answer": 3,
+   "why": "Il drive è il cuore dell'esercizio, come la seconda tirata della girata."
+  },
+  {
+   "part": 3,
+   "line": 5,
+   "question": "Alla fine del drive i talloni si alzano un poco. È un errore?",
+   "options": [
+    "Sì, i talloni non devono mai staccarsi",
+    "No, è normale: è la caviglia che finisce l'estensione",
+    "Sì, vale sempre zero",
+    "No, ma solo se le braccia spingono"
+   ],
+   "answer": 1,
+   "why": "Un poco, alla fine, è normale. Le braccia intanto restano passive."
+  },
+  {
    "part": 3,
    "line": 6,
    "question": "Nel drive il bilanciere sale dritto verso il viso: come gli liberi la strada?",
@@ -52,6 +195,45 @@
    ],
    "answer": 2,
    "why": "Si muove solo la testa: il busto resta dritto e il bilanciere passa vicino al naso. Una curva in avanti renderebbe instabile l'incastro."
+  },
+  {
+   "part": 3,
+   "line": 9,
+   "question": "Cosa succede se il bilanciere gira intorno alla faccia invece di salire dritto?",
+   "options": [
+    "Sale più veloce",
+    "Arriva più indietro, più stabile",
+    "Fa una curva in avanti e l'incastro sopra la testa diventa instabile",
+    "Non cambia niente"
+   ],
+   "answer": 2,
+   "why": "Si toglie la testa leggermente indietro, così il bilanciere sale dritto e vicino al viso."
+  },
+  {
+   "part": 4,
+   "line": 2,
+   "question": "Nel push press cosa fanno le gambe dopo il drive?",
+   "options": [
+    "Si ripiegano subito sotto il bilanciere",
+    "Si aprono a forbice",
+    "Restano tese, piedi piatti: le braccia finiscono il movimento",
+    "Scendono in squat completo"
+   ],
+   "answer": 2,
+   "why": "Push press = ponte tra lento avanti e slancio: braccia e spalle finiscono fino a braccia bloccate."
+  },
+  {
+   "part": 4,
+   "line": 6,
+   "question": "Nel push jerk come ricevi il bilanciere?",
+   "options": [
+    "Ripieghi le ginocchia, vai sotto e lo ricevi a braccia bloccate in un quarto di squat",
+    "A gambe tese, finendo con le braccia",
+    "In squat profondo",
+    "Con i piedi a forbice"
+   ],
+   "answer": 0,
+   "why": "Le braccia spingono te sotto il bilanciere, che sale meno."
   },
   {
    "part": 4,
@@ -67,6 +249,32 @@
    "why": "Nel push press le braccia spingono su il bilanciere; nel push jerk ti abbassi a prenderlo, quindi sale meno e sollevi di più."
   },
   {
+   "part": 4,
+   "line": 11,
+   "question": "Con un calciatore, da quale variante parti?",
+   "options": [
+    "Dal push jerk con carichi alti",
+    "Dallo squat jerk",
+    "Dallo split jerk",
+    "Dal push press; quando è pulito passi al push jerk"
+   ],
+   "answer": 3,
+   "why": "Il push jerk chiede più tecnica e tempismo: prima il push press."
+  },
+  {
+   "part": 5,
+   "line": 0,
+   "question": "Di lato, cosa forma la linea verticale nell'incastro sopra la testa?",
+   "options": [
+    "Bilanciere, nuca, spalle, anche e metà piede",
+    "Bilanciere, fronte, ginocchia e punte",
+    "Bilanciere davanti al viso e talloni",
+    "Solo braccia e busto"
+   ],
+   "answer": 0,
+   "why": "Il bilanciere sta sopra la base, sopra la parte posteriore del collo, non davanti al viso."
+  },
+  {
    "part": 5,
    "line": 3,
    "question": "Nell'incastro sopra la testa, dove va la testa una volta superato il bilanciere?",
@@ -78,6 +286,58 @@
    ],
    "answer": 3,
    "why": "Con la testa dentro il bilanciere si allinea sopra nuca, spalle, anche e metà piede; se resta davanti ti tira in avanti."
+  },
+  {
+   "part": 5,
+   "line": 6,
+   "question": "Come sono le spalle nell'incastro?",
+   "options": [
+    "Rilassate e basse",
+    "Ruotate in avanti",
+    "Indietro, con la schiena inarcata",
+    "Attive: spingi come per alzare il soffitto, scapole un po' su"
+   ],
+   "answer": 3,
+   "why": "Gomiti bloccati, polsi sopra le spalle, presa salda, schiena non inarcata."
+  },
+  {
+   "part": 5,
+   "line": 10,
+   "question": "Come riporti il bilanciere sulle spalle?",
+   "options": [
+    "A gambe rigide",
+    "Pieghi un poco le ginocchia per assorbire il colpo",
+    "Lo lasci cadere sulle clavicole",
+    "Lo abbassi solo con le braccia, lentamente"
+   ],
+   "answer": 1,
+   "why": "Mai a gambe rigide con carichi pesanti: schiena e clavicole ringraziano."
+  },
+  {
+   "part": 6,
+   "line": 2,
+   "question": "Correttivo per il dip troppo profondo?",
+   "options": [
+    "Squat completi pesanti",
+    "Cue \"scendi di più\"",
+    "Lento avanti seduto",
+    "Cue \"corto e veloce\", dip in pausa di 1 secondo con carico leggero, jerk dip squat"
+   ],
+   "answer": 3,
+   "why": "Il dip profondo rallenta la spinta: si insegna un dip corto."
+  },
+  {
+   "part": 6,
+   "line": 4,
+   "question": "Dip in avanti (peso sulle punte, sedere indietro): quali cue?",
+   "options": [
+    "\"Braccia forti\"",
+    "\"Scendi di più\"",
+    "\"Guarda in basso\"",
+    "\"Talloni\" e \"petto alto\", anche allo specchio di lato"
+   ],
+   "answer": 3,
+   "why": "Peso sulle punte e busto inclinato fanno uscire il bilanciere in avanti."
   },
   {
    "part": 6,
@@ -93,6 +353,58 @@
    "why": "Se il carico è alto o vai sotto lento, arrivi coi gomiti piegati e finisci di braccia: si abbassa il carico e si blocca subito."
   },
   {
+   "part": 6,
+   "line": 8,
+   "question": "Press out nel push jerk: come lo correggi?",
+   "options": [
+    "Aumenti il carico",
+    "Fai più lento avanti",
+    "Ricevi più in alto",
+    "Abbassi il carico e blocchi le braccia appena i piedi toccano: \"blocca subito\""
+   ],
+   "answer": 3,
+   "why": "Press out = ricevi coi gomiti piegati e finisci con le braccia. Cause: carico alto o lentezza ad andare sotto."
+  },
+  {
+   "part": 6,
+   "line": 12,
+   "question": "Variabili acute per lavorare sulla tecnica della spinta?",
+   "options": [
+    "Carico 50–70%, 1–3 ripetizioni, recuperi più lunghi e pause",
+    "Carico 90%, 8 ripetizioni",
+    "Carico 30%, 20 ripetizioni",
+    "Carico massimale, senza recupero"
+   ],
+   "answer": 0,
+   "why": "Una correzione alla volta, carichi moderati, ripetizioni pulite."
+  },
+  {
+   "part": 7,
+   "line": 2,
+   "question": "Prima di caricare, come controlli che l'atleta arrivi sopra la testa?",
+   "options": [
+    "Braccia tese in alto con la schiena al muro, o overhead squat col bastone",
+    "Gli fai fare subito un massimale",
+    "Misuri la forza della presa",
+    "Guardi solo il dip"
+   ],
+   "answer": 0,
+   "why": "Se non arriva in linea senza inarcare: mobilità di spalle e torace e carichi leggeri."
+  },
+  {
+   "part": 7,
+   "line": 4,
+   "question": "Se l'alzata va male, cosa insegni all'atleta?",
+   "options": [
+    "Prova a salvarlo a tutti i costi",
+    "Lo lascia cadere dietro la testa",
+    "Lascia cadere il bilanciere davanti e si sposta indietro; mai salvarne uno dietro la testa",
+    "Lo riporta giù con le braccia tese"
+   ],
+   "answer": 2,
+   "why": "Insegnare a mancare l'alzata, su pedana con dischi in gomma, fa parte della sicurezza."
+  },
+  {
    "part": 7,
    "line": 8,
    "question": "In che punto della seduta conviene mettere la spinta?",
@@ -104,6 +416,32 @@
    ],
    "answer": 2,
    "why": "È un esercizio di potenza e conta la velocità: con la fatica cala, quindi si fa da freschi, prima degli esercizi di forza."
+  },
+  {
+   "part": 7,
+   "line": 10,
+   "question": "Dove metti la spinta nella seduta e come?",
+   "options": [
+    "Alla fine, da stanchi",
+    "Dopo la corsa",
+    "All'inizio, dopo il riscaldamento, prima della forza: 1–5 ripetizioni, recuperi completi",
+    "In mezzo al circuito"
+   ],
+   "answer": 2,
+   "why": "Smetti quando calano velocità o tecnica."
+  },
+  {
+   "part": 7,
+   "line": 12,
+   "question": "Spinta con i calciatori in stagione?",
+   "options": [
+    "Volumi alti il giorno prima della partita",
+    "Solo carichi massimali",
+    "Volumi bassi, lontano dalla partita, mai il giorno prima",
+    "Mai, in nessun caso"
+   ],
+   "answer": 2,
+   "why": "Progressione: lento in piedi, push press, push jerk. Qualità prima del carico."
   }
  ]
 }

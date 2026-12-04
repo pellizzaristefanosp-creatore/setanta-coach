@@ -9,17 +9,15 @@ export function turnsFor(code: string, part: number): Turn[] {
   return packs.find((p) => p.code === code)?.turns.filter((t) => t.part === part) ?? [];
 }
 
-/** Quante volte su 100 una parte con domande ferma l'audio per farti rispondere. */
-export const TURN_CHANCE = 0.6;
-
 /**
- * Sceglie a caso se e quale domanda fare in questa parte.
- * `rnd` è un numero tra 0 e 1 (Math.random nell'app, fisso nei test).
+ * Tutte le domande di questa parte, in ordine: l'audio si ferma a ognuna.
+ * Ci si ferma appena prima della battuta che segue la riga della domanda.
  */
-export function pickTurn(turns: Turn[], lines: AudioLine[], rnd: number): { turn: Turn; at: number } | null {
-  const usable = turns.filter((t) => lines[t.line + 1] !== undefined);
-  if (usable.length === 0 || rnd >= TURN_CHANCE) return null;
-  const turn = usable[Math.min(usable.length - 1, Math.floor((rnd / TURN_CHANCE) * usable.length))]!;
-  // ci si ferma appena prima della risposta (la battuta dopo la domanda)
-  return { turn, at: Math.max(0, lines[turn.line + 1]!.start - 0.15) };
+export function planTurns(turns: Turn[], lines: AudioLine[]): { turn: Turn; at: number }[] {
+  const seen = new Set<number>();
+  return turns
+    .filter((t) => lines[t.line + 1] !== undefined)
+    .sort((a, b) => a.line - b.line)
+    .filter((t) => (seen.has(t.line) ? false : (seen.add(t.line), true)))
+    .map((turn) => ({ turn, at: Math.max(0, lines[turn.line + 1]!.start - 0.15) }));
 }

@@ -15,6 +15,97 @@
    "why": "Rack, dip corto e verticale e drive esplosivo sono la base comune: le varianti si distinguono per come ricevi il bilanciere sopra la testa."
   },
   {
+   "part": 0,
+   "line": 4,
+   "question": "Cosa cambia davvero tra una variante dello slancio e l'altra?",
+   "options": [
+    "La presa sul bilanciere",
+    "Il riscaldamento",
+    "Come ricevi il bilanciere sopra la testa: cosa fanno i piedi e quanto scendi",
+    "Il peso del bilanciere"
+   ],
+   "answer": 2,
+   "why": "La base è uguale (rack, dip corto, drive). Cambia la ricezione."
+  },
+  {
+   "part": 0,
+   "line": 6,
+   "question": "Quale variante riceve il bilanciere in squat profondo?",
+   "options": [
+    "Split jerk",
+    "Power jerk",
+    "Squat jerk",
+    "Push press"
+   ],
+   "answer": 2,
+   "why": "Split = piedi a forbice; power = piedi di lato, quarto di squat; squat jerk = squat profondo."
+  },
+  {
+   "part": 0,
+   "line": 8,
+   "question": "Cos'è il clean and jerk (slancio completo)?",
+   "options": [
+    "Strappo più squat",
+    "Girata più spinta: una delle due alzate di gara",
+    "Solo la spinta dalle spalle",
+    "Uno stacco seguito da un lento avanti"
+   ],
+   "answer": 1,
+   "why": "Le due alzate di gara sono lo strappo e lo slancio."
+  },
+  {
+   "part": 0,
+   "line": 12,
+   "question": "Qual è la domanda giusta per scegliere la variante?",
+   "options": [
+    "Qual è la variante migliore in assoluto",
+    "Quale serve a questo atleta, con il tempo e la mobilità che ha",
+    "Quale usano i pesisti in gara",
+    "Quale permette più carico"
+   ],
+   "answer": 1,
+   "why": "Non esiste la migliore: esiste quella giusta per l'atleta."
+  },
+  {
+   "part": 1,
+   "line": 4,
+   "question": "Split jerk: com'è il piede davanti?",
+   "options": [
+    "Sull'avampiede, tallone alzato",
+    "Ginocchio molto oltre la punta",
+    "Tibia quasi verticale, ginocchio sopra la caviglia, piede tutto appoggiato",
+    "Tibia inclinata indietro"
+   ],
+   "answer": 2,
+   "why": "Passo di circa un piede di lunghezza, punta un po' verso l'interno."
+  },
+  {
+   "part": 1,
+   "line": 6,
+   "question": "Split jerk: com'è il piede dietro?",
+   "options": [
+    "Tutto appoggiato, ginocchio bloccato",
+    "Sull'avampiede, tallone alzato, ginocchio leggermente piegato",
+    "Sul tallone, punta in alto",
+    "Allineato al piede davanti"
+   ],
+   "answer": 1,
+   "why": "Mai ginocchio bloccato. Peso diviso più o meno a metà."
+  },
+  {
+   "part": 1,
+   "line": 8,
+   "question": "Nello split, quanto sono larghi i piedi?",
+   "options": [
+    "Su una linea sola, come sul filo",
+    "Circa quanto le anche, come su due binari",
+    "Larghi il doppio delle spalle",
+    "Uniti"
+   ],
+   "answer": 1,
+   "why": "Su una linea sola perdi l'equilibrio laterale."
+  },
+  {
    "part": 1,
    "line": 9,
    "question": "Come scegli quale piede mettere avanti nello split jerk?",
@@ -26,6 +117,32 @@
    ],
    "answer": 0,
    "why": "Il piede che avanza da solo per non cadere è quello naturale; chi calcia con un piede spesso lo mette dietro, ma si prova sempre."
+  },
+  {
+   "part": 1,
+   "line": 12,
+   "question": "Quando atterrano i piedi nello split jerk?",
+   "options": [
+    "Nello stesso istante in cui le braccia si bloccano",
+    "Prima, poi le braccia spingono",
+    "Dopo che le braccia si sono bloccate",
+    "Non importa"
+   ],
+   "answer": 0,
+   "why": "Bilanciere sopra il centro della base, busto verticale, piedi e braccia insieme."
+  },
+  {
+   "part": 2,
+   "line": 0,
+   "question": "Per tornare in piedi dallo split, quale piede muovi per primo?",
+   "options": [
+    "Il piede dietro, in avanti",
+    "Il piede davanti, con un passo indietro",
+    "Entrambi insieme, con un salto",
+    "Quello più comodo"
+   ],
+   "answer": 1,
+   "why": "Prima il davanti indietro di un terzo o metà, poi il dietro avanti fino ad allinearlo."
   },
   {
    "part": 2,
@@ -41,6 +158,58 @@
    "why": "Se muovi prima il piede dietro, il peso scivola in avanti e il bilanciere lo segue; arretrando quello davanti resti sotto il carico."
   },
   {
+   "part": 2,
+   "line": 8,
+   "question": "Errore: passo davanti troppo lungo. Cosa succede?",
+   "options": [
+    "Base più stabile",
+    "Ginocchio molto oltre la punta, busto inclinato, peso tutto davanti",
+    "Busto più dritto",
+    "Peso sui talloni"
+   ],
+   "answer": 1,
+   "why": "Troppo corto invece: tibia inclinata indietro."
+  },
+  {
+   "part": 2,
+   "line": 10,
+   "question": "Errore tipico della gamba dietro?",
+   "options": [
+    "Ginocchio bloccato e tallone giù: bacino inclinato e schiena inarcata",
+    "Ginocchio piegato e tallone alzato",
+    "Piede sull'avampiede",
+    "Peso diviso a metà"
+   ],
+   "answer": 0,
+   "why": "Altri errori: piedi su una linea e recupero iniziando dal piede dietro."
+  },
+  {
+   "part": 2,
+   "line": 12,
+   "question": "Come correggi gli errori dei piedi nello split?",
+   "options": [
+    "A terra, senza carico: tenute in split, salti in split col bastone, impronte col gesso",
+    "Con carichi massimali",
+    "Con lo squat jerk",
+    "Solo con il video, senza esercizi"
+   ],
+   "answer": 0,
+   "why": "Poi split jerk dietro la nuca leggero. Cue: tibia dritta, ginocchio morbido dietro, due binari."
+  },
+  {
+   "part": 3,
+   "line": 2,
+   "question": "Che differenza c'è tra power jerk e push jerk?",
+   "options": [
+    "Nel power jerk si riceve in squat profondo",
+    "Nel power jerk i piedi saltano e atterrano un po' più larghi; nel push jerk restano quasi fermi",
+    "Nel push jerk i piedi vanno a forbice",
+    "Nessuna: sono identici"
+   ],
+   "answer": 1,
+   "why": "Entrambi ricevono in un quarto di squat a braccia bloccate. Attento: i nomi a volte si confondono."
+  },
+  {
    "part": 3,
    "line": 3,
    "question": "Perché il power jerk è molto usato nella preparazione atletica?",
@@ -52,6 +221,45 @@
    ],
    "answer": 1,
    "why": "Si impara presto perché sfrutta un atterraggio già noto e allena spinta verticale e ricezione rapida; al calciatore il carico massimo non serve."
+  },
+  {
+   "part": 3,
+   "line": 6,
+   "question": "Limite del power jerk rispetto allo split?",
+   "options": [
+    "È più difficile da imparare",
+    "Base meno lunga: con carichi molto alti è meno stabile",
+    "Non allena la spinta verticale",
+    "Serve molta più mobilità"
+   ],
+   "answer": 1,
+   "why": "Per un calciatore il carico massimo non è l'obiettivo, quindi il limite pesa poco."
+  },
+  {
+   "part": 3,
+   "line": 10,
+   "question": "Perché lo squat jerk non serve ai calciatori?",
+   "options": [
+    "Perché è troppo facile",
+    "Perché non allena le gambe",
+    "Chiede una mobilità enorme e molto equilibrio: costo troppo alto per il beneficio",
+    "Perché si usa solo col bilanciere dietro"
+   ],
+   "answer": 2,
+   "why": "Conoscilo, ma lascialo ai pesisti d'élite."
+  },
+  {
+   "part": 4,
+   "line": 2,
+   "question": "Da dove parte la spinta dietro la nuca?",
+   "options": [
+    "Bilanciere sulle clavicole",
+    "Bilanciere a terra",
+    "Bilanciere sui trapezi, presa un po' più larga, poi dip e drive",
+    "Bilanciere alle anche"
+   ],
+   "answer": 2,
+   "why": "Come lo squat con bilanciere dietro."
   },
   {
    "part": 4,
@@ -67,6 +275,58 @@
    "why": "Senza dover togliere la testa la traiettoria resta verticale: per questo insegna incastro e tempismo, ma chiede spalle e torace mobili."
   },
   {
+   "part": 4,
+   "line": 6,
+   "question": "A cosa serve soprattutto la spinta dietro la nuca?",
+   "options": [
+    "Ad alzare il massimale in gara",
+    "A rinforzare i bicipiti",
+    "A insegnare incastro, tempismo della ricezione e spinta verticale",
+    "A sostituire lo squat"
+   ],
+   "answer": 2,
+   "why": "Il bilanciere sale dritto senza togliere la testa e arriva già sopra la base."
+  },
+  {
+   "part": 4,
+   "line": 8,
+   "question": "Cosa richiede la spinta dietro la nuca?",
+   "options": [
+    "Solo forza nelle gambe",
+    "Polsi rigidi",
+    "Molta rotazione esterna delle spalle e buona mobilità del torace",
+    "Niente di particolare"
+   ],
+   "answer": 2,
+   "why": "Senza mobilità la spalla lavora in posizione stressante. Con dolore alla spalla, meglio evitarla."
+  },
+  {
+   "part": 4,
+   "line": 12,
+   "question": "Il test per decidere se usarla?",
+   "options": [
+    "Un massimale di spinta",
+    "Misurare l'altezza",
+    "Bastone sulla schiena, presa larga, spingi sopra la testa: se inarca o ha fastidio, versione davanti",
+    "Guardare la presa"
+   ],
+   "answer": 2,
+   "why": "Uno strumento per insegnare, non un esercizio obbligatorio."
+  },
+  {
+   "part": 5,
+   "line": 2,
+   "question": "Jerk dip squat: cosa si fa?",
+   "options": [
+    "Solo il dip e la risalita, con controllo: niente drive, niente bilanciere sopra la testa",
+    "Dip, drive e ricezione completi",
+    "Squat completo con bilanciere sopra la testa",
+    "Solo la tenuta sopra la testa"
+   ],
+   "answer": 0,
+   "why": "Allena busto dritto e rigido, peso sui talloni, ginocchia avanti, sotto carico."
+  },
+  {
    "part": 5,
    "line": 3,
    "question": "A cosa serve il jerk dip squat, se il bilanciere non va sopra la testa?",
@@ -78,6 +338,58 @@
    ],
    "answer": 1,
    "why": "Isola la parte che di solito cede: con peso sui talloni e ginocchia avanti l'atleta impara a non crollare in avanti nel dip."
+  },
+  {
+   "part": 5,
+   "line": 6,
+   "question": "Jerk drive: cosa si fa?",
+   "options": [
+    "Solo il dip",
+    "Spinta completa con ricezione a forbice",
+    "Tenuta sopra la testa",
+    "Dip e drive completi, senza ricezione in alto: il bilanciere si stacca appena"
+   ],
+   "answer": 3,
+   "why": "Allena la tripla estensione con carichi pesanti."
+  },
+  {
+   "part": 5,
+   "line": 8,
+   "question": "Jerk drive: carichi e ripetizioni?",
+   "options": [
+    "50% per 15 ripetizioni",
+    "Carichi leggeri per 30 secondi",
+    "Anche sopra il massimale dello slancio, 2–5 ripetizioni, dal rack con i fermi",
+    "Solo a corpo libero"
+   ],
+   "answer": 2,
+   "why": "Carichi alti = poche ripetizioni e fermi di sicurezza."
+  },
+  {
+   "part": 5,
+   "line": 12,
+   "question": "Quale complementare è più utile per un calciatore?",
+   "options": [
+    "Il jerk drive sopra il massimale",
+    "Lo squat jerk",
+    "Il jerk dip squat leggero, per insegnare il dip corretto",
+    "Le tenute in split pesanti"
+   ],
+   "answer": 2,
+   "why": "Isoli il pezzo che cede prima di caricare la spinta."
+  },
+  {
+   "part": 6,
+   "line": 2,
+   "question": "Nello slancio, cosa fai tra la girata e la spinta?",
+   "options": [
+    "Spingi subito, senza fermarti",
+    "Appoggi il bilanciere a terra",
+    "Cambi la presa in supina",
+    "Ti rialzi, sistemi la presa se serve, respiri e blocchi di nuovo il tronco"
+   ],
+   "answer": 3,
+   "why": "Poi la spinta, di solito in split."
   },
   {
    "part": 6,
@@ -93,6 +405,84 @@
    "why": "L'obiettivo è la potenza, non una gara di pesistica: push press e power jerk si imparano in poche sedute e spesso bastano."
   },
   {
+   "part": 6,
+   "line": 6,
+   "question": "Per un calciatore, quali varianti spesso bastano?",
+   "options": [
+    "Squat jerk e split jerk",
+    "Solo lo slancio completo",
+    "Push press e power jerk",
+    "Solo la spinta dietro la nuca"
+   ],
+   "answer": 2,
+   "why": "Si imparano in poche sedute e allenano spinta verticale e stabilità sopra la testa."
+  },
+  {
+   "part": 6,
+   "line": 8,
+   "question": "Quando ha senso lo split jerk per un calciatore?",
+   "options": [
+    "Sempre, è la variante migliore",
+    "Se l'atleta ha tempo, buona tecnica e la forbice gli interessa",
+    "Mai",
+    "Solo in stagione"
+   ],
+   "answer": 1,
+   "why": "Ha una curva di apprendimento più lunga: piedi, recupero, equilibrio."
+  },
+  {
+   "part": 6,
+   "line": 12,
+   "question": "In stagione, che variante scegli?",
+   "options": [
+    "Quella che l'atleta esegue già bene e veloce",
+    "Una nuova, per stimolarlo",
+    "La più pesante",
+    "Lo squat jerk"
+   ],
+   "answer": 0,
+   "why": "Imparare un gesto nuovo sotto la fatica delle partite è un rischio."
+  },
+  {
+   "part": 7,
+   "line": 2,
+   "question": "Qual è la progressione per insegnare le spinte?",
+   "options": [
+    "Split → push press → lento in piedi",
+    "Squat jerk → power jerk → push press",
+    "Si parte dallo slancio completo",
+    "Lento in piedi → push press → push jerk o power jerk → split (se serve)"
+   ],
+   "answer": 3,
+   "why": "Prima la posizione sopra la testa, poi collegare gambe e braccia, poi andare sotto."
+  },
+  {
+   "part": 7,
+   "line": 6,
+   "question": "Variabili di massima per la tecnica?",
+   "options": [
+    "3–5 serie da 1–3 al 75–90%",
+    "5 serie da 10 al 40%",
+    "1 serie da 20",
+    "3–5 serie da 2–3 ripetizioni, al 50–70% del massimale della variante"
+   ],
+   "answer": 3,
+   "why": "Per la potenza invece: 3–5 serie da 1–3, 75–90%, recuperi 2–5 minuti."
+  },
+  {
+   "part": 7,
+   "line": 8,
+   "question": "Variabili di massima per la potenza?",
+   "options": [
+    "3–5 serie da 2–3 al 50–70%",
+    "3–5 serie da 1–3 ripetizioni, 75–90%, recuperi da 2 a 5 minuti",
+    "4 serie da 12 al 60%",
+    "Carico libero, recupero 30 secondi"
+   ],
+   "answer": 1,
+   "why": "Complementari: 3–5 ripetizioni, anche sopra il massimale."
+  },
+  {
    "part": 7,
    "line": 9,
    "question": "In che momento della seduta metti le varianti dello slancio, e quando ti fermi?",
@@ -104,6 +494,19 @@
    ],
    "answer": 3,
    "why": "Sono gesti veloci e tecnici: servono freschezza e ripetizioni rapide. Quando la velocità cala, la spinta perde potenza e tecnica."
+  },
+  {
+   "part": 7,
+   "line": 12,
+   "question": "Quale cue usi per il press out?",
+   "options": [
+    "\"Talloni\"",
+    "\"Blocca subito\"",
+    "\"Testa dentro\"",
+    "\"Corto e dritto\""
+   ],
+   "answer": 1,
+   "why": "Talloni = dip in avanti; testa dentro = bilanciere davanti; corto e dritto = dip."
   }
  ]
 }

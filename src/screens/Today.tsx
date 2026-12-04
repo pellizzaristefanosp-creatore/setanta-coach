@@ -3,7 +3,7 @@ import { aiPost, type Paragone, type RecallFeedback } from "../lib/ai";
 import { Cartoon } from "../Cartoon";
 import { AskStep } from "../AskStep";
 import { audioFor, lineAt, type AudioLine, type AudioPart } from "../lib/audio";
-import { pickTurn, turnsFor, type Turn } from "../lib/turns";
+import { planTurns, turnsFor, type Turn } from "../lib/turns";
 import { lessonVideo } from "../data/lessonVideos";
 import { EpisodePlayer } from "../EpisodePlayer";
 import { afterPart as practiceAfterPart, finalRound, type PracticeQuestion } from "../lib/practice";
@@ -1069,23 +1069,25 @@ function AudioLessonSession({ p, lesson, index, audio, onDone }: { p: Presentati
     if (video) setState((d) => void (d.seenEpisodes = [...new Set([...(d.seenEpisodes ?? []), p.code])]));
     if (video?.voices) void el.current?.play().then(() => setBlocked(false)).catch(() => setBlocked(true));
   };
-  // "Tocca a te": a caso, una domanda del dialogo la fa rispondere a te prima della risposta vera
-  const [turn] = useState(() => pickTurn(turnsFor(p.code, index), audio.lines, Math.random()));
-  const [turnState, setTurnState] = useState<"attesa" | "domanda" | "fatto">("attesa");
+  // "Tocca a te": a ogni domanda della parte l'audio si ferma e rispondi tu, poi senti la risposta vera
+  const [turns] = useState(() => planTurns(turnsFor(p.code, index), audio.lines));
+  const [turnIdx, setTurnIdx] = useState(0);
+  const [asking, setAsking] = useState(false);
+  const turn = turns[turnIdx];
 
   useEffect(() => {
-    if (!turn || turnState !== "attesa" || !playing) return;
+    if (!turn || asking || !playing) return;
     const id = window.setInterval(() => {
       const a = el.current;
       if (!a || document.visibilityState !== "visible") return; // a schermo spento l'ascolto non si interrompe
       if (a.currentTime >= turn.at && a.currentTime < turn.at + 2) {
         a.pause();
         navigator.vibrate?.(30);
-        setTurnState("domanda");
-      } else if (a.currentTime >= turn.at + 2) setTurnState("fatto"); // superata (es. salto in avanti)
+        setAsking(true);
+      } else if (a.currentTime >= turn.at + 2) setTurnIdx((k) => k + 1); // superata (es. salto in avanti)
     }, 50);
     return () => window.clearInterval(id);
-  }, [turn, turnState, playing]);
+  }, [turn, asking, playing]);
 
   useEffect(() => {
     const a = el.current;
@@ -1106,7 +1108,7 @@ function AudioLessonSession({ p, lesson, index, audio, onDone }: { p: Presentati
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [index]);
 
-  useAfter(ended && !replay && autoOn && !card && turnState !== "domanda", 1800, onDone);
+  useAfter(ended && !replay && autoOn && !card && !asking, 1800, onDone);
   const toggle = () => {
     const a = el.current;
     if (!a) return;
@@ -1215,13 +1217,15 @@ function AudioLessonSession({ p, lesson, index, audio, onDone }: { p: Presentati
       </div>
       {ended && !replay && autoOn && <p className="tiny center muted">Finita: tra un attimo le domande… <button className="link-btn" onClick={() => setAutoOn(false)}>aspetta</button></p>}
       {card && <CardSheet presentationId={p.id} onClose={() => setCard(false)} />}
-      {turn && turnState === "domanda" && (
+      {turn && asking && (
         <TurnSheet
+          key={turn.turn.line}
           code={p.code}
           turn={turn.turn}
           asker={audio.lines[turn.turn.line]!}
           onDone={() => {
-            setTurnState("fatto");
+            setAsking(false);
+            setTurnIdx((k) => k + 1);
             void el.current?.play();
           }}
         />
@@ -1250,7 +1254,7 @@ function TurnSheet({ code, turn, asker, onDone }: { code: string; turn: Turn; as
   return (
     <Sheet label="Tocca a te" onClose={finish}>
       <span className="tag">🎯 Tocca a te</span>
-      <p className="tiny">{asker.who === "M" ? "Il Prof ti chiede:" : "Ste chiede. Rispondi tu, prima del Prof:"}</p>
+      <p className="tiny">{asker.who === "L" && asker.text.trim().endsWith("?") ? "Ste chiede. Rispondi tu, prima del Prof:" : "Il Prof ti ferma e ti chiede:"}</p>
       <h2 className="step-title" style={{ fontSize: 21 }}>{turn.question}</h2>
       <div className="stack" style={{ gap: 8 }}>
         {turn.options.map((o, k) => {
