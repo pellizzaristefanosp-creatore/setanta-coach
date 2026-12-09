@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { aiPost, type Paragone, type RecallFeedback } from "../lib/ai";
 import { Cartoon } from "../Cartoon";
+import { Cartoon3D } from "../Cartoon3D";
 import { AskStep } from "../AskStep";
 import { audioFor, lineAt, type AudioLine, type AudioPart } from "../lib/audio";
 import { planTurns, turnsFor, type Turn } from "../lib/turns";
@@ -1159,7 +1160,7 @@ function AudioLessonSession({ p, lesson, index, audio, onDone }: { p: Presentati
           {video && videoOn ? (
             <EpisodePlayer video={video} autoPlay onEnded={endVideo} actionLabel={video.voices ? "Salta ›" : "Cartone ›"} />
           ) : (
-            <Cartoon audioRef={el} audio={audio} keyPoints={part.keyPoints} analogy={part.analogy} title={part.title} />
+            parseFloat(p.code) >= 7 ? <Cartoon3D audioRef={el} audio={audio} keyPoints={part.keyPoints} analogy={part.analogy} title={part.title} /> : <Cartoon audioRef={el} audio={audio} keyPoints={part.keyPoints} analogy={part.analogy} title={part.title} />
           )}
           <p className="step-title" style={{ fontSize: 20 }}>{part.title}</p>
           <ParagoneButton presentationId={p.id} concept={part.title} context={part.narration} />
