@@ -1,16 +1,18 @@
-import { useEffect, useState, type JSX } from "react";
+import { useCallback, useEffect, useState, type JSX } from "react";
 import { syncPush } from "./lib/push";
 import { Celebration } from "./Celebration";
 import { dismissToast, useStore, useToasts } from "./lib/store";
 import { Review } from "./screens/Review";
 import { Settings } from "./screens/Settings";
 import { Status, todayIncomplete } from "./screens/Status";
+import { Studio } from "./screens/Studio";
 import { Today, type Intent } from "./screens/Today";
 import { Icon } from "./ui";
 
-type Tab = "oggi" | "ripasso" | "situazione" | "altro";
+type Tab = "studio" | "oggi" | "ripasso" | "situazione" | "altro";
 const TABS: { id: Tab; label: string; icon: () => JSX.Element }[] = [
-  { id: "oggi", label: "Oggi", icon: Icon.today },
+  { id: "studio", label: "Studio", icon: Icon.fire },
+  { id: "oggi", label: "Lezioni", icon: Icon.today },
   { id: "ripasso", label: "Ripasso", icon: Icon.cards },
   { id: "situazione", label: "Situazione", icon: Icon.chart },
   { id: "altro", label: "Altro", icon: Icon.gear },
@@ -18,11 +20,13 @@ const TABS: { id: Tab; label: string; icon: () => JSX.Element }[] = [
 
 export default function App() {
   const s = useStore();
-  // All'apertura si parte sempre da Oggi: niente debiti in faccia, solo il bottone.
-  const [tab, setTab] = useState<Tab>("oggi");
+  // All'apertura si parte da Studio (profilo di studio, 13/12/2026): pezzi corti, ripasso, relazione.
+  const [tab, setTab] = useState<Tab>("studio");
+  const [studioFull, setStudioFull] = useState(false);
+  const onStudioFull = useCallback((f: boolean) => setStudioFull(f), []);
   const [intent, setIntent] = useState<Intent | null>(null);
   const [visit, setVisit] = useState(0);
-  const inSession = tab === "oggi" && s.timer != null;
+  const inSession = (tab === "oggi" && s.timer != null) || (tab === "studio" && studioFull);
   // promemoria serali: il server sa se oggi hai già studiato (si aggiorna poco dopo ogni cambiamento)
   useEffect(() => {
     const id = window.setTimeout(() => void syncPush(), 3000);
@@ -44,6 +48,7 @@ export default function App() {
   return (
     <>
       <main className={`app ${inSession ? "full" : ""}`}>
+        {tab === "studio" && <Studio onFull={onStudioFull} />}
         {tab === "oggi" && <Today goTo={go} />}
         {tab === "ripasso" && <Review key={visit} intent={intent} onIntentDone={() => setIntent(null)} />}
         {tab === "situazione" && <Status />}
