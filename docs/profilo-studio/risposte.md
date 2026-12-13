@@ -73,3 +73,6 @@ Controllo: sceglie la "Consigliata" perché lo convince davvero, non per fare pr
 
 ## 20. Allenamento alla relazione
 - Mini-relazione guidata ogni giorno: 1 video → 3 righe fisse (fase/colore → errore → correzione); l'aiuto sparisce piano piano.
+
+## 21. Col corpo
+- Mima il gesto in piedi, senza attrezzi: 10 secondi dopo ogni fase al rallentatore.
