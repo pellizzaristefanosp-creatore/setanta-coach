@@ -22,3 +22,13 @@
 - **Parole chiave:** 3 per lezione, ognuna in inglese e italiano, con immagine ed esempio dal calcio.
 - **PDF nuovi:** li carichi in chat. Io estraggo le 3 parole, i pezzi e le domande, poi pubblico. Tutto gratis.
 - **Vincoli:** niente spese, nessuna installazione senza il tuo sì, nessun dato inventato.
+
+## Fatto (13/12/2026)
+- Schermata "Studio" online (setanta-coach.vercel.app), prima voce della barra. Codice: `src/screens/Studio.tsx`, motore `src/lib/studio.ts` (con test), contenuti `src/data/studio.ts`.
+- 35 parole (20 del power clean + 15 delle altre lezioni): inglese, pronuncia, italiano, detto facile, trucco, perché serve.
+- 12 pezzi brevi con il video 3D, la voce, "guarda solo questo", 10 secondi da mimare e 1 domanda.
+- 6 mini-relazioni (errori della lezione 8.1) con aiuto che cala: pieno → metà → niente.
+- Ripetizione: prima volta 3 giuste nella sessione, poi ritorno dopo 1, 2, 3, 5 giorni. "Consolidato" = ricordato in 2 giorni diversi.
+
+## Quando arriva un PDF nuovo
+Caricarlo in chat e chiedere "aggiorna lo Studio". Si aggiungono a `src/data/studio.ts`: 3 parole (TERMS), i pezzi (BITES) e, se serve, mini-relazioni (REPORTS). Solo contenuti presi dal PDF.
