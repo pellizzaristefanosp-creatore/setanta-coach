@@ -61,3 +61,15 @@ Controllo: sceglie la "Consigliata" perché lo convince davvero, non per fare pr
 ## 16. Cosa lo fa tornare il giorno dopo
 - Vedere che sta migliorando (progresso vero, es. "power clean: 60% capito")
 - Sapere quanto manca all'esame (countdown al 23/12 con cosa fare oggi)
+
+## 17. Quanto cambiare l'app
+- Nuova schermata "Studio" sopra quella di oggi; le lezioni lunghe restano sotto come archivio.
+
+## 18. PDF nuovi
+- Li carica in chat; Claude estrae parole chiave, pezzi da 1–2 minuti e domande, poi pubblica.
+
+## 19. Parole chiave per lezione
+- 3 per lezione.
+
+## 20. Allenamento alla relazione
+- Mini-relazione guidata ogni giorno: 1 video → 3 righe fisse (fase/colore → errore → correzione); l'aiuto sparisce piano piano.
