@@ -55,3 +55,9 @@ Riassunto 6–10 confermato.
 
 ## 15. Ripasso
 - Ogni giorno apre e trova 5 domande vecchie (sbagliate o non viste da giorni), 1–2 minuti.
+
+Controllo: sceglie la "Consigliata" perché lo convince davvero, non per fare prima.
+
+## 16. Cosa lo fa tornare il giorno dopo
+- Vedere che sta migliorando (progresso vero, es. "power clean: 60% capito")
+- Sapere quanto manca all'esame (countdown al 23/12 con cosa fare oggi)
