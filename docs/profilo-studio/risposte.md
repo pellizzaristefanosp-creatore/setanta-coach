@@ -9,3 +9,49 @@
 - Ritmo veloce, zero giri (ogni 20–30 secondi succede qualcosa)
 - Mi fa fare qualcosa (sfida, domanda, punteggio)
 - Lo vedo succedere (immagini o video del movimento vero)
+
+Riassunto 1–5 confermato: attenzione persa in 1–2 minuti per lentezza/noia; servono ritmo, azione, vedere il movimento.
+
+## 6. Come ricorda bene le cose (scelta multipla)
+- L'ho fatta col corpo
+- L'ho spiegata a qualcuno
+- Ho sbagliato e mi hanno corretto
+
+## 7. Power clean: cosa succede guardando un video (tutte scelte)
+- Troppo veloce, non distingue le fasi
+- Non sa dove guardare
+- Non sa i nomi delle fasi
+- Non sente il gesto nel corpo (mai fatto)
+- Non capisce il perché di ogni fase
+- Non sa cosa scrivere nella relazione
+- Si confonde con lo strappo
+- I termini inglesi lo bloccano
+- Non sa se un errore è grave o piccolo
+
+## 8. Il blocco più grave da sciogliere per primo
+- Non sa cosa scrivere nella relazione (decide l'esame)
+
+## 9. Come usa oggi una lezione nell'app
+- Salta qua e là, non finisce
+
+## 10. Durata massima di un pezzo che finirebbe sicuro
+- 1–2 minuti (stile TikTok, tanti pezzi piccoli)
+
+Riassunto 6–10 confermato.
+
+## 11. Come ricevere la spiegazione
+- Video del gesto + voce che spiega
+
+## 12. Colori (sue parole)
+"A PERO POCHI COLORI MASSIMO 3 SE NO CONFONDO E MAGARI RICORDO MEGLIO CON DEGLI ESEMPI FACILI MAGARI DI UNA MACCHINA CALCIO O DECIDI TU"
+- Un colore per fase, ma al massimo 3 colori.
+- Esempi facili presi da macchina o calcio (analogie).
+
+## 13. Esempio per le 3 fasi del power clean
+- Il tiro da fuori area: blu = rincorsa controllata (1ª tirata), arancio = colpo secco (esplosione), verde = atterraggio in equilibrio (ricezione).
+
+## 14. Come rispondere alle domande
+- Prima dice la risposta a voce, poi vede le 4 opzioni.
+
+## 15. Ripasso
+- Ogni giorno apre e trova 5 domande vecchie (sbagliate o non viste da giorni), 1–2 minuti.
