@@ -76,3 +76,10 @@ Controllo: sceglie la "Consigliata" perché lo convince davvero, non per fare pr
 
 ## 21. Col corpo
 - Mima il gesto in piedi, senza attrezzi: 10 secondi dopo ogni fase al rallentatore.
+
+## Conferma (13/12/2026) — sue parole
+"Sì, e soprattutto le parole in inglese me le spieghi, come ricordare meglio, perché ricordare meglio, quindi usa un linguaggio aulico, un linguaggio comunque molto facile che io riesca a capire. E che però magari certe cose, oppure certi termini, terminologie che pensi che è meglio sapere, me le devi instaurare nel mio cervello, cioè devono proprio le devo ricordare. Io un'altra cosa che ho imparato è ripetizione: più cose le rifaccio, più le rifaccio, più le rifaccio, più le rifaccio e più sicuramente mi entrano in testa. Trova tu il modo intelligente per farlo e da qui parti, vai che io vado via."
+
+Da qui:
+- Ogni termine inglese: cosa vuol dire, trucco per ricordarlo, perché conta. Termini corretti, spiegati in modo facilissimo.
+- Ripetizione intelligente: richiamo ripetuto finché lo sai 3 volte di fila, poi ritorno nei giorni dopo (successive relearning, Rawson & Dunlosky) [Certo].
