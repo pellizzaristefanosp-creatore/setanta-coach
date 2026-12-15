@@ -28,23 +28,43 @@ const biteById = new Map(BITES.map((b) => [b.id, b]));
 
 /* ——— Voce ——— */
 
+/* Voce umana (Giuseppe, voce neurale Microsoft) registrata in public/audio/studio; se manca, la voce del telefono. */
 let reader: Reader | null = null;
-function sayIt(text: string, onEnd?: () => void) {
-  reader?.stop();
-  reader = readSentences(splitSentences(text), { rate: 1, onSentence: () => {}, onEnd: () => onEnd?.() });
+let player: HTMLAudioElement | null = null;
+function playFile(url: string, fallback: () => void) {
+  hush();
+  const a = new Audio(url);
+  player = a;
+  a.play().catch(() => {
+    if (player === a) fallback();
+  });
+  a.onerror = () => {
+    if (player === a) fallback();
+  };
 }
-function sayEn(word: string) {
-  if (!ttsAvailable()) return;
-  reader?.stop();
-  speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(word);
-  u.lang = "en-GB";
-  const v = speechSynthesis.getVoices().find((x) => x.lang.toLowerCase().startsWith("en-gb")) ?? speechSynthesis.getVoices().find((x) => x.lang.toLowerCase().startsWith("en"));
-  if (v) u.voice = v;
-  u.rate = 0.85;
-  speechSynthesis.speak(u);
+function speakPhone(text: string) {
+  reader = readSentences(splitSentences(text), { rate: 1, onSentence: () => {}, onEnd: () => {} });
+}
+function sayBite(b: Bite) {
+  playFile(`/audio/studio/bite-${b.id}.mp3`, () => speakPhone(b.say));
+}
+function sayTerm(t: Term) {
+  playFile(`/audio/studio/term-${t.id}-it.mp3`, () => speakPhone(`${t.it}. ${t.plain} Il trucco: ${t.trick}`));
+}
+function sayEn(t: Term) {
+  playFile(`/audio/studio/term-${t.id}-en.mp3`, () => {
+    if (!ttsAvailable()) return;
+    const u = new SpeechSynthesisUtterance(t.en);
+    u.lang = "en-GB";
+    u.rate = 0.85;
+    speechSynthesis.speak(u);
+  });
 }
 function hush() {
+  if (player) {
+    player.pause();
+    player = null;
+  }
   reader?.stop();
   reader = null;
   if (ttsAvailable()) speechSynthesis.cancel();
@@ -183,7 +203,7 @@ function TermCard({ term, onNext, nextLabel = "Ho capito, interrogami" }: { term
         <div className="term-en">{term.en}</div>
         <div className="row small muted">
           si legge «{term.say}»
-          <button className="link-btn" onClick={() => sayEn(term.en)} aria-label={`Ascolta ${term.en}`}>
+          <button className="link-btn" onClick={() => sayEn(term)} aria-label={`Ascolta ${term.en}`}>
             🔊 ascolta
           </button>
         </div>
@@ -197,7 +217,7 @@ function TermCard({ term, onNext, nextLabel = "Ho capito, interrogami" }: { term
         <dt>🎯 Perché ti serve</dt>
         <dd>{term.why}</dd>
       </dl>
-      <button className="btn sm" onClick={() => sayIt(`${term.it}. ${term.plain} Il trucco: ${term.trick}`)}>
+      <button className="btn sm" onClick={() => sayTerm(term)}>
         <Icon.headphones /> Fammela sentire
       </button>
       {onNext && (
@@ -282,7 +302,7 @@ function BiteView({ bite, onDone }: { bite: Bite; onDone: (right: boolean) => vo
   const [stage, setStage] = useState<"watch" | "mime" | "quiz">("watch");
   const [showText, setShowText] = useState(false);
   useEffect(() => {
-    sayIt(bite.say);
+    sayBite(bite);
     return hush;
   }, [bite]);
   return (
@@ -302,7 +322,7 @@ function BiteView({ bite, onDone }: { bite: Bite; onDone: (right: boolean) => vo
               <span className="listen-label">
                 <Icon.headphones /> Ascolta
               </span>
-              <button className="btn sm" onClick={() => sayIt(bite.say)}>
+              <button className="btn sm" onClick={() => sayBite(bite)}>
                 Di nuovo
               </button>
             </div>
