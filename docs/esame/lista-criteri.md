@@ -6,7 +6,7 @@ i voti 1 o 0 li decidi tu guardando il video e li scrivi nella tabella del Word.
 ## Le 6 regole che valgono sempre
 
 1. ⚠️ **Tutto o niente.** Un criterio ha più pezzi: se ne manca **anche uno solo**, vale **0**. Niente mezzi punti.
-2. ⚠️ **"Non si vede" non esiste.** Dai 1 o 0 su quello che vedi e scrivi il dubbio nella riga.
+2. ⚠️ **"Non si vede" non esiste.** Dai 1 o 0 su quello che vedi; il dubbio scrivilo nei tuoi appunti.
 3. ⚠️ **Una riga = una cosa.** Leggi il criterio, guarda **solo** quello. Se vedi altro, segnalo a parte per il criterio giusto.
 4. **Nella tabella del Word scrivi SOLO 1 o 0** (il modello non ha la colonna del motivo). Il perché lo scrivi solo nella parte a), per i 4 errori scelti. Per te tieni un appunto con il secondo del video: ti serve per la parte a).
 5. **Guarda tutte le ripetizioni**, di fronte e di lato. Un errore che torna sempre conta di più.
