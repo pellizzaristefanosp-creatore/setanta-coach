@@ -8,7 +8,7 @@ i voti 1 o 0 li decidi tu guardando il video e li scrivi nella tabella del Word.
 1. ⚠️ **Tutto o niente.** Un criterio ha più pezzi: se ne manca **anche uno solo**, vale **0**. Niente mezzi punti.
 2. ⚠️ **"Non si vede" non esiste.** Dai 1 o 0 su quello che vedi e scrivi il dubbio nella riga.
 3. ⚠️ **Una riga = una cosa.** Leggi il criterio, guarda **solo** quello. Se vedi altro, segnalo a parte per il criterio giusto.
-4. **Ogni riga dice cosa vedi**, non "lo fa". Formula: *Criterio N – voto – cosa fa bene, cosa manca (secondo del video).*
+4. **Nella tabella del Word scrivi SOLO 1 o 0** (il modello non ha la colonna del motivo). Il perché lo scrivi solo nella parte a), per i 4 errori scelti. Per te tieni un appunto con il secondo del video: ti serve per la parte a).
 5. **Guarda tutte le ripetizioni**, di fronte e di lato. Un errore che torna sempre conta di più.
 6. Video originale di Moodle, **velocità 0,25**, una fase alla volta. Alla fine somma il totale su 30 **due volte**.
 
@@ -23,9 +23,13 @@ i voti 1 o 0 li decidi tu guardando il video e li scrivi nella tabella del Word.
 | 5 | Prima di tirare **si ferma** già in posizione · **ogni ripetizione parte uguale** | Lato + fronte | Confronta le ripetizioni tra loro. Se tira mentre si sta ancora sistemando, è 0 |
 | 6 | Schiena **non arrotondata** · anche **non più alte** delle spalle | Lato | L'angolo del busto **non** è un errore (dipende dalle gambe). "Anche e spalle salgono insieme" **è il 7**, non il 6 |
 
-## Fase blu – Prima tirata (criteri 7–9)
+## Fase blu – Prima tirata (criteri 7–9). Da terra alle ginocchia: usa lo slow-motion.
 
-Da completare insieme.
+| N | Cosa guardare | Vista | ⚠️ Occhio |
+|---|---|---|---|
+| 7 | Anche e spalle **salgono insieme** · angolo del busto **uguale fino alle ginocchia** · schiena neutra | Lato | È il criterio che prende 0 più spesso. Trucco: linea spalla–anca, deve restare inclinata uguale. Sedere che sale e petto giù = 0 |
+| 8 | Gomiti **sempre tesi** · **testa in linea** con la schiena · spalle **sopra o poco davanti** al bilanciere | Lato | 3 pezzi. Guarda la testa: se si piega indietro, non è in linea |
+| 9 | Bilanciere **il più vicino possibile** agli stinchi | Lato | Segui la sbarra: deve salire quasi dritta, non andare avanti |
 
 ## Fase arancione – Transizione e seconda tirata (criteri 10–21)
 
