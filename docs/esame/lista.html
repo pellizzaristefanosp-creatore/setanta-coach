@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lista esame girata</title>
+<meta name="claude:search" content="Foglio di ripasso da tenere accanto per un esame pratico di analisi video della girata (power clean): i 30 criteri tecnici divisi in fasi a colori, cosa guardare, da quale vista e gli errori da non fare, più la formula per scrivere le aree di miglioramento e gli esercizi correttivi. Una checklist di studio, simile a un prontuario o a una scheda tecnica.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0e18);--ink:light-dark(#14110f,#ecebf2);--mute:light-dark(#5b5d6b,#a3a5b5);--line:light-dark(#e4e5ec,#262838);--card:light-dark(#f6f7fb,#161827);
+--blu:light-dark(#2f5fb8,#7da4ee);--aran:light-dark(#c4621a,#f0a25f);--verde:light-dark(#2f7d45,#74c48b);--warn:light-dark(#b42318,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:64px}
+header{background:var(--blu);color:#fff;padding:28px 16px 22px}
+header div,main,nav div{max-width:1000px;margin:0 auto}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.05;margin:0 0 8px;font-weight:800}
+header p{margin:0;max-width:62ch;opacity:.92}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:2}
+nav div{display:flex;gap:6px;overflow-x:auto;padding:8px 16px}
+nav a{flex:none;padding:10px 14px;border-radius:99px;background:var(--card);color:var(--ink);text-decoration:none;font-weight:600;font-size:14px}
+main{padding:8px 16px 60px}
+h2{font-size:26px;line-height:1.1;margin:36px 0 10px}
+h3{font-size:18px;margin:22px 0 6px}
+.rules{display:grid;gap:10px;padding:0;list-style:none;counter-reset:r}
+.rules li{background:var(--card);border-radius:12px;padding:12px 14px 12px 50px;position:relative}
+.rules li::before{counter-increment:r;content:counter(r);position:absolute;left:14px;top:11px;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--bg);font-weight:800;text-align:center;line-height:26px;font-size:14px}
+.phase{border-left:6px solid var(--c);padding-left:12px;margin-top:30px}
+.phase h2{color:var(--c);margin-top:0}
+.phase .when{color:var(--mute);margin:0 0 10px}
+.crit{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 12px;padding:14px 0;border-top:1px solid var(--line)}
+.n{grid-row:span 3;width:40px;height:40px;border-radius:10px;background:var(--c);color:#fff;font-weight:800;font-size:18px;display:grid;place-items:center}
+.look{font-weight:600}
+.view{font-size:14px;color:var(--mute)}
+.warn{color:var(--warn);font-size:15px}
+.warn b{font-weight:800}
+.box{background:var(--card);border-radius:14px;padding:16px;margin:12px 0}
+.formula{font-size:18px;font-weight:800}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mute)}
+.check{list-style:none;padding:0}
+.check li{padding:8px 0 8px 32px;position:relative;border-bottom:1px solid var(--line)}
+.check li::before{content:"";position:absolute;left:0;top:11px;width:18px;height:18px;border:2px solid var(--ink);border-radius:4px}
+small{color:var(--mute)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header><div>
+<h1>Lista per l'esame della girata</h1>
+<p>Da tenere accanto al Mac mentre guardi il video. Ti dice <b>dove guardare</b> e <b>dove si sbaglia</b>. I voti 1 o 0 li decidi tu.</p>
+</div></header>
+<nav><div>
+<a href="#regole">Regole</a><a href="#blu">1–9</a><a href="#arancio">10–21</a><a href="#verde">22–30</a><a href="#parte-a">Parte a</a><a href="#parte-b">Parte b</a><a href="#consegna">Consegna</a>
+</div></nav>
+<main>
+
+<h2 id="regole">Le regole che valgono sempre</h2>
+<ol class="rules">
+<li><b>Tutto o niente.</b> Un criterio ha più pezzi: se ne manca <b>anche uno solo</b>, vale 0. Niente mezzi punti.</li>
+<li><b>"Non si vede" non esiste.</b> Dai 1 o 0 su quello che vedi; il dubbio lo scrivi nei tuoi appunti.</li>
+<li><b>Una riga, una cosa.</b> Leggi il criterio e guarda solo quello. Se vedi altro, segnalo per il criterio giusto.</li>
+<li><b>Nella tabella del Word scrivi solo 1 o 0.</b> Il perché va solo nella parte a). Per te prendi appunti con il secondo del video.</li>
+<li><b>Video originale</b> di Moodle, velocità <b>0,25</b>, una fase alla volta, di lato e di fronte. Guarda <b>tutte le ripetizioni</b>.</li>
+<li>Giudichi rispetto alla <b>checklist</b>, non all'abitudine della palestra. Somma il totale su 30 <b>due volte</b>.</li>
+</ol>
+
+<section class="phase" style="--c:var(--blu)" id="blu">
+<h2>Blu: partenza e prima tirata</h2>
+<p class="when">Criteri 1–9. Fermati un attimo prima che il bilanciere si stacchi, poi segui la sbarra fino alle ginocchia.</p>
+<div id="c-blu"></div>
+</section>
+
+<section class="phase" style="--c:var(--aran)" id="arancio">
+<h2>Arancio: transizione e seconda tirata</h2>
+<p class="when">Criteri 10–21. Dalle ginocchia al salto. Vale 24 punti: guarda con calma, al rallentatore.</p>
+<div id="c-aran"></div>
+</section>
+
+<section class="phase" style="--c:var(--verde)" id="verde">
+<h2>Verde: ricezione e discesa</h2>
+<p class="when">Criteri 22–30. Sotto il bilanciere, in piedi, poi giù fino a terra.</p>
+<div id="c-verde"></div>
+</section>
+
+<h2 id="parte-a">Parte a): le 4 aree da migliorare <small>(20 punti)</small></h2>
+<div class="box"><p class="formula">Numero del criterio + perché è importante + perché sbaglia</p>
+<p>Il massimo lo prendi se ogni area è <b>collegata a un criterio</b>, è sostenuta da <b>una fonte</b> e dà <b>indicazioni pratiche</b>.</p></div>
+<h3>Come scegli le 4</h3>
+<ol>
+<li>Parti dai criteri a <b>0</b>.</li>
+<li>Prima quelli che sono un <b>rischio per la sicurezza</b>: schiena che si arrotonda, busto che crolla in ricezione.</li>
+<li>Poi quelli che <b>tolgono più potenza</b>: anche che salgono prima, braccia che tirano presto, tripla estensione incompleta.</li>
+<li>Un errore all'inizio ne crea altri dopo: scegli <b>la causa</b>, non solo l'effetto.</li>
+</ol>
+<h3>Le 5 famiglie di cause</h3>
+<p><b>Mobilità</b> (caviglie, anche, polsi, dorsali) · <b>Forza</b> (gambe, catena posteriore, front squat) · <b>Coordinazione</b> (ordine gambe, spalle, braccia) · <b>Fatica</b> · <b>Apprendimento</b> (tecnica non ancora imparata, carico troppo alto).</p>
+<div class="box"><b>Esempio di forma</b> (su un errore inventato, non sul tuo video): <i>Criterio 7. Le anche salgono prima delle spalle. È importante perché il busto si piega in avanti, la schiena lavora male e la seconda tirata perde forza. Possibili cause: quadricipiti deboli rispetto alla catena posteriore, poca mobilità di caviglia, voglia di strappare il bilanciere da terra.</i></div>
+
+<h2 id="parte-b">Parte b): le 4 correzioni <small>(20 punti)</small></h2>
+<div class="box"><p class="formula">Esercizio + variabili acute + istruzioni all'atleta</p>
+<p>Servono <b>tutte e 4</b>, una per area. Se mancano le variabili, non prendi il massimo.</p></div>
+<h3>Le variabili (dalla NSCA e dalla lezione 8.1)</h3>
+<table><thead><tr><th>Per</th><th>Serie × ripetizioni</th><th>Recupero</th></tr></thead><tbody>
+<tr><td>Potenza</td><td>3–5 × 1–5</td><td>2–5 min</td></tr>
+<tr><td>Tecnica</td><td>3–5 × 2–3, carico leggero</td><td>completo</td></tr>
+</tbody></table>
+<p>Scrivi sempre anche <b>carico</b> (leggero, moderato) e <b>quante volte a settimana</b>. Progressione: prima da sopra il ginocchio, poi da sotto, poi da terra.</p>
+<h3>Menu delle correzioni della lezione 8.1</h3>
+<table class="stack"><thead><tr><th>Errore</th><th>Esercizio</th><th>Frase all'atleta</th></tr></thead><tbody id="menu"></tbody></table>
+
+<h2 id="consegna">Prima di consegnare</h2>
+<ul class="check">
+<li>Matricola e data nel Word.</li>
+<li>30 caselle con 1 o 0, nessuna vuota. Totale sommato due volte.</li>
+<li>4 aree, ognuna con il <b>numero del criterio</b>.</li>
+<li>4 correzioni, ognuna con esercizio, serie, ripetizioni, carico, recupero e frase.</li>
+<li>2–3 fonti: il manuale NSCA (Essentials of Strength Training and Conditioning), controllate su PubMed.</li>
+<li>Testo scritto con parole tue. Una frase copiata va tra virgolette con la fonte.</li>
+<li>Dichiarazione sull'uso dell'IA compilata (file a parte su Moodle), detta com'è andata davvero.</li>
+<li>Su Mac con Pages: File, Esporta come, Word. Controlla che la tabella non si sia spostata.</li>
+<li>Carica sul "Portale esame pratico" (Turnitin) entro il <b>27 dicembre alle 23:59</b>.</li>
+</ul>
+<p><small>Fonti: il template d'esame di Setanta (criteri NSCA e schema dei voti) e le lezioni 8.1 e 13.1.</small></p>
+</main>
+
+<script>
+{
+const C=[
+[1,"Piedi tra larghezza anche e spalle · punte un po' in fuori · ginocchia in linea con i piedi","Di fronte","3 pezzi. Le punte dritte bastano per dare 0. Guarda le ginocchia anche quando il bilanciere si stacca."],
+[2,"Anche più basse delle spalle · presa prona (dorso della mano in avanti) · mani larghe come le spalle o poco di più","Di lato (anche), di fronte (mani)","I 3 cm dagli stinchi non sono qui: sono nel 4."],
+[3,"Braccia fuori dalle ginocchia · gomiti tesi del tutto · gomiti puntati in fuori","Di fronte","Il terzo pezzo, gomiti in fuori, si dimentica facilmente."],
+[4,"Bilanciere circa 3 cm davanti agli stinchi · sopra il centro del piede","Di lato e di fronte","Il disco copre lo stinco: guarda il bilanciere rispetto alla scarpa. Se appena si stacca torna verso le gambe, era partito lontano."],
+[5,"Prima di tirare si ferma già in posizione · ogni ripetizione parte uguale","Di lato e di fronte","Confronta le ripetizioni. Se tira mentre si sta ancora sistemando, è 0."],
+[6,"Schiena non arrotondata · anche non più alte delle spalle","Di lato","L'angolo del busto non è un errore: dipende dalle gambe. «Anche e spalle salgono insieme» è il 7."],
+[7,"Anche e ginocchia si estendono con forza · angolo del busto uguale fino alle ginocchia · anche non salgono prima delle spalle · schiena neutra","Di lato, al rallentatore","È il criterio che prende 0 più spesso. Trucco: linea spalla–anca, deve restare inclinata uguale. Sedere che sale e petto giù = 0."],
+[8,"Gomiti sempre tesi · testa in linea con la schiena · spalle sopra o poco davanti al bilanciere","Di lato","3 pezzi. Se la testa si piega indietro, non è in linea."],
+[9,"Bilanciere il più vicino possibile agli stinchi","Di lato","Segui la sbarra: deve salire quasi dritta, non andare avanti."],
+[10,"Bilanciere appena sopra le ginocchia: anche in avanti, ginocchia un po' piegate, cosce contro la sbarra, ginocchia sotto","Di lato, al rallentatore","È la piccola seconda piegata (scoop). Se tira di schiena senza riportare le ginocchia sotto, è 0."],
+[11,"Peso verso il centro dei piedi · talloni a terra","Di lato","Talloni che si alzano troppo presto = 0."],
+[12,"Schiena neutra · gomiti tesi e in fuori · spalle sopra o poco davanti · testa in linea","Di lato e di fronte","4 pezzi, come l'8 più i gomiti in fuori."],
+[13,"A fine transizione il corpo è pronto per la seconda tirata","Di lato","Criterio descrittivo: la posizione è giusta per lui e sempre uguale? Allora 1."],
+[14,"Bilanciere tra ginocchia e metà coscia, poi estende veloce e forte anche, ginocchia e caviglie","Di lato","Tripla estensione: tutte e 3 le articolazioni. Se resta piegato, è 0."],
+[15,"Bilanciere il più vicino possibile al busto","Di lato","Se la sbarra va avanti, lontana dal corpo, è 0."],
+[16,"Spalle sopra il bilanciere · gomiti tesi il più a lungo possibile mentre le gambe si estendono","Di lato e di fronte","Ordine: prima le gambe, poi le spalle, poi le braccia. Braccia piegate presto = 0."],
+[17,"Gambe del tutto estese, poi subito la scrollata delle spalle (shrug)","Di fronte","Guarda se le spalle salgono verso le orecchie dopo la spinta delle gambe."],
+[18,"Durante lo shrug i gomiti restano tesi e in fuori","Di fronte","Se piega le braccia durante lo shrug, è 0 (va insieme al 16)."],
+[19,"Spalle al punto più alto, poi piega i gomiti per tirarsi sotto","Di fronte","Il momento giusto è dopo lo shrug, non prima."],
+[20,"Tira con le braccia in alto e a lungo · gomiti in alto e in fuori","Di fronte","Gomiti che restano bassi o indietro = 0."],
+[21,"Busto dritto o poco iperesteso · i piedi possono staccarsi da terra","Di lato","I piedi che si staccano sono permessi, non sono un errore."],
+[22,"Fine: bilanciere su deltoidi anteriori e clavicole, come nel front squat","Di lato e di fronte","Bilanciere preso sulle mani e non sulle spalle = 0."],
+[23,"Si tira sotto ruotando braccia e mani attorno alla sbarra · anche e ginocchia piegate a un quarto di squat","Di lato","Quarto di squat, non squat completo e non gambe dritte."],
+[24,"Piedi a terra un po' più larghi della partenza","Di fronte","Un po', non tanto. Troppo larghi o uguali alla partenza = 0."],
+[25,"Bilanciere su deltoidi e clavicole · testa avanti · collo neutro · polsi piegati indietro · gomiti del tutto piegati · braccia parallele al pavimento · schiena neutra · piedi piatti · peso al centro","Di lato e di fronte","Il criterio più lungo: 9 pezzi. Braccia non parallele o talloni alzati = 0, anche se il resto è perfetto."],
+[26,"Busto quasi dritto · spalle poco davanti ai glutei","Di lato","Busto che cade in avanti = 0."],
+[27,"Prima trova controllo ed equilibrio, poi si alza in piedi","Di lato","Se si rialza mentre è ancora instabile, è 0."],
+[28,"Ruota le braccia con i gomiti indietro, abbassa piano il bilanciere sulle cosce, piega un po' anche e ginocchia per ammortizzare","Di lato","Lasciar cadere il bilanciere = 0, anche se in palestra si fa."],
+[29,"Anche e ginocchia si piegano lente e insieme · busto dritto · bilanciere a terra controllato","Di lato","Discesa con la schiena curva o veloce = 0. Se il video si taglia prima, giudica quello che vedi."],
+[30,"Rimette a posto bilanciere e corpo per la ripetizione dopo","Di lato e di fronte","Collegalo al 5: riparte senza sistemare piedi e presa = 0."]];
+const row=c=>`<div class="crit"><div class="n">${c[0]}</div><div class="look">${c[1]}</div><div class="view">${c[2]}</div><div class="warn"><b>Occhio:</b> ${c[3]}</div></div>`;
+const put=(id,a,b)=>document.getElementById(id).innerHTML=C.filter(c=>c[0]>=a&&c[0]<=b).map(row).join('');
+put('c-blu',1,9);put('c-aran',10,21);put('c-verde',22,30);
+const M=[
+["Anche salgono prima (7)","Stacco da girata o stacco rumeno, 3–4 × 3–5","«Spingi il pavimento, petto e anche salgono insieme»"],
+["Bilanciere lontano (4, 9)","Clean pull con pausa sotto il ginocchio","«Sbarra sulle gambe, spingi la sbarra indietro»"],
+["Braccia piegate presto (16, 18)","Hang power clean da sopra il ginocchio e high pull, 3–5 × 2–3","«Braccia come corde, prima le gambe, poi le spalle»"],
+["Tripla estensione incompleta (14, 21)","Clean pull (più pesante della girata)","«Salta col bilanciere, finisci sulle punte»"],
+["Gomiti bassi (25)","Mobilità di polsi e dorsali + front squat, 3–4 × 3–5","«Gomiti in alto, braccia parallele al pavimento»"],
+["Ricezione lenta o in avanti (25, 26)","Muscle clean e tall clean","«Tirati sotto veloce, piedi piatti»"]];
+document.getElementById('menu').innerHTML=M.map(m=>`<tr>${m.map(x=>`<td>${x}</td>`).join('')}</tr>`).join('');
+}
+</script>
+</body>
+</html>
