@@ -44,6 +44,12 @@ th{font-size:13px;color:var(--mute)}
 .check{list-style:none;padding:0}
 .check li{padding:8px 0 8px 32px;position:relative;border-bottom:1px solid var(--line)}
 .check li::before{content:"";position:absolute;left:0;top:11px;width:18px;height:18px;border:2px solid var(--ink);border-radius:4px}
+.step{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 12px;padding:14px 0;border-top:1px solid var(--line)}
+.step .n{background:var(--ink);color:var(--bg);grid-row:span 2}
+.tpl{background:var(--card);border:2px dashed var(--line);border-radius:12px;padding:14px;margin:10px 0;line-height:1.7}
+.tpl b{color:var(--blu)}
+.hint{color:var(--mute);font-size:14px}
+.big{font-size:20px;font-weight:800;color:var(--warn);margin:14px 0}
 small{color:var(--mute)}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
 </style>
@@ -51,13 +57,32 @@ small{color:var(--mute)}
 </head>
 <body>
 <header><div>
-<h1>Lista per l'esame della girata</h1>
-<p>Da tenere accanto al Mac mentre guardi il video. Ti dice <b>dove guardare</b> e <b>dove si sbaglia</b>. I voti 1 o 0 li decidi tu.</p>
+<h1>Esame della girata: cosa fare</h1>
+<p>In alto: come compilare il Word, passo per passo. Sotto: i 30 criteri, cosa guardare e dove si sbaglia. I voti 1 o 0 e il testo li scrivi tu.</p>
 </div></header>
 <nav><div>
-<a href="#regole">Regole</a><a href="#blu">1–9</a><a href="#arancio">10–21</a><a href="#verde">22–30</a><a href="#parte-a">Parte a</a><a href="#parte-b">Parte b</a><a href="#consegna">Consegna</a>
+<a href="#compila">Come compilare</a><a href="#fonti">Fonti</a><a href="#regole">Regole</a><a href="#blu">1–9</a><a href="#arancio">10–21</a><a href="#verde">22–30</a><a href="#parte-a">Parte a</a><a href="#parte-b">Parte b</a><a href="#consegna">Consegna</a>
 </div></nav>
 <main>
+
+<h2 id="compila">Come compilare l'esame, passo per passo</h2>
+<p class="big">Scadenza: 27 dicembre alle 23:59. Carica entro le 22.</p>
+<div class="step"><div class="n">1</div><div class="look">Apri il Word "Template esame" e scrivi matricola e data</div><div class="view">Matricola: nel tuo profilo Moodle o nelle email di Setanta. Data: 27/12/2026.</div></div>
+<div class="step"><div class="n">2</div><div class="look">Tabella: 1 o 0 in tutte le 30 righe, poi il totale</div><div class="view">Video originale a 0,25 con questa lista accanto (criteri più sotto). Nessuna casella vuota. Totale sommato due volte. Vale 60 punti.</div></div>
+<div class="step"><div class="n">3</div><div class="look">Casella "aree di miglioramento": 4 blocchi uguali</div><div class="view">Prendi i criteri a 0, scegli 4 (prima sicurezza, poi potenza). Vale 20 punti.</div></div>
+<div class="tpl"><b>Area 1 – Criterio n. ___ :</b> cosa sbaglia (quello che vedi nel video)<br><b>Perché è importante:</b> sicurezza o potenza, in una o due frasi<br><b>Possibili cause:</b> 1–2 tra mobilità, forza, coordinazione, fatica, apprendimento<br><span class="hint">Ripeti uguale per le aree 2, 3 e 4. Il numero del criterio è obbligatorio.</span></div>
+<div class="step"><div class="n">4</div><div class="look">Casella "esercizi correttivi": 4 blocchi, uno per area</div><div class="view">Se manca un numero (serie, recupero…) non prendi il massimo. Vale 20 punti.</div></div>
+<div class="tpl"><b>Per l'area 1:</b> esercizio ________<br><b>Serie × ripetizioni:</b> __ × __ · <b>Carico:</b> leggero / moderato · <b>Recupero:</b> __ min · <b>Volte a settimana:</b> __<br><b>Istruzione all'atleta:</b> "________"<br><span class="hint">Idee per esercizi e frasi: il menu nella sezione Parte b.</span></div>
+<div class="step"><div class="n">5</div><div class="look">Scrivi le fonti in fondo</div><div class="view">Copiale dalla sezione Fonti qui sotto.</div></div>
+<div class="step"><div class="n">6</div><div class="look">Compila la "Dichiarazione sull'uso delle AI"</div><div class="view">È il file a parte su Moodle. Scrivi com'è andata davvero: per esempio che l'IA ti ha aiutato a ripassare i criteri e ad allenarti su un atleta inventato, e che la valutazione del video e il testo sono tuoi.</div></div>
+<div class="step"><div class="n">7</div><div class="look">Salva in Word e carica</div><div class="view">Pages: File → Esporta come → Word. Controlla che la tabella non si sia spostata. Carica su "Portale esame pratico" su Moodle.</div></div>
+
+<h2 id="fonti">Fonti da copiare</h2>
+<ol>
+<li>Haff GG, Triplett NT (a cura di). <i>Essentials of Strength Training and Conditioning</i>. 4ª ed. Champaign (IL): Human Kinetics; 2016. <span class="hint">Il manuale NSCA: è un libro, non è su PubMed.</span></li>
+<li>Comfort P, Haff GG, Suchomel TJ, et al. National Strength and Conditioning Association Position Statement on Weightlifting for Sports Performance. <i>J Strength Cond Res</i>. 2023;37(6):1163-1190. doi:10.1519/JSC.0000000000004476 <span class="hint">Su PubMed: posizione ufficiale NSCA sulla pesistica per gli sport.</span></li>
+<li>Suchomel TJ, Comfort P, Stone MH. Weightlifting pulling derivatives: rationale for implementation and application. <i>Sports Med</i>. 2015;45(6):823-39. doi:10.1007/s40279-015-0314-y <span class="hint">Su PubMed: perché clean pull e hang high pull servono a insegnare la girata e la tripla estensione.</span></li>
+</ol>
 
 <h2 id="regole">Le regole che valgono sempre</h2>
 <ol class="rules">
